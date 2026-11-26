@@ -10,25 +10,39 @@ from .analysis import ERAS, PCAResult, describe_axis
 # Light-mode chart tokens (blue ordinal ramp, steps 250 -> 700, oldest = lightest).
 SURFACE, INK, INK_2, MUTED, GRID = "#fcfcfb", "#0b0b0b", "#52514e", "#898781", "#e1e0d9"
 ERA_COLORS = dict(zip(ERAS, ["#86b6ef", "#5598e7", "#2a78d6", "#1c5cab", "#0d366b"]))
+# Categorical slots 1-3 (blue, orange, aqua): the first three validate for scatter plots,
+# where every pair of colours can sit next to each other.
+CLUSTER_COLORS = ["#2a78d6", "#eb6834", "#1baf7a"]
 
 
 def short_name(artist: str) -> str:
-    return artist.split(";")[0].replace("The ", "").replace("Big Brother & Holding Company", "Big Brother")
+    """First performer (never the composer), shortened for a chart label."""
+    from .matching import performers
+    name = performers(artist)[0]
+    return {"Big Brother & The Holding Company": "Big Brother & Janis Joplin",
+            "Me First and the Gimme Gimmes": "Me First & the Gimme Gimmes"}.get(name, name)
 
 
-def pca_map(df: pd.DataFrame, pca: PCAResult, eras: pd.Series, n_labels: int = 16, arrows: int = 6):
-    """Scatter of every version on PC1/PC2, coloured by era, with feature arrows (a biplot)."""
+def pca_map(df: pd.DataFrame, pca: PCAResult, groups: pd.Series, colors: dict[str, str],
+            legend_title: str, title: str | None = None, n_labels: int = 16, arrows: int = 6):
+    """Scatter of every version on PC1/PC2 with feature arrows (a biplot).
+
+    `groups` gives each song's group (an era, a cluster...), drawn in `colors[group]`;
+    songs whose group isn't in `colors` are drawn as hollow grey circles ("unknown").
+    """
     fig, ax = plt.subplots(figsize=(11, 8.5), facecolor=SURFACE)
     ax.set_facecolor(SURFACE)
     x, y = pca.coords["PC1"], pca.coords["PC2"]
+    groups = pd.Series(groups, index=x.index)
 
-    unknown = eras == "unknown"
-    ax.scatter(x[unknown], y[unknown], s=70, facecolors=SURFACE, edgecolors=MUTED, linewidths=1.5,
-               label="year unknown", zorder=3)
-    for name in ERAS:
-        m = eras == name
+    unknown = ~groups.isin(list(colors))
+    if unknown.any():
+        ax.scatter(x[unknown], y[unknown], s=70, facecolors=SURFACE, edgecolors=MUTED, linewidths=1.5,
+                   label="unknown", zorder=3)
+    for name, color in colors.items():
+        m = groups == name
         if m.any():
-            ax.scatter(x[m], y[m], s=80, color=ERA_COLORS[name], edgecolors=SURFACE, linewidths=2,
+            ax.scatter(x[m], y[m], s=80, color=color, edgecolors=SURFACE, linewidths=2,
                        label=name, zorder=4)
 
     # Label the versions farthest from the centre, skipping any whose label would land on
@@ -72,12 +86,53 @@ def pca_map(df: pd.DataFrame, pca: PCAResult, eras: pd.Series, n_labels: int = 1
     ev = pca.explained
     ax.set_xlabel(f"PC1 ({ev[0]:.0%} of variation): {describe_axis(pca.loadings['PC1'])}", color=INK_2)
     ax.set_ylabel(f"PC2 ({ev[1]:.0%} of variation): {describe_axis(pca.loadings['PC2'])}", color=INK_2)
-    ax.set_title(f"{len(df)} versions of “Summertime”, mapped by how they sound", loc="left", color=INK, fontsize=14, pad=12)
+    ax.set_title(title or f"{len(df)} versions of “Summertime”, mapped by how they sound",
+                 loc="left", color=INK, fontsize=14, pad=12)
     ax.axhline(0, color=GRID, lw=1, zorder=1)
     ax.axvline(0, color=GRID, lw=1, zorder=1)
     for side in ax.spines.values():
         side.set_color(GRID)
     ax.tick_params(colors=MUTED)
-    ax.legend(title="recorded", frameon=False, loc="upper left", bbox_to_anchor=(1.01, 1), labelcolor=INK_2)
+    ax.legend(title=legend_title, frameon=False, loc="upper left", bbox_to_anchor=(1.01, 1), labelcolor=INK_2)
+    fig.tight_layout()
+    return fig, ax
+
+
+def era_map(df, pca, eras):
+    return pca_map(df, pca, eras, ERA_COLORS, legend_title="recorded")
+
+
+def cluster_map(df, pca, labels, names: list[str]):
+    groups = pd.Series([names[l] for l in labels])
+    colors = dict(zip(names, CLUSTER_COLORS))
+    return pca_map(df, pca, groups, colors, legend_title="cluster",
+                   title=f"{len(df)} versions of “Summertime”, grouped by K-Means")
+
+
+def k_choice_chart(scores: pd.DataFrame):
+    """Silhouette per k against the range a cluster-free blob reaches."""
+    fig, ax = plt.subplots(figsize=(8, 4.5), facecolor=SURFACE)
+    ax.set_facecolor(SURFACE)
+    k = scores.index.to_numpy()
+    ax.fill_between(k, scores["no_structure_mean"], scores["no_structure_95"], color=GRID, lw=0,
+                    label="no-structure data (mean to 95th percentile)")
+    ax.plot(k, scores["silhouette"], color=CLUSTER_COLORS[0], lw=2, marker="o", ms=8,
+            markeredgecolor=SURFACE, markeredgewidth=2, label="these songs", zorder=3)
+    for kk, row in scores.iterrows():
+        ax.annotate(f"{row['silhouette']:.2f}", (kk, row["silhouette"]), xytext=(0, 9),
+                    textcoords="offset points", ha="center", fontsize=9, color=INK_2)
+    ax.set_xticks(k)
+    ax.set_xlabel("number of clusters (k)", color=INK_2)
+    ax.set_ylabel("silhouette score (higher = better separated)", color=INK_2)
+    ax.set_title("Which k shows real groups? Only where the line clears the grey band", loc="left",
+                 color=INK, fontsize=12, pad=10)
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+    for side in ("left", "bottom"):
+        ax.spines[side].set_color(GRID)
+    ax.tick_params(colors=MUTED)
+    ax.grid(axis="y", color=GRID, lw=0.8)
+    ax.set_axisbelow(True)
+    ax.legend(frameon=False, labelcolor=INK_2, loc="upper right")
     fig.tight_layout()
     return fig, ax
