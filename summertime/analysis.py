@@ -1,4 +1,6 @@
-"""Unsupervised analysis of the song features: standardizing and PCA."""
+"""Unsupervised analysis: standardizing, PCA, K-Means and checks on the clusters.
+
+Which features are used is set in summertime/config.py."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -8,13 +10,34 @@ import pandas as pd
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
 
-from .data import FEATURES
+from .config import ANALYSIS_FEATURES, FEATURE_WORDS
 
-# Liveness and speechiness are left out of the analysis. Across these recordings they
-# barely vary (liveness 0.09-0.19, speechiness 0.03-0.14: every clip reads as a sung
-# studio recording; even T-Pain's live take doesn't score high on liveness), and
-# standardizing would stretch that noise to the same weight as real differences.
-ANALYSIS_FEATURES = [f for f in FEATURES if f not in ("liveness", "speechiness")]
+YES_NO = {"yes": 1.0, "y": 1.0, "true": 1.0, "no": 0.0, "n": 0.0, "false": 0.0}
+
+
+def feature_values(df: pd.DataFrame, features: list[str] = ANALYSIS_FEATURES) -> pd.DataFrame:
+    """The features as numbers. Hand-labelled yes/no columns become 1/0; blanks stay NaN."""
+    missing = [f for f in features if f not in df.columns]
+    if missing:
+        raise KeyError(f"No column {missing} in the data. Hand-labelled features must be columns "
+                       f"in data/songs.csv (see summertime/config.py).")
+    out = pd.DataFrame(index=df.index)
+    for f in features:
+        col = df[f]
+        if not pd.api.types.is_numeric_dtype(col):
+            text = col.astype("string").str.strip().str.lower()
+            unknown = set(text.dropna()) - set(YES_NO) - {""}
+            if unknown:
+                raise ValueError(f"Column '{f}' has values that aren't numbers or yes/no: {sorted(unknown)}")
+            col = text.map(YES_NO)
+        out[f] = col.astype(float)
+    return out
+
+
+def usable_songs(df: pd.DataFrame, features: list[str] = ANALYSIS_FEATURES) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """(songs with every feature filled in, songs left out because something is blank)."""
+    complete = feature_values(df, features).notna().all(axis=1)
+    return df[complete].reset_index(drop=True), df[~complete]
 
 
 def standardize(df: pd.DataFrame, features: list[str] = ANALYSIS_FEATURES) -> pd.DataFrame:
@@ -23,8 +46,10 @@ def standardize(df: pd.DataFrame, features: list[str] = ANALYSIS_FEATURES) -> pd
     The features come in different units (tempo in BPM, loudness in dB, the rest 0-1).
     Without this, tempo's large numbers would dominate every distance.
     """
-    z = StandardScaler().fit_transform(df[features])
-    return pd.DataFrame(z, columns=features, index=df.index)
+    X = feature_values(df, features)
+    if X.isna().any().any():
+        raise ValueError("Some songs have blank features; filter them first with usable_songs().")
+    return pd.DataFrame(StandardScaler().fit_transform(X), columns=features, index=df.index)
 
 
 @dataclass
@@ -80,10 +105,11 @@ from sklearn.metrics import silhouette_samples, silhouette_score
 
 
 def kmeans(z: pd.DataFrame, k: int, seed: int = 0) -> np.ndarray:
-    """K-Means labels, numbered from quietest to loudest group (by mean energy) so that
-    cluster numbers stay meaningful when songs are added."""
+    """K-Means labels, numbered from quietest to loudest group (by mean energy, or the first
+    feature if energy isn't used) so that cluster numbers stay meaningful when songs are added."""
     labels = KMeans(k, n_init=50, random_state=seed).fit_predict(z)
-    order = z.groupby(labels)["energy"].mean().sort_values().index
+    key = "energy" if "energy" in z.columns else z.columns[0]
+    order = z.groupby(labels)[key].mean().sort_values().index
     return pd.Series(labels).map({old: new for new, old in enumerate(order)}).to_numpy()
 
 
@@ -183,16 +209,18 @@ def verdict(silhouette: float, stab: float) -> str:
     return "real but loose: stable core, blurry edges"
 
 
-def era_association(labels: np.ndarray, eras: pd.Series, n_perm: int = 5000, seed: int = 0):
-    """Do the sound-based clusters line up with era? (Only songs with a year count.)
+def association(labels: np.ndarray, groups: pd.Series, n_perm: int = 5000, seed: int = 0):
+    """Do the sound-based clusters line up with some other property of the songs (era, or a
+    hand label such as vocal/instrumental)? Songs where it's blank or "unknown" don't count.
 
-    Returns the cluster x era table, Cramér's V (0 = no association, 1 = era fully
-    determines the cluster), and a permutation p-value: how often shuffling the eras
-    randomly gives an association at least this strong. With small counts per cell a
-    chi-square p-value would be unreliable, hence the permutation test.
+    Returns the cluster x group table, Cramér's V (0 = no association, 1 = the property
+    fully determines the cluster), and a permutation p-value: how often shuffling the
+    property randomly gives an association at least this strong. With small counts per
+    cell a chi-square p-value would be unreliable, hence the permutation test.
     """
-    known = (eras != "unknown").to_numpy()
-    lab, era_ = labels[known], eras[known].to_numpy()
+    groups = pd.Series(groups).reset_index(drop=True)
+    known = (groups.notna() & (groups.astype("string") != "unknown")).to_numpy()
+    lab, era_ = labels[known], groups[known].astype("string").to_numpy()
 
     def cramers_v(a, b):
         t = pd.crosstab(a, b).to_numpy()
@@ -203,5 +231,62 @@ def era_association(labels: np.ndarray, eras: pd.Series, n_perm: int = 5000, see
     v = cramers_v(lab, era_)
     rng = np.random.default_rng(seed)
     perm = np.array([cramers_v(lab, rng.permutation(era_)) for _ in range(n_perm)])
-    table = pd.crosstab(pd.Series(lab, name="cluster"), pd.Series(era_, name="era"))
-    return table.reindex(columns=[e for e in ERAS if e in table.columns]), v, (perm >= v).mean()
+    table = pd.crosstab(pd.Series(lab, name="cluster"), pd.Series(era_, name=groups.name or "group"))
+    if set(table.columns) <= set(ERAS):
+        table = table.reindex(columns=[e for e in ERAS if e in table.columns])
+    return table, v, (perm >= v).mean()
+
+
+def era_association(labels: np.ndarray, eras: pd.Series, n_perm: int = 5000, seed: int = 0):
+    """`association` with era: do the clusters line up with when versions were recorded?"""
+    return association(labels, pd.Series(eras, name="era"), n_perm, seed)
+
+
+# ---------------------------------------------------------------------------
+# Describing clusters
+
+
+def cluster_profiles(z: pd.DataFrame, labels: np.ndarray) -> pd.DataFrame:
+    """Each cluster's average standardized feature: how far (in SDs) the typical member sits
+    from the average version. Rows = clusters, columns = features."""
+    return z.groupby(labels).mean()
+
+
+def _words(profile: pd.Series, features, very: float = 1.5) -> list[str]:
+    out = []
+    for f in features:
+        high, low = FEATURE_WORDS.get(f, (f"high {f}", f"low {f}"))
+        word = high if profile[f] > 0 else low
+        out.append(("very " + word) if abs(profile[f]) >= very else word)
+    return out
+
+
+def draft_label(profiles: pd.DataFrame, c: int, threshold: float = 0.5, n: int = 3) -> str:
+    """Plain words for cluster `c` from the features where it differs most from average.
+
+    Only differences of at least `threshold` SDs count ("very" from 1.5 SDs); a cluster close
+    to average on everything is "close to the average version". If another cluster would
+    get the same words, the label adds what separates `c` from it."""
+    def base(i):
+        prof = profiles.loc[i]
+        big = prof[prof.abs() >= threshold].abs().sort_values(ascending=False).index[:n]
+        return ", ".join(_words(prof, big)) if len(big) else "close to the average version"
+
+    label = base(c)
+    twins = [i for i in profiles.index if i != c and base(i) == label]
+    for t in twins:
+        diff = profiles.loc[c] - profiles.loc[t]
+        f = diff.abs().idxmax()
+        more = "more" if diff[f] > 0 else "less"
+        label += f" ({more} {f} than Cluster {t + 1})"
+    return label
+
+
+def typical_members(z: pd.DataFrame, labels: np.ndarray, n: int = 4) -> dict[int, list]:
+    """The n songs closest to each cluster's centre: the best examples to listen to."""
+    out = {}
+    for c in range(labels.max() + 1):
+        members = z[labels == c]
+        dist = np.linalg.norm(members - members.mean(), axis=1)
+        out[c] = list(members.index[np.argsort(dist)[:n]])
+    return out

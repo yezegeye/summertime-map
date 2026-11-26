@@ -10,9 +10,11 @@ from .analysis import ERAS, PCAResult, describe_axis
 # Light-mode chart tokens (blue ordinal ramp, steps 250 -> 700, oldest = lightest).
 SURFACE, INK, INK_2, MUTED, GRID = "#fcfcfb", "#0b0b0b", "#52514e", "#898781", "#e1e0d9"
 ERA_COLORS = dict(zip(ERAS, ["#86b6ef", "#5598e7", "#2a78d6", "#1c5cab", "#0d366b"]))
-# Categorical slots 1-3 (blue, orange, aqua): the first three validate for scatter plots,
-# where every pair of colours can sit next to each other.
-CLUSTER_COLORS = ["#2a78d6", "#eb6834", "#1baf7a"]
+# Categorical palette in fixed order. Only the first three stay distinguishable for every
+# pair in a scatter plot (including for colour-blind readers), so each cluster also gets
+# its own marker shape: identity never rests on colour alone.
+CLUSTER_COLORS = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#6250d6", "#e34948"]
+CLUSTER_MARKERS = ["o", "s", "^", "D", "v", "P", "X", "*"]
 
 
 def short_name(artist: str) -> str:
@@ -24,7 +26,8 @@ def short_name(artist: str) -> str:
 
 
 def pca_map(df: pd.DataFrame, pca: PCAResult, groups: pd.Series, colors: dict[str, str],
-            legend_title: str, title: str | None = None, n_labels: int = 16, arrows: int = 6):
+            legend_title: str, title: str | None = None, n_labels: int = 16, arrows: int = 6,
+            markers: dict[str, str] | None = None):
     """Scatter of every version on PC1/PC2 with feature arrows (a biplot).
 
     `groups` gives each song's group (an era, a cluster...), drawn in `colors[group]`;
@@ -43,7 +46,7 @@ def pca_map(df: pd.DataFrame, pca: PCAResult, groups: pd.Series, colors: dict[st
         m = groups == name
         if m.any():
             ax.scatter(x[m], y[m], s=80, color=color, edgecolors=SURFACE, linewidths=2,
-                       label=name, zorder=4)
+                       marker=(markers or {}).get(name, "o"), label=name, zorder=4)
 
     # Label the versions farthest from the centre, skipping any whose label would land on
     # one already placed; the rest stay unlabelled to avoid clutter.
@@ -106,7 +109,8 @@ def cluster_map(df, pca, labels, names: list[str]):
     groups = pd.Series([names[l] for l in labels])
     colors = dict(zip(names, CLUSTER_COLORS))
     return pca_map(df, pca, groups, colors, legend_title="cluster",
-                   title=f"{len(df)} versions of “Summertime”, grouped by K-Means")
+                   title=f"{len(df)} versions of “Summertime”, grouped by K-Means",
+                   markers=dict(zip(names, CLUSTER_MARKERS)))
 
 
 def k_choice_chart(scores: pd.DataFrame):
@@ -136,3 +140,35 @@ def k_choice_chart(scores: pd.DataFrame):
     ax.legend(frameon=False, labelcolor=INK_2, loc="upper right")
     fig.tight_layout()
     return fig, ax
+
+
+def profile_chart(profiles: pd.DataFrame, names: list[str]):
+    """One panel per cluster: how far its average sits above/below the average version, per feature."""
+    k, feats = len(profiles), list(profiles.columns)
+    order = profiles.abs().max().sort_values().index            # most distinguishing features on top
+    cols = min(k, 3)
+    rows = int(np.ceil(k / cols))
+    fig, axes = plt.subplots(rows, cols, figsize=(4.2 * cols, 4.0 * rows), sharey=True, facecolor=SURFACE,
+                             squeeze=False)
+    for ax in axes.flat[k:]:
+        ax.set_visible(False)
+    lim = np.ceil(profiles.abs().to_numpy().max() * 2) / 2 + 0.25
+    for ax, (c, row), name, color in zip(axes.flat, profiles.iterrows(), names, CLUSTER_COLORS):
+        ax.set_facecolor(SURFACE)
+        vals = row[order]
+        ax.barh(range(len(feats)), vals, height=0.6, color=color, zorder=3)
+        ax.axvline(0, color="#c3c2b7", lw=1, zorder=2)
+        for y, v in enumerate(vals):
+            ax.text(v + (0.06 if v >= 0 else -0.06), y, f"{v:+.1f}", va="center",
+                    ha="left" if v >= 0 else "right", fontsize=8.5, color=INK_2, zorder=4)
+        ax.set_xlim(-lim, lim)
+        ax.set_yticks(range(len(feats)), order, color=INK_2)
+        ax.set_title(name, loc="left", color=INK, fontsize=11)
+        ax.grid(axis="x", color=GRID, lw=0.8, zorder=1)
+        ax.tick_params(colors=MUTED, length=0)
+        for side in ax.spines.values():
+            side.set_visible(False)
+        ax.set_xlabel("SDs from the average version", color=MUTED, fontsize=9)
+    fig.suptitle("What sets each cluster apart", x=0.01, ha="left", color=INK, fontsize=13)
+    fig.tight_layout()
+    return fig, axes

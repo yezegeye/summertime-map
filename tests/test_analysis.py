@@ -53,3 +53,28 @@ def test_era_association_detects_a_perfect_link_and_ignores_unknowns():
 def test_era_bins():
     assert era(1935) == "1930s–40s" and era(1969) == "1960s" and era(1988) == "1970s–90s"
     assert era(pd.NA) == "unknown"
+
+
+def test_hand_labels_yes_no_and_blanks():
+    from summertime.analysis import feature_values, usable_songs
+    df = pd.DataFrame({"energy": [0.2, 0.8, 0.5], "instrumental": ["yes", "No", None]})
+    vals = feature_values(df, ["energy", "instrumental"])
+    assert vals["instrumental"].tolist()[:2] == [1.0, 0.0] and pd.isna(vals["instrumental"].iloc[2])
+    ok, skipped = usable_songs(df, ["energy", "instrumental"])
+    assert len(ok) == 2 and len(skipped) == 1
+
+
+def test_hand_label_typos_are_caught():
+    import pytest
+    from summertime.analysis import feature_values
+    with pytest.raises(ValueError, match="maybe"):
+        feature_values(pd.DataFrame({"instrumental": ["yes", "maybe"]}), ["instrumental"])
+
+
+def test_draft_labels_never_identical():
+    from summertime.analysis import draft_label
+    profiles = pd.DataFrame({"energy": [0.7, 2.0, -1.0], "loudness": [0.7, 0.8, -1.2],
+                             "danceability": [-0.5, 1.2, 0.0]})
+    labels = [draft_label(profiles, c) for c in profiles.index]
+    assert len(set(labels)) == 3
+    assert labels[1].startswith("very energetic")

@@ -6,8 +6,8 @@ differ. The melody is the same in every version, so whatever separates them on
 the map comes from how each artist performs it: tempo, energy, instrumentation,
 mood.
 
-> Status: in progress. 54 versions collected with audio features; the analysis
-> (PCA, clustering) and the website are next.
+> Status: in progress. 59 versions with audio features; PCA, clustering and cluster
+> checks are done. Next: final cluster labels, the export and the website.
 
 ## Plan
 
@@ -44,6 +44,24 @@ date of whichever reissue or compilation a track is on now (a 1939 Sidney Bechet
 recording shows up as "2026 Remaster"). So they are entered by hand. Year is not
 used for clustering; it's used afterwards, to check whether the sound-based groups
 line up with era.
+
+### Choosing features and adding hand labels
+
+`summertime/config.py` lists the features the analysis uses and explains each
+choice. Three audio features are left out by default: liveness and speechiness
+barely vary across these recordings, and instrumentalness misreads horn-led jazz
+(Miles Davis, Charlie Parker and Sidney Bechet all score as "vocal").
+
+To add a **hand-labelled feature** (say, `instrumental`):
+
+1. Add a column with that name to `data/songs.csv` and fill it in: numbers, or
+   yes/no (read as 1/0). The playlist sync keeps columns you add.
+2. Either add the name to `ANALYSIS_FEATURES` in `config.py` to cluster on it, or
+   use it only to check the clusters in step 7 of the notebook
+   (`association(labels, df["instrumental"])`).
+
+Songs with a blank in any chosen feature are left out of the analysis, and the
+notebook lists them.
 
 ### Adding songs
 
@@ -82,14 +100,17 @@ data/
   matches.csv      the Deezer/iTunes recording matched to each song
   features.csv     audio features per song
 summertime/        Python package
+  config.py        which features the analysis uses (edit here)
   data.py          paths, feature list, loading the song list
   playlist.py      reads the Spotify playlist
   matching.py      matches songs to Deezer/iTunes recordings
   features.py      previews -> audio features
   update.py        `python -m summertime.update`: all of the above in one go
+  analysis.py      standardizing, PCA, K-Means, cluster checks and labels
+  plots.py         the notebook's charts
 notebooks/
   summertime.ipynb the analysis, step by step
-tests/             tests for the matching logic
+tests/             tests for matching, playlist sync and the analysis
 site/              the website (to come)
 ```
 

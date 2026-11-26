@@ -64,19 +64,30 @@ class SyncResult:
     gone: list[str]   # in songs.csv but no longer in the playlist (left in place)
 
 
-def sync(playlist_id: str = DEFAULT_PLAYLIST) -> SyncResult:
-    songs = pd.read_csv(SONGS, dtype={"year": "Int64"}) if SONGS.exists() else pd.DataFrame(columns=SONG_COLUMNS)
+def add_new_tracks(songs: pd.DataFrame, tracks: list[dict], skip: set[str]) -> tuple[pd.DataFrame, list[dict]]:
+    """Append playlist tracks not yet in `songs` (and not skipped). Every existing row and
+    column is kept as is, including columns added by hand (e.g. a hand label)."""
     have = set(songs["spotify_url"].map(spotify_id))
-    skip = load_skip()
-    tracks, versions_seen = playlist_tracks(playlist_id)
-
     new = [t for t in tracks if spotify_id(t["spotify_url"]) not in have | skip]
+    if not new:
+        return songs, []
+    extra = [c for c in songs.columns if c not in SONG_COLUMNS]
+    merged = pd.concat([songs, pd.DataFrame(new)], ignore_index=True)
+    return merged.reindex(columns=SONG_COLUMNS + extra), new
+
+
+def sync(playlist_id: str = DEFAULT_PLAYLIST) -> SyncResult:
+    if SONGS.exists():
+        songs = pd.read_csv(SONGS, dtype={"year": "Int64"}, keep_default_na=True)
+    else:
+        songs = pd.DataFrame(columns=SONG_COLUMNS)
+    tracks, versions_seen = playlist_tracks(playlist_id)
+    songs, new = add_new_tracks(songs, tracks, load_skip())
+    if new:
+        songs.to_csv(SONGS, index=False)
+
     in_playlist = {t["spotify_url"] for t in tracks}
     gone = songs[~songs["spotify_url"].isin(in_playlist)]
-
-    if new:
-        songs = pd.concat([songs, pd.DataFrame(new)], ignore_index=True)
-        songs.reindex(columns=SONG_COLUMNS).to_csv(SONGS, index=False)
     return SyncResult(
         in_playlist=len(tracks),
         versions_seen=versions_seen,
