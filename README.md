@@ -77,6 +77,14 @@ To fix a wrong match, edit that row's `source` and `source_id` in
 `data/matches.csv` and delete the song's row from `data/features.csv` so it is
 re-analyzed.
 
+### Naming the clusters
+
+Notebook step 8 drafts a description of each cluster from its features and lists
+its most typical songs. Write your own names in the `label` column of
+`data/cluster_labels.csv` (blank rows use the draft) and re-run. The website shows
+your labels; re-check them whenever the song list or features change, since the
+clusters can change too.
+
 ## Where the data comes from
 
 - **Song list:** the Spotify playlist, read from its public embed page.
@@ -99,6 +107,7 @@ data/
   skip.txt         playlist tracks to leave out
   matches.csv      the Deezer/iTunes recording matched to each song
   features.csv     audio features per song
+  cluster_labels.csv  your names for the clusters (blank = use the draft)
 summertime/        Python package
   config.py        which features the analysis uses (edit here)
   data.py          paths, feature list, loading the song list
@@ -108,10 +117,11 @@ summertime/        Python package
   update.py        `python -m summertime.update`: all of the above in one go
   analysis.py      standardizing, PCA, K-Means, cluster checks and labels
   plots.py         the notebook's charts
+  export.py        `python -m summertime.export`: writes site/data.json
 notebooks/
   summertime.ipynb the analysis, step by step
 tests/             tests for matching, playlist sync and the analysis
-site/              the website (to come)
+site/              the website (to come); data.json is its data
 ```
 
 ## Running locally
@@ -121,5 +131,6 @@ conda env create -f environment.yml
 conda activate summertime
 python -m summertime.update          # bring data up to date with the playlist
 jupyter lab notebooks/summertime.ipynb
+python -m summertime.export          # rebuild site/data.json without the notebook
 pytest                               # run the tests
 ```

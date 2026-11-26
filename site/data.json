@@ -1,0 +1,2657 @@
+{
+ "generated": "2026-11-26",
+ "song_count": 59,
+ "features_used": [
+  "danceability",
+  "energy",
+  "valence",
+  "tempo",
+  "loudness",
+  "acousticness"
+ ],
+ "map": {
+  "axes": [
+   {
+    "name": "PC1",
+    "share_of_variation": 0.6168,
+    "summary": "+energy, +loudness, +valence",
+    "loadings": {
+     "danceability": 0.416,
+     "energy": 0.49,
+     "valence": 0.4505,
+     "tempo": 0.0368,
+     "loudness": 0.4717,
+     "acousticness": -0.4001
+    }
+   },
+   {
+    "name": "PC2",
+    "share_of_variation": 0.1792,
+    "summary": "+tempo, +acousticness, +valence",
+    "loadings": {
+     "danceability": 0.1506,
+     "energy": -0.1245,
+     "valence": 0.2344,
+     "tempo": 0.8993,
+     "loudness": -0.0332,
+     "acousticness": 0.3115
+    }
+   }
+  ]
+ },
+ "clustering": {
+  "k": 5,
+  "chosen_by_fallback": true,
+  "note": "No number of groups gave clusters that are all stable; these are tendencies within a continuous spread.",
+  "k_scores": [
+   {
+    "k": 2,
+    "silhouette": 0.3829,
+    "no_structure_95": 0.3847,
+    "weakest_cluster_stability": 0.912,
+    "beats_no_structure": false
+   },
+   {
+    "k": 3,
+    "silhouette": 0.2519,
+    "no_structure_95": 0.3106,
+    "weakest_cluster_stability": 0.8324,
+    "beats_no_structure": false
+   },
+   {
+    "k": 4,
+    "silhouette": 0.2522,
+    "no_structure_95": 0.2823,
+    "weakest_cluster_stability": 0.7129,
+    "beats_no_structure": false
+   },
+   {
+    "k": 5,
+    "silhouette": 0.2741,
+    "no_structure_95": 0.2688,
+    "weakest_cluster_stability": 0.6831,
+    "beats_no_structure": true
+   },
+   {
+    "k": 6,
+    "silhouette": 0.2744,
+    "no_structure_95": 0.26,
+    "weakest_cluster_stability": 0.5314,
+    "beats_no_structure": true
+   },
+   {
+    "k": 7,
+    "silhouette": 0.2551,
+    "no_structure_95": 0.2545,
+    "weakest_cluster_stability": 0.5856,
+    "beats_no_structure": true
+   }
+  ],
+  "era_test": {
+   "cramers_v": 0.2514,
+   "p_value": 0.9834,
+   "songs_with_year": 33,
+   "follows_era": false
+  }
+ },
+ "clusters": [
+  {
+   "id": 1,
+   "label": "quiet, loose, free-flowing rhythm, sombre",
+   "draft_label": "quiet, loose, free-flowing rhythm, sombre",
+   "label_is_draft": true,
+   "verdict": "strong: stable and well separated",
+   "size": 15,
+   "stability": 0.8497,
+   "silhouette": 0.3158,
+   "profile": {
+    "danceability": -1.1816,
+    "energy": -0.9542,
+    "valence": -1.0266,
+    "tempo": -0.2812,
+    "loudness": -1.202,
+    "acousticness": 0.7509
+   },
+   "typical": [
+    "1E3TzJD7KXG9iY2zKRsjej",
+    "7M7dVpnyNk0a1omstZbr52",
+    "7rTU4UoVvRDrX6HFK96cng",
+    "4qOmCa9X92UUxYHKGPaBeM"
+   ]
+  },
+  {
+   "id": 2,
+   "label": "close to the average version",
+   "draft_label": "close to the average version",
+   "label_is_draft": true,
+   "verdict": "weak: a tendency, not a reliable group",
+   "size": 22,
+   "stability": 0.7441,
+   "silhouette": 0.294,
+   "profile": {
+    "danceability": 0.2198,
+    "energy": -0.4584,
+    "valence": -0.1387,
+    "tempo": 0.1736,
+    "loudness": -0.1088,
+    "acousticness": 0.4155
+   },
+   "typical": [
+    "0cT4DcsibPLP3Dklk4Z8rj",
+    "4F8k7mgRdwo4aLFRjj1DaF",
+    "5xV7bCTvuIcxvB1NcjshNY",
+    "0YRlrc4JzUCXHLS2j5keej"
+   ]
+  },
+  {
+   "id": 3,
+   "label": "electric / produced, energetic, loud",
+   "draft_label": "electric / produced, energetic, loud",
+   "label_is_draft": true,
+   "verdict": "weak: a tendency, not a reliable group",
+   "size": 8,
+   "stability": 0.6831,
+   "silhouette": 0.2024,
+   "profile": {
+    "danceability": -0.4994,
+    "energy": 0.7251,
+    "valence": -0.1702,
+    "tempo": -0.3832,
+    "loudness": 0.7214,
+    "acousticness": -0.9497
+   },
+   "typical": [
+    "4pmkEew2OQX3ZjaaVerw9r",
+    "1Dc14MP8y19FcLDV7ufzql",
+    "5QumkfFPdLSTyHEfub7IU0",
+    "3eYCJXTViFwl5mdtcTsF4G"
+   ]
+  },
+  {
+   "id": 4,
+   "label": "bright, happy-sounding, steady, danceable groove, energetic",
+   "draft_label": "bright, happy-sounding, steady, danceable groove, energetic",
+   "label_is_draft": true,
+   "verdict": "real but loose: stable core, blurry edges",
+   "size": 9,
+   "stability": 0.7592,
+   "silhouette": 0.2244,
+   "profile": {
+    "danceability": 1.1884,
+    "energy": 0.9216,
+    "valence": 1.4308,
+    "tempo": 0.8369,
+    "loudness": 0.7955,
+    "acousticness": -0.2078
+   },
+   "typical": [
+    "5zquV7va41xkZZNXWBA4Tw",
+    "6B19PPleLDXMn3QJjjTLio",
+    "7Hi0NTfHWFTjBrIPNEsvWB",
+    "0cLS7FslBJgsuWwJNRnPWB"
+   ]
+  },
+  {
+   "id": 5,
+   "label": "very electric / produced, very energetic, loud",
+   "draft_label": "very electric / produced, very energetic, loud",
+   "label_is_draft": true,
+   "verdict": "weak: a tendency, not a reliable group",
+   "size": 5,
+   "stability": 0.6913,
+   "silhouette": 0.2662,
+   "profile": {
+    "danceability": 1.2379,
+    "energy": 2.0604,
+    "valence": 1.3869,
+    "tempo": -0.8135,
+    "loudness": 1.4987,
+    "acousticness": -2.1875
+   },
+   "typical": [
+    "3LfBPWyTz2M8PCUZheSedI",
+    "1XF21mYSZ0B2llwNWbBX8m",
+    "4qH8fQ5Ub2r6llHnrRGM3w",
+    "2DhUfgd0W13gEJfAaHrHmw"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "id": "3eYCJXTViFwl5mdtcTsF4G",
+   "performer": "Big Brother & The Holding Company",
+   "artists": [
+    "Big Brother & The Holding Company",
+    "Janis Joplin"
+   ],
+   "title": "Summertime",
+   "year": 1968,
+   "year_is_draft": true,
+   "era": "1960s",
+   "album": "The Essential Janis Joplin",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6ee9433921eec3a729d4cf33bf9ac870/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3eYCJXTViFwl5mdtcTsF4G",
+   "preview": {
+    "source": "deezer",
+    "id": 15613154
+   },
+   "notes": null,
+   "x": 1.3738,
+   "y": -1.6874,
+   "cluster": 3,
+   "features": {
+    "danceability": 0.508,
+    "energy": 0.3982,
+    "valence": 0.4467,
+    "tempo": 101.3324,
+    "loudness": -9.8867,
+    "acousticness": 0.2623,
+    "instrumentalness": 0.0061,
+    "speechiness": 0.0412,
+    "liveness": 0.1409
+   },
+   "z": {
+    "danceability": 0.0284,
+    "energy": 0.4718,
+    "valence": 0.249,
+    "tempo": -1.2496,
+    "loudness": 0.7823,
+    "acousticness": -1.7387
+   }
+  },
+  {
+   "id": "2gNjmvuQiEd2z9SqyYi8HH",
+   "performer": "Ella Fitzgerald",
+   "artists": [
+    "Ella Fitzgerald",
+    "Louis Armstrong"
+   ],
+   "title": "Summertime",
+   "year": 1957,
+   "year_is_draft": true,
+   "era": "1950s",
+   "album": "Pure Ella",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4f8d3197d1311deaaf6cfe5c2025e434/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2gNjmvuQiEd2z9SqyYi8HH",
+   "preview": {
+    "source": "deezer",
+    "id": 548860832
+   },
+   "notes": null,
+   "x": -2.1425,
+   "y": -0.6708,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3021,
+    "energy": 0.0864,
+    "valence": 0.1429,
+    "tempo": 111.7485,
+    "loudness": -15.8919,
+    "acousticness": 0.966,
+    "instrumentalness": 0.8752,
+    "speechiness": 0.0387,
+    "liveness": 0.1015
+   },
+   "z": {
+    "danceability": -1.6349,
+    "energy": -0.9095,
+    "valence": -1.1113,
+    "tempo": -0.6187,
+    "loudness": -0.3144,
+    "acousticness": 0.8623
+   }
+  },
+  {
+   "id": "7egTKPYxbWaaV1jEzb1rHu",
+   "performer": "The Zombies",
+   "artists": [
+    "The Zombies"
+   ],
+   "title": "Summertime",
+   "year": 1965,
+   "year_is_draft": true,
+   "era": "1960s",
+   "album": "Begin Here (Mono Remastered)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/91fae94350e9d1b4b84131db948dfe74/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7egTKPYxbWaaV1jEzb1rHu",
+   "preview": {
+    "source": "deezer",
+    "id": 3838313341
+   },
+   "notes": null,
+   "x": -0.881,
+   "y": -0.8376,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.4929,
+    "energy": 0.204,
+    "valence": 0.2036,
+    "tempo": 107.2387,
+    "loudness": -15.1609,
+    "acousticness": 0.8378,
+    "instrumentalness": 0.0207,
+    "speechiness": 0.0354,
+    "liveness": 0.1146
+   },
+   "z": {
+    "danceability": -0.0936,
+    "energy": -0.3885,
+    "valence": -0.8395,
+    "tempo": -0.8919,
+    "loudness": -0.1809,
+    "acousticness": 0.3885
+   }
+  },
+  {
+   "id": "5blqPmozIU2vhHN7vbBKxk",
+   "performer": "Sam Cooke",
+   "artists": [
+    "Sam Cooke"
+   ],
+   "title": "Summertime",
+   "year": 1957,
+   "year_is_draft": true,
+   "era": "1950s",
+   "album": "The Best of Sam Cooke",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/81c28a9811f118f7574f3507fb8c45ad/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5blqPmozIU2vhHN7vbBKxk",
+   "preview": {
+    "source": "deezer",
+    "id": 119940690
+   },
+   "notes": null,
+   "x": 0.5282,
+   "y": -0.1029,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.598,
+    "energy": 0.3327,
+    "valence": 0.4469,
+    "tempo": 115.0921,
+    "loudness": -11.8214,
+    "acousticness": 0.8508,
+    "instrumentalness": 0.0363,
+    "speechiness": 0.0417,
+    "liveness": 0.1426
+   },
+   "z": {
+    "danceability": 0.7555,
+    "energy": 0.1817,
+    "valence": 0.2499,
+    "tempo": -0.4162,
+    "loudness": 0.429,
+    "acousticness": 0.4365
+   }
+  },
+  {
+   "id": "4mAqG6KNWZQiekSthr2QtL",
+   "performer": "Sublime",
+   "artists": [
+    "Sublime"
+   ],
+   "title": "Doin' Time",
+   "year": 1996,
+   "year_is_draft": true,
+   "era": "1970s–90s",
+   "album": "Sublime",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e59ad92844acb32752d14e0f16bff6b2/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4mAqG6KNWZQiekSthr2QtL",
+   "preview": {
+    "source": "deezer",
+    "id": 127245097
+   },
+   "notes": "based on Summertime",
+   "x": 3.9033,
+   "y": -3.4456,
+   "cluster": 5,
+   "features": {
+    "danceability": 0.6311,
+    "energy": 0.795,
+    "valence": 0.6658,
+    "tempo": 71.685,
+    "loudness": -3.6624,
+    "acousticness": 0.0308,
+    "instrumentalness": 0.0,
+    "speechiness": 0.1123,
+    "liveness": 0.1651
+   },
+   "z": {
+    "danceability": 1.0228,
+    "energy": 2.2297,
+    "valence": 1.23,
+    "tempo": -3.045,
+    "loudness": 1.9191,
+    "acousticness": -2.5944
+   }
+  },
+  {
+   "id": "6cU4urQRUieTBH08yKHAqj",
+   "performer": "Charlie Parker",
+   "artists": [
+    "Charlie Parker"
+   ],
+   "title": "Summertime",
+   "year": 1949,
+   "year_is_draft": true,
+   "era": "1930s–40s",
+   "album": "April In Paris: The Genius Of Charlie Parker #2",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c34c8fce900fae733cf06d7692ab240/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6cU4urQRUieTBH08yKHAqj",
+   "preview": {
+    "source": "deezer",
+    "id": 128946090
+   },
+   "notes": null,
+   "x": -0.1848,
+   "y": 1.302,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.4292,
+    "energy": 0.233,
+    "valence": 0.4789,
+    "tempo": 140.6528,
+    "loudness": -10.346,
+    "acousticness": 0.9711,
+    "instrumentalness": 0.061,
+    "speechiness": 0.0359,
+    "liveness": 0.1331
+   },
+   "z": {
+    "danceability": -0.6082,
+    "energy": -0.26,
+    "valence": 0.3932,
+    "tempo": 1.1318,
+    "loudness": 0.6984,
+    "acousticness": 0.8812
+   }
+  },
+  {
+   "id": "1wgyVw5XL14SW2BV4lBcVi",
+   "performer": "Al Green",
+   "artists": [
+    "Al Green"
+   ],
+   "title": "Summertime",
+   "year": 1969,
+   "year_is_draft": true,
+   "era": "1960s",
+   "album": "Tired of Being Alone",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/13a09d8e645b51b80934d4a495f9cdde/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/1wgyVw5XL14SW2BV4lBcVi",
+   "preview": {
+    "source": "deezer",
+    "id": 140302347
+   },
+   "notes": null,
+   "x": 0.7152,
+   "y": 1.1592,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6177,
+    "energy": 0.2867,
+    "valence": 0.5252,
+    "tempo": 137.0838,
+    "loudness": -12.7476,
+    "acousticness": 0.7876,
+    "instrumentalness": 0.0033,
+    "speechiness": 0.0483,
+    "liveness": 0.1258
+   },
+   "z": {
+    "danceability": 0.9146,
+    "energy": -0.0221,
+    "valence": 0.6005,
+    "tempo": 0.9156,
+    "loudness": 0.2598,
+    "acousticness": 0.2029
+   }
+  },
+  {
+   "id": "0cLS7FslBJgsuWwJNRnPWB",
+   "performer": "Lana Del Rey",
+   "artists": [
+    "Lana Del Rey"
+   ],
+   "title": "Doin' Time",
+   "year": 2019,
+   "year_is_draft": true,
+   "era": "2000s+",
+   "album": "Norman Fucking Rockwell!",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0f4f022fa51f13e877aae2e758e241d/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0cLS7FslBJgsuWwJNRnPWB",
+   "preview": {
+    "source": "deezer",
+    "id": 739421482
+   },
+   "notes": "cover of Sublime's Doin' Time",
+   "x": 2.0364,
+   "y": 1.1212,
+   "cluster": 4,
+   "features": {
+    "danceability": 0.6541,
+    "energy": 0.5275,
+    "valence": 0.4759,
+    "tempo": 145.871,
+    "loudness": -9.2661,
+    "acousticness": 0.4792,
+    "instrumentalness": 0.0113,
+    "speechiness": 0.0434,
+    "liveness": 0.1345
+   },
+   "z": {
+    "danceability": 1.2086,
+    "energy": 1.0447,
+    "valence": 0.3797,
+    "tempo": 1.4478,
+    "loudness": 0.8957,
+    "acousticness": -0.937
+   }
+  },
+  {
+   "id": "5xV7bCTvuIcxvB1NcjshNY",
+   "performer": "Doc Watson",
+   "artists": [
+    "Doc Watson",
+    "David Grisman"
+   ],
+   "title": "Summertime",
+   "year": 1997,
+   "year_is_draft": true,
+   "era": "1970s–90s",
+   "album": "Doc & Dawg",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/04506de96e5c60389ea43fab8785c27c/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5xV7bCTvuIcxvB1NcjshNY",
+   "preview": {
+    "source": "deezer",
+    "id": 65936420
+   },
+   "notes": null,
+   "x": -0.4038,
+   "y": 0.8847,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.566,
+    "energy": 0.1578,
+    "valence": 0.3922,
+    "tempo": 131.0162,
+    "loudness": -14.573,
+    "acousticness": 0.9407,
+    "instrumentalness": 0.0246,
+    "speechiness": 0.0415,
+    "liveness": 0.1179
+   },
+   "z": {
+    "danceability": 0.497,
+    "energy": -0.5932,
+    "valence": 0.0049,
+    "tempo": 0.5481,
+    "loudness": -0.0735,
+    "acousticness": 0.7688
+   }
+  },
+  {
+   "id": "4qH8fQ5Ub2r6llHnrRGM3w",
+   "performer": "Billy Stewart",
+   "artists": [
+    "Billy Stewart"
+   ],
+   "title": "Summertime",
+   "year": 1966,
+   "year_is_draft": true,
+   "era": "1960s",
+   "album": "By George And Ira: Red Hot On Gershwin",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/03fbb5194a23f34c5c72f25df18b7d16/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4qH8fQ5Ub2r6llHnrRGM3w",
+   "preview": {
+    "source": "deezer",
+    "id": 606116112
+   },
+   "notes": null,
+   "x": 3.296,
+   "y": -0.4835,
+   "cluster": 5,
+   "features": {
+    "danceability": 0.7095,
+    "energy": 0.66,
+    "valence": 0.8072,
+    "tempo": 111.5891,
+    "loudness": -8.0981,
+    "acousticness": 0.4161,
+    "instrumentalness": 0.0035,
+    "speechiness": 0.0582,
+    "liveness": 0.1391
+   },
+   "z": {
+    "danceability": 1.6562,
+    "energy": 1.6316,
+    "valence": 1.8632,
+    "tempo": -0.6284,
+    "loudness": 1.109,
+    "acousticness": -1.1702
+   }
+  },
+  {
+   "id": "5zquV7va41xkZZNXWBA4Tw",
+   "performer": "Rosinha De Valença",
+   "artists": [
+    "Rosinha De Valença"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Um Violão em Primeiro Plano",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b187c944337dfae3c74fab521de1d13/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5zquV7va41xkZZNXWBA4Tw",
+   "preview": {
+    "source": "deezer",
+    "id": 91932358
+   },
+   "notes": null,
+   "x": 2.4482,
+   "y": 1.1744,
+   "cluster": 4,
+   "features": {
+    "danceability": 0.6537,
+    "energy": 0.5984,
+    "valence": 0.8047,
+    "tempo": 135.5282,
+    "loudness": -9.0297,
+    "acousticness": 0.7505,
+    "instrumentalness": 0.507,
+    "speechiness": 0.062,
+    "liveness": 0.1193
+   },
+   "z": {
+    "danceability": 1.2054,
+    "energy": 1.3587,
+    "valence": 1.852,
+    "tempo": 0.8214,
+    "loudness": 0.9388,
+    "acousticness": 0.0658
+   }
+  },
+  {
+   "id": "7nwBrKmbJrXIV4ouevreFg",
+   "performer": "Mahalia Jackson",
+   "artists": [
+    "Mahalia Jackson"
+   ],
+   "title": "Summertime / Sometimes I Feel Like a Motherless Child",
+   "year": 1956,
+   "year_is_draft": true,
+   "era": "1950s",
+   "album": "Bless This House",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4957c79fac933665261f3f4a909b294f/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7nwBrKmbJrXIV4ouevreFg",
+   "preview": {
+    "source": "deezer",
+    "id": 106249326
+   },
+   "notes": null,
+   "x": -2.0508,
+   "y": 0.6937,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4087,
+    "energy": 0.0299,
+    "valence": 0.1821,
+    "tempo": 132.0931,
+    "loudness": -18.4225,
+    "acousticness": 1.0,
+    "instrumentalness": 0.0156,
+    "speechiness": 0.0428,
+    "liveness": 0.1009
+   },
+   "z": {
+    "danceability": -0.7738,
+    "energy": -1.1598,
+    "valence": -0.9358,
+    "tempo": 0.6134,
+    "loudness": -0.7766,
+    "acousticness": 0.988
+   }
+  },
+  {
+   "id": "25Mld9UGdMqXYDU2x8l3ld",
+   "performer": "Lana Del Rey",
+   "artists": [
+    "Lana Del Rey"
+   ],
+   "title": "Summertime The Gershwin Version",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Summertime The Gershwin Version",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/291c10a676bbb739a3300c6a0844f500/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/25Mld9UGdMqXYDU2x8l3ld",
+   "preview": {
+    "source": "deezer",
+    "id": 1146796312
+   },
+   "notes": null,
+   "x": -1.8453,
+   "y": 0.5829,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3786,
+    "energy": 0.0941,
+    "valence": 0.1656,
+    "tempo": 132.8282,
+    "loudness": -16.8913,
+    "acousticness": 0.9547,
+    "instrumentalness": 0.0312,
+    "speechiness": 0.0331,
+    "liveness": 0.1177
+   },
+   "z": {
+    "danceability": -1.0169,
+    "energy": -0.8753,
+    "valence": -1.0097,
+    "tempo": 0.6579,
+    "loudness": -0.4969,
+    "acousticness": 0.8205
+   }
+  },
+  {
+   "id": "0YRlrc4JzUCXHLS2j5keej",
+   "performer": "Miles Davis",
+   "artists": [
+    "Miles Davis"
+   ],
+   "title": "Summertime - Mono Version",
+   "year": 1958,
+   "year_is_draft": true,
+   "era": "1950s",
+   "album": "Porgy And Bess",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b298830ceeddfca22507ba284fe36d1/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0YRlrc4JzUCXHLS2j5keej",
+   "preview": {
+    "source": "deezer",
+    "id": 872356
+   },
+   "notes": null,
+   "x": -0.6872,
+   "y": 0.0038,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5164,
+    "energy": 0.1291,
+    "valence": 0.2663,
+    "tempo": 122.1855,
+    "loudness": -15.436,
+    "acousticness": 0.7422,
+    "instrumentalness": 0.005,
+    "speechiness": 0.0282,
+    "liveness": 0.0915
+   },
+   "z": {
+    "danceability": 0.0963,
+    "energy": -0.7203,
+    "valence": -0.5588,
+    "tempo": 0.0133,
+    "loudness": -0.2311,
+    "acousticness": 0.0351
+   }
+  },
+  {
+   "id": "4pmkEew2OQX3ZjaaVerw9r",
+   "performer": "T-Pain",
+   "artists": [
+    "T-Pain"
+   ],
+   "title": "Summertime - Live",
+   "year": 2023,
+   "year_is_draft": true,
+   "era": "2000s+",
+   "album": "On Top of The Covers (Live from The Sun Rose)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/113dfe839e8a60297af4777e25236a0d/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4pmkEew2OQX3ZjaaVerw9r",
+   "preview": {
+    "source": "deezer",
+    "id": 2585586772
+   },
+   "notes": null,
+   "x": 0.9779,
+   "y": -0.6893,
+   "cluster": 3,
+   "features": {
+    "danceability": 0.5245,
+    "energy": 0.4367,
+    "valence": 0.4206,
+    "tempo": 116.0114,
+    "loudness": -12.7359,
+    "acousticness": 0.4446,
+    "instrumentalness": 0.0655,
+    "speechiness": 0.0466,
+    "liveness": 0.1337
+   },
+   "z": {
+    "danceability": 0.1617,
+    "energy": 0.6424,
+    "valence": 0.1321,
+    "tempo": -0.3606,
+    "loudness": 0.262,
+    "acousticness": -1.0649
+   }
+  },
+  {
+   "id": "6B19PPleLDXMn3QJjjTLio",
+   "performer": "The Ventures",
+   "artists": [
+    "The Ventures"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Beach Party",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b895330d27206f2b9acca25f154830b/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6B19PPleLDXMn3QJjjTLio",
+   "preview": {
+    "source": "deezer",
+    "id": 1526609722
+   },
+   "notes": null,
+   "x": 1.7953,
+   "y": 0.3954,
+   "cluster": 4,
+   "features": {
+    "danceability": 0.6752,
+    "energy": 0.5573,
+    "valence": 0.6538,
+    "tempo": 120.5288,
+    "loudness": -10.4181,
+    "acousticness": 0.8713,
+    "instrumentalness": 0.5244,
+    "speechiness": 0.0502,
+    "liveness": 0.1474
+   },
+   "z": {
+    "danceability": 1.3791,
+    "energy": 1.1767,
+    "valence": 1.1763,
+    "tempo": -0.087,
+    "loudness": 0.6853,
+    "acousticness": 0.5123
+   }
+  },
+  {
+   "id": "7iHTzy7jtjgY4FplVsWlVE",
+   "performer": "BB Seaton",
+   "artists": [
+    "BB Seaton"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Summertime (Save It For a Rainy Day) - Single",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/76/e9/dd/76e9dd57-e76e-91e5-0f08-53ed6a265246/4050486073124_cover.jpg/500x500bb.jpg",
+   "spotify_url": "https://open.spotify.com/track/7iHTzy7jtjgY4FplVsWlVE",
+   "preview": {
+    "source": "itunes",
+    "id": 519669746
+   },
+   "notes": null,
+   "x": 3.1477,
+   "y": 1.8408,
+   "cluster": 4,
+   "features": {
+    "danceability": 0.632,
+    "energy": 0.6034,
+    "valence": 0.9256,
+    "tempo": 152.9811,
+    "loudness": -9.1799,
+    "acousticness": 0.418,
+    "instrumentalness": 0.0134,
+    "speechiness": 0.102,
+    "liveness": 0.1253
+   },
+   "z": {
+    "danceability": 1.0301,
+    "energy": 1.3809,
+    "valence": 2.3933,
+    "tempo": 1.8784,
+    "loudness": 0.9114,
+    "acousticness": -1.1632
+   }
+  },
+  {
+   "id": "4dNk3kFJjQ8piGnWgxNrsn",
+   "performer": "Bobby Montez",
+   "artists": [
+    "Bobby Montez"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Latin Lounge Essentials",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/24588084f513c5fe1f93dc012e970165/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4dNk3kFJjQ8piGnWgxNrsn",
+   "preview": {
+    "source": "deezer",
+    "id": 60974360
+   },
+   "notes": null,
+   "x": 1.3095,
+   "y": 2.6824,
+   "cluster": 4,
+   "features": {
+    "danceability": 0.6518,
+    "energy": 0.3211,
+    "valence": 0.7972,
+    "tempo": 156.6114,
+    "loudness": -12.65,
+    "acousticness": 0.9198,
+    "instrumentalness": 0.6297,
+    "speechiness": 0.0618,
+    "liveness": 0.1074
+   },
+   "z": {
+    "danceability": 1.1901,
+    "energy": 0.1303,
+    "valence": 1.8184,
+    "tempo": 2.0982,
+    "loudness": 0.2777,
+    "acousticness": 0.6916
+   }
+  },
+  {
+   "id": "7KJEzzstpW9S7QxSYSY4y5",
+   "performer": "Nina Simone",
+   "artists": [
+    "Nina Simone"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Soft Silk - My Baby Just Cares For Me",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bddac5be8f0de0899a74b37ba4be748b/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7KJEzzstpW9S7QxSYSY4y5",
+   "preview": {
+    "source": "deezer",
+    "id": 1137981742
+   },
+   "notes": "preview is a different Nina Simone recording (Spotify 339 s, Deezer 362 s)",
+   "x": -3.1113,
+   "y": 0.2252,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3066,
+    "energy": 0.0703,
+    "valence": 0.1134,
+    "tempo": 128.4282,
+    "loudness": -27.6519,
+    "acousticness": 0.9076,
+    "instrumentalness": 0.8574,
+    "speechiness": 0.0454,
+    "liveness": 0.1186
+   },
+   "z": {
+    "danceability": -1.5986,
+    "energy": -0.9808,
+    "valence": -1.2434,
+    "tempo": 0.3914,
+    "loudness": -2.4621,
+    "acousticness": 0.6465
+   }
+  },
+  {
+   "id": "7M7dVpnyNk0a1omstZbr52",
+   "performer": "The New Stan Getz Quartet",
+   "artists": [
+    "The New Stan Getz Quartet",
+    "George Gershwin"
+   ],
+   "title": "Summertime",
+   "year": 1964,
+   "year_is_draft": true,
+   "era": "1960s",
+   "album": "Getz Au Go Go (Live At Café Au Go Go, 1964 / 2025 Remaster)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de1b04d44efa09057c7db8bca1901eab/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7M7dVpnyNk0a1omstZbr52",
+   "preview": {
+    "source": "deezer",
+    "id": 3255112221
+   },
+   "notes": null,
+   "x": -1.7358,
+   "y": -0.1687,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4337,
+    "energy": 0.113,
+    "valence": 0.2534,
+    "tempo": 116.9818,
+    "loudness": -20.8035,
+    "acousticness": 0.9016,
+    "instrumentalness": 0.0641,
+    "speechiness": 0.0373,
+    "liveness": 0.1048
+   },
+   "z": {
+    "danceability": -0.5718,
+    "energy": -0.7916,
+    "valence": -0.6165,
+    "tempo": -0.3018,
+    "loudness": -1.2114,
+    "acousticness": 0.6243
+   }
+  },
+  {
+   "id": "2Nk9K0BzzExYehbM51uh52",
+   "performer": "Angelique Kidjo",
+   "artists": [
+    "Angelique Kidjo"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Keep On Moving - The Best Of",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08e23073446c7c028f8232ae28075885/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2Nk9K0BzzExYehbM51uh52",
+   "preview": {
+    "source": "deezer",
+    "id": 63317147
+   },
+   "notes": null,
+   "x": -0.644,
+   "y": 1.2519,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.4845,
+    "energy": 0.2218,
+    "valence": 0.2662,
+    "tempo": 144.117,
+    "loudness": -14.3502,
+    "acousticness": 0.8727,
+    "instrumentalness": 0.0047,
+    "speechiness": 0.0488,
+    "liveness": 0.107
+   },
+   "z": {
+    "danceability": -0.1614,
+    "energy": -0.3096,
+    "valence": -0.5592,
+    "tempo": 1.3415,
+    "loudness": -0.0328,
+    "acousticness": 0.5175
+   }
+  },
+  {
+   "id": "4tHVfhJriNeWr7SnmPPvhv",
+   "performer": "West of West",
+   "artists": [
+    "West of West"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Sunbed Chill Out Vol. 2",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/305ce57ea9b469b925f8c156be79e60f/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4tHVfhJriNeWr7SnmPPvhv",
+   "preview": {
+    "source": "deezer",
+    "id": 1016637582
+   },
+   "notes": null,
+   "x": -1.3108,
+   "y": -1.4712,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3878,
+    "energy": 0.2054,
+    "valence": 0.1341,
+    "tempo": 99.8288,
+    "loudness": -14.6459,
+    "acousticness": 0.8157,
+    "instrumentalness": 0.0261,
+    "speechiness": 0.0452,
+    "liveness": 0.1156
+   },
+   "z": {
+    "danceability": -0.9426,
+    "energy": -0.3823,
+    "valence": -1.1507,
+    "tempo": -1.3406,
+    "loudness": -0.0869,
+    "acousticness": 0.3068
+   }
+  },
+  {
+   "id": "6XqtE6pjFSJV3dC7Qlr0t0",
+   "performer": "Doc & Merle Watson",
+   "artists": [
+    "Doc & Merle Watson"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Elementary Doctor Watson",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0bff447545cbafdd9f1ae1e8471e8242/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6XqtE6pjFSJV3dC7Qlr0t0",
+   "preview": {
+    "source": "deezer",
+    "id": 1450510
+   },
+   "notes": null,
+   "x": -0.6977,
+   "y": -0.0224,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5735,
+    "energy": 0.1153,
+    "valence": 0.3665,
+    "tempo": 114.355,
+    "loudness": -16.4187,
+    "acousticness": 0.9264,
+    "instrumentalness": 0.0135,
+    "speechiness": 0.0448,
+    "liveness": 0.1199
+   },
+   "z": {
+    "danceability": 0.5575,
+    "energy": -0.7814,
+    "valence": -0.1101,
+    "tempo": -0.4609,
+    "loudness": -0.4106,
+    "acousticness": 0.7159
+   }
+  },
+  {
+   "id": "4MXCqfCRxubdAgRKDCCvRA",
+   "performer": "The Modern Jazz Quartet",
+   "artists": [
+    "The Modern Jazz Quartet"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Plays George Gershwin's Porgy And Bess",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b99f79f762b64d5a7b7a83bac41cbf4b/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4MXCqfCRxubdAgRKDCCvRA",
+   "preview": {
+    "source": "deezer",
+    "id": 6628738
+   },
+   "notes": null,
+   "x": -2.0265,
+   "y": 0.6144,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4511,
+    "energy": 0.0577,
+    "valence": 0.358,
+    "tempo": 125.9099,
+    "loudness": -24.455,
+    "acousticness": 1.0,
+    "instrumentalness": 0.8324,
+    "speechiness": 0.048,
+    "liveness": 0.1138
+   },
+   "z": {
+    "danceability": -0.4312,
+    "energy": -1.0366,
+    "valence": -0.1482,
+    "tempo": 0.2389,
+    "loudness": -1.8783,
+    "acousticness": 0.988
+   }
+  },
+  {
+   "id": "7mf3iTIdmhueJXHTceXPQ9",
+   "performer": "The Wailin' Jennys",
+   "artists": [
+    "The Wailin' Jennys"
+   ],
+   "title": "Summertime",
+   "year": 2009,
+   "year_is_draft": true,
+   "era": "2000s+",
+   "album": "Live at the Mauch Chunk Opera House",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/747690b3d401f1c6467be44d0e0bea37/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7mf3iTIdmhueJXHTceXPQ9",
+   "preview": {
+    "source": "deezer",
+    "id": 611224492
+   },
+   "notes": null,
+   "x": -1.2768,
+   "y": 0.0811,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.4574,
+    "energy": 0.1099,
+    "valence": 0.1937,
+    "tempo": 124.3644,
+    "loudness": -16.5172,
+    "acousticness": 0.8199,
+    "instrumentalness": 0.0084,
+    "speechiness": 0.1447,
+    "liveness": 0.1378
+   },
+   "z": {
+    "danceability": -0.3804,
+    "energy": -0.8054,
+    "valence": -0.8839,
+    "tempo": 0.1453,
+    "loudness": -0.4286,
+    "acousticness": 0.3223
+   }
+  },
+  {
+   "id": "2Tytxn0kGCllrNVPcRYgiV",
+   "performer": "Renee Olstead",
+   "artists": [
+    "Renee Olstead"
+   ],
+   "title": "Summertime",
+   "year": 2004,
+   "year_is_draft": true,
+   "era": "2000s+",
+   "album": "Renee Olstead",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68ac53fad40569fa7b38dc3ba9b72de5/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2Tytxn0kGCllrNVPcRYgiV",
+   "preview": {
+    "source": "deezer",
+    "id": 786691
+   },
+   "notes": null,
+   "x": -1.2259,
+   "y": 0.3197,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5044,
+    "energy": 0.0753,
+    "valence": 0.2861,
+    "tempo": 123.5133,
+    "loudness": -17.4492,
+    "acousticness": 0.912,
+    "instrumentalness": 0.0198,
+    "speechiness": 0.0551,
+    "liveness": 0.108
+   },
+   "z": {
+    "danceability": -0.0007,
+    "energy": -0.9586,
+    "valence": -0.4701,
+    "tempo": 0.0938,
+    "loudness": -0.5988,
+    "acousticness": 0.6627
+   }
+  },
+  {
+   "id": "0lvTAaeb83luNcLYGCKEDS",
+   "performer": "Scarlett Johansson",
+   "artists": [
+    "Scarlett Johansson"
+   ],
+   "title": "Summertime",
+   "year": 2009,
+   "year_is_draft": true,
+   "era": "2000s+",
+   "album": "Unexpected Dreams - Songs From The Stars",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b90edeaa95e9a0aa742195c329961c9/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0lvTAaeb83luNcLYGCKEDS",
+   "preview": {
+    "source": "deezer",
+    "id": 724551
+   },
+   "notes": null,
+   "x": -1.6533,
+   "y": -0.6908,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4389,
+    "energy": 0.0781,
+    "valence": 0.1929,
+    "tempo": 108.9452,
+    "loudness": -17.9827,
+    "acousticness": 0.8761,
+    "instrumentalness": 0.0151,
+    "speechiness": 0.0412,
+    "liveness": 0.1075
+   },
+   "z": {
+    "danceability": -0.5298,
+    "energy": -0.9462,
+    "valence": -0.8874,
+    "tempo": -0.7885,
+    "loudness": -0.6963,
+    "acousticness": 0.53
+   }
+  },
+  {
+   "id": "6z0TyysGGYIwMpz5BgZhNZ",
+   "performer": "Duke Ellington",
+   "artists": [
+    "Duke Ellington"
+   ],
+   "title": "Summertime",
+   "year": 1956,
+   "year_is_draft": true,
+   "era": "1950s",
+   "album": "Duke Ellington Presents… (Remastered 2014)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/115aebf39c27ef80f313a473facacb64/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6z0TyysGGYIwMpz5BgZhNZ",
+   "preview": {
+    "source": "deezer",
+    "id": 2788442102
+   },
+   "notes": null,
+   "x": -0.4252,
+   "y": -1.8632,
+   "cluster": 3,
+   "features": {
+    "danceability": 0.4191,
+    "energy": 0.2718,
+    "valence": 0.2045,
+    "tempo": 96.8011,
+    "loudness": -13.2085,
+    "acousticness": 0.5606,
+    "instrumentalness": 0.8408,
+    "speechiness": 0.0398,
+    "liveness": 0.1206
+   },
+   "z": {
+    "danceability": -0.6897,
+    "energy": -0.0881,
+    "valence": -0.8355,
+    "tempo": -1.524,
+    "loudness": 0.1757,
+    "acousticness": -0.6361
+   }
+  },
+  {
+   "id": "1E3TzJD7KXG9iY2zKRsjej",
+   "performer": "Annie Lennox",
+   "artists": [
+    "Annie Lennox"
+   ],
+   "title": "Summertime",
+   "year": 2014,
+   "year_is_draft": true,
+   "era": "2000s+",
+   "album": "Nostalgia",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b29ac0e4b039dab0d7e0ace0a0bca502/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/1E3TzJD7KXG9iY2zKRsjej",
+   "preview": {
+    "source": "deezer",
+    "id": 87886583
+   },
+   "notes": null,
+   "x": -2.0177,
+   "y": -0.3037,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3982,
+    "energy": 0.0619,
+    "valence": 0.1364,
+    "tempo": 116.1333,
+    "loudness": -17.6224,
+    "acousticness": 0.961,
+    "instrumentalness": 0.03,
+    "speechiness": 0.0397,
+    "liveness": 0.1113
+   },
+   "z": {
+    "danceability": -0.8586,
+    "energy": -1.018,
+    "valence": -1.1404,
+    "tempo": -0.3532,
+    "loudness": -0.6304,
+    "acousticness": 0.8438
+   }
+  },
+  {
+   "id": "1Dc14MP8y19FcLDV7ufzql",
+   "performer": "Fantasia",
+   "artists": [
+    "Fantasia"
+   ],
+   "title": "Summertime",
+   "year": 2004,
+   "year_is_draft": true,
+   "era": "2000s+",
+   "album": "I Believe",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa1fb74d37cf8e8ee608848a1c34ab6/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/1Dc14MP8y19FcLDV7ufzql",
+   "preview": {
+    "source": "deezer",
+    "id": 13177131
+   },
+   "notes": null,
+   "x": 1.3948,
+   "y": -1.2001,
+   "cluster": 3,
+   "features": {
+    "danceability": 0.5211,
+    "energy": 0.5234,
+    "valence": 0.3363,
+    "tempo": 109.6072,
+    "loudness": -7.6723,
+    "acousticness": 0.4526,
+    "instrumentalness": 0.0,
+    "speechiness": 0.0389,
+    "liveness": 0.1372
+   },
+   "z": {
+    "danceability": 0.1342,
+    "energy": 1.0265,
+    "valence": -0.2453,
+    "tempo": -0.7484,
+    "loudness": 1.1867,
+    "acousticness": -1.0353
+   }
+  },
+  {
+   "id": "4PN5gbJNYWx9yQ6hJepPbG",
+   "performer": "Sidney Bechet",
+   "artists": [
+    "Sidney Bechet"
+   ],
+   "title": "Summertime",
+   "year": 1939,
+   "year_is_draft": true,
+   "era": "1930s–40s",
+   "album": "Classics in Swingtime (2026 Remaster)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a361cf1d3b408db3b3d26e38f94393b2/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4PN5gbJNYWx9yQ6hJepPbG",
+   "preview": {
+    "source": "deezer",
+    "id": 4202660872
+   },
+   "notes": null,
+   "x": -0.4905,
+   "y": -1.0941,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6152,
+    "energy": 0.1066,
+    "valence": 0.4671,
+    "tempo": 91.9388,
+    "loudness": -17.4716,
+    "acousticness": 0.9104,
+    "instrumentalness": 0.0471,
+    "speechiness": 0.0683,
+    "liveness": 0.125
+   },
+   "z": {
+    "danceability": 0.8944,
+    "energy": -0.82,
+    "valence": 0.3403,
+    "tempo": -1.8184,
+    "loudness": -0.6029,
+    "acousticness": 0.6568
+   }
+  },
+  {
+   "id": "7hPTKT0j7mEn9lBKerFtit",
+   "performer": "Kat Edmonson",
+   "artists": [
+    "Kat Edmonson"
+   ],
+   "title": "Summertime",
+   "year": 2009,
+   "year_is_draft": true,
+   "era": "2000s+",
+   "album": "Take To The Sky",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/edcd27c8680fd7c2bb9be44e3bcef41a/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7hPTKT0j7mEn9lBKerFtit",
+   "preview": {
+    "source": "deezer",
+    "id": 7108570
+   },
+   "notes": null,
+   "x": -1.0503,
+   "y": -0.791,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5815,
+    "energy": 0.0966,
+    "valence": 0.2276,
+    "tempo": 102.0992,
+    "loudness": -16.4164,
+    "acousticness": 0.9478,
+    "instrumentalness": 0.0385,
+    "speechiness": 0.0472,
+    "liveness": 0.1089
+   },
+   "z": {
+    "danceability": 0.6222,
+    "energy": -0.8643,
+    "valence": -0.7321,
+    "tempo": -1.2031,
+    "loudness": -0.4102,
+    "acousticness": 0.795
+   }
+  },
+  {
+   "id": "1lQhmlccfaJNSwnxgGVANn",
+   "performer": "Me First and the Gimme Gimmes",
+   "artists": [
+    "Me First and the Gimme Gimmes"
+   ],
+   "title": "Summertime",
+   "year": 1999,
+   "year_is_draft": true,
+   "era": "1970s–90s",
+   "album": "Are a Drag",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/26231ba2c960d19664aace7d01745a26/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/1lQhmlccfaJNSwnxgGVANn",
+   "preview": {
+    "source": "deezer",
+    "id": 3472447401
+   },
+   "notes": null,
+   "x": 2.1137,
+   "y": -0.4903,
+   "cluster": 3,
+   "features": {
+    "danceability": 0.4342,
+    "energy": 0.7047,
+    "valence": 0.332,
+    "tempo": 134.8455,
+    "loudness": -7.8506,
+    "acousticness": 0.0569,
+    "instrumentalness": 0.0165,
+    "speechiness": 0.0583,
+    "liveness": 0.1658
+   },
+   "z": {
+    "danceability": -0.5678,
+    "energy": 1.8297,
+    "valence": -0.2646,
+    "tempo": 0.7801,
+    "loudness": 1.1542,
+    "acousticness": -2.4979
+   }
+  },
+  {
+   "id": "11U5AfN8lOHzo1zjUw8jgZ",
+   "performer": "Lena Horne",
+   "artists": [
+    "Lena Horne"
+   ],
+   "title": "Summertime",
+   "year": 1959,
+   "year_is_draft": true,
+   "era": "1950s",
+   "album": "Stormy Weather (Expanded Edition)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3a7f43248c8010e1cf28d252b5df26a7/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/11U5AfN8lOHzo1zjUw8jgZ",
+   "preview": {
+    "source": "deezer",
+    "id": 964201
+   },
+   "notes": null,
+   "x": 0.2886,
+   "y": 0.1587,
+   "cluster": 3,
+   "features": {
+    "danceability": 0.4215,
+    "energy": 0.4196,
+    "valence": 0.3859,
+    "tempo": 126.7431,
+    "loudness": -9.2369,
+    "acousticness": 0.8242,
+    "instrumentalness": 0.0077,
+    "speechiness": 0.0308,
+    "liveness": 0.139
+   },
+   "z": {
+    "danceability": -0.6704,
+    "energy": 0.5666,
+    "valence": -0.0233,
+    "tempo": 0.2894,
+    "loudness": 0.901,
+    "acousticness": 0.3382
+   }
+  },
+  {
+   "id": "2DhUfgd0W13gEJfAaHrHmw",
+   "performer": "Sarah Vaughan",
+   "artists": [
+    "Sarah Vaughan"
+   ],
+   "title": "Summertime - UFO Remix",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Verve Remixed",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33f85479b4b76dd4eb445f80f25655de/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2DhUfgd0W13gEJfAaHrHmw",
+   "preview": {
+    "source": "deezer",
+    "id": 2540323
+   },
+   "notes": null,
+   "x": 3.399,
+   "y": -0.4729,
+   "cluster": 5,
+   "features": {
+    "danceability": 0.6322,
+    "energy": 0.7906,
+    "valence": 0.4664,
+    "tempo": 129.6415,
+    "loudness": -6.1828,
+    "acousticness": 0.0364,
+    "instrumentalness": 0.7457,
+    "speechiness": 0.0721,
+    "liveness": 0.158
+   },
+   "z": {
+    "danceability": 1.0317,
+    "energy": 2.2102,
+    "valence": 0.3372,
+    "tempo": 0.4649,
+    "loudness": 1.4588,
+    "acousticness": -2.5737
+   }
+  },
+  {
+   "id": "30dydXgktpecBryXxT71XD",
+   "performer": "Booker T. & the M.G.'s",
+   "artists": [
+    "Booker T. & the M.G.'s"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "The Best Of...",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5961c0c44dd45a1669f2a735f5355b86/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/30dydXgktpecBryXxT71XD",
+   "preview": {
+    "source": "deezer",
+    "id": 748023
+   },
+   "notes": null,
+   "x": -2.8207,
+   "y": -1.1112,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4272,
+    "energy": 0.0398,
+    "valence": 0.1204,
+    "tempo": 99.535,
+    "loudness": -26.5411,
+    "acousticness": 0.9711,
+    "instrumentalness": 0.917,
+    "speechiness": 0.0496,
+    "liveness": 0.1068
+   },
+   "z": {
+    "danceability": -0.6243,
+    "energy": -1.1159,
+    "valence": -1.2121,
+    "tempo": -1.3584,
+    "loudness": -2.2593,
+    "acousticness": 0.8812
+   }
+  },
+  {
+   "id": "5QumkfFPdLSTyHEfub7IU0",
+   "performer": "Fausto Papetti",
+   "artists": [
+    "Fausto Papetti"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Somethin' Saxy",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/af768ccac826d6c8ec660ee62ca20716/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5QumkfFPdLSTyHEfub7IU0",
+   "preview": {
+    "source": "deezer",
+    "id": 886718662
+   },
+   "notes": null,
+   "x": -0.0602,
+   "y": -0.9647,
+   "cluster": 3,
+   "features": {
+    "danceability": 0.3558,
+    "energy": 0.3677,
+    "valence": 0.2745,
+    "tempo": 116.9139,
+    "loudness": -13.1686,
+    "acousticness": 0.4388,
+    "instrumentalness": 0.7795,
+    "speechiness": 0.0397,
+    "liveness": 0.1399
+   },
+   "z": {
+    "danceability": -1.2011,
+    "energy": 0.3367,
+    "valence": -0.5221,
+    "tempo": -0.3059,
+    "loudness": 0.1829,
+    "acousticness": -1.0863
+   }
+  },
+  {
+   "id": "7Cmzlc1emZxKrvyDoWvnPH",
+   "performer": "Fanfare Ciocarlia",
+   "artists": [
+    "Fanfare Ciocarlia"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "20",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d896e82e639e3d3afbb49b05db2930c9/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7Cmzlc1emZxKrvyDoWvnPH",
+   "preview": {
+    "source": "deezer",
+    "id": 488168982
+   },
+   "notes": null,
+   "x": 1.6786,
+   "y": -0.454,
+   "cluster": 4,
+   "features": {
+    "danceability": 0.6017,
+    "energy": 0.4594,
+    "valence": 0.6606,
+    "tempo": 107.9391,
+    "loudness": -8.0809,
+    "acousticness": 0.7659,
+    "instrumentalness": 0.0,
+    "speechiness": 0.0727,
+    "liveness": 0.1515
+   },
+   "z": {
+    "danceability": 0.7853,
+    "energy": 0.743,
+    "valence": 1.2067,
+    "tempo": -0.8494,
+    "loudness": 1.1121,
+    "acousticness": 0.1227
+   }
+  },
+  {
+   "id": "2bPeAxNC1S1C359ds8Tw3X",
+   "performer": "Albert Ayler",
+   "artists": [
+    "Albert Ayler"
+   ],
+   "title": "Summertime",
+   "year": 1963,
+   "year_is_draft": true,
+   "era": "1960s",
+   "album": "Spiritual Jazz 4: Americans in Europe",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3aafa89f966de1ad261a6fbf7cb973ee/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2bPeAxNC1S1C359ds8Tw3X",
+   "preview": {
+    "source": "deezer",
+    "id": 1502698702
+   },
+   "notes": "preview from Deezer version 13 s longer than Spotify's (likely same recording, different ending)",
+   "x": -0.2166,
+   "y": 0.2945,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5756,
+    "energy": 0.2075,
+    "valence": 0.4059,
+    "tempo": 120.006,
+    "loudness": -13.8344,
+    "acousticness": 0.954,
+    "instrumentalness": 0.2527,
+    "speechiness": 0.0458,
+    "liveness": 0.1137
+   },
+   "z": {
+    "danceability": 0.5745,
+    "energy": -0.373,
+    "valence": 0.0663,
+    "tempo": -0.1187,
+    "loudness": 0.0614,
+    "acousticness": 0.818
+   }
+  },
+  {
+   "id": "0cT4DcsibPLP3Dklk4Z8rj",
+   "performer": "Herbert Katz Quintet",
+   "artists": [
+    "Herbert Katz Quintet"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "The Albert Ayler Story",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/e8/e4/74e8e4a9-a870-feed-0de2-eafda6c121c5/ESPDISK4072DI.jpg/500x500bb.jpg",
+   "spotify_url": "https://open.spotify.com/track/0cT4DcsibPLP3Dklk4Z8rj",
+   "preview": {
+    "source": "itunes",
+    "id": 1032375623
+   },
+   "notes": null,
+   "x": -0.1971,
+   "y": 0.2803,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.566,
+    "energy": 0.1818,
+    "valence": 0.3263,
+    "tempo": 125.8352,
+    "loudness": -14.6871,
+    "acousticness": 0.7318,
+    "instrumentalness": 0.0127,
+    "speechiness": 0.061,
+    "liveness": 0.1104
+   },
+   "z": {
+    "danceability": 0.497,
+    "energy": -0.4868,
+    "valence": -0.2901,
+    "tempo": 0.2344,
+    "loudness": -0.0944,
+    "acousticness": -0.0033
+   }
+  },
+  {
+   "id": "3LfBPWyTz2M8PCUZheSedI",
+   "performer": "Sonny & Cher",
+   "artists": [
+    "Sonny & Cher"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "The Wonderous World Of Sonny & Cher",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/03e8862862cf1f8fd99ea3ae46756ce4/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3LfBPWyTz2M8PCUZheSedI",
+   "preview": {
+    "source": "deezer",
+    "id": 744344
+   },
+   "notes": null,
+   "x": 3.2267,
+   "y": -1.2631,
+   "cluster": 5,
+   "features": {
+    "danceability": 0.5891,
+    "energy": 0.6797,
+    "valence": 0.7222,
+    "tempo": 107.048,
+    "loudness": -6.7289,
+    "acousticness": 0.1752,
+    "instrumentalness": 0.0,
+    "speechiness": 0.0333,
+    "liveness": 0.1598
+   },
+   "z": {
+    "danceability": 0.6836,
+    "energy": 1.7189,
+    "valence": 1.4826,
+    "tempo": -0.9034,
+    "loudness": 1.359,
+    "acousticness": -2.0607
+   }
+  },
+  {
+   "id": "7yVoQukGIMtGCnGW55DGUm",
+   "performer": "Lainie Kazan",
+   "artists": [
+    "Lainie Kazan"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Lainie Kazan",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c5faa41504d2e98232d1389b804f2567/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7yVoQukGIMtGCnGW55DGUm",
+   "preview": {
+    "source": "deezer",
+    "id": 2595493372
+   },
+   "notes": null,
+   "x": 0.5526,
+   "y": -0.2219,
+   "cluster": 3,
+   "features": {
+    "danceability": 0.3571,
+    "energy": 0.5209,
+    "valence": 0.4241,
+    "tempo": 122.85,
+    "loudness": -8.0035,
+    "acousticness": 0.7661,
+    "instrumentalness": 0.0078,
+    "speechiness": 0.0345,
+    "liveness": 0.1906
+   },
+   "z": {
+    "danceability": -1.1906,
+    "energy": 1.0154,
+    "valence": 0.1478,
+    "tempo": 0.0536,
+    "loudness": 1.1262,
+    "acousticness": 0.1234
+   }
+  },
+  {
+   "id": "7Hi0NTfHWFTjBrIPNEsvWB",
+   "performer": "Fun Boy Three",
+   "artists": [
+    "Fun Boy Three"
+   ],
+   "title": "Summertime - Extended 12\" Mix",
+   "year": 1982,
+   "year_is_draft": true,
+   "era": "1970s–90s",
+   "album": "Fun Boy Three",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd3d286c26b8cbb4d3eefc73b08e2b4d/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7Hi0NTfHWFTjBrIPNEsvWB",
+   "preview": {
+    "source": "deezer",
+    "id": 1787668347
+   },
+   "notes": null,
+   "x": 2.1744,
+   "y": 0.2648,
+   "cluster": 4,
+   "features": {
+    "danceability": 0.7189,
+    "energy": 0.5803,
+    "valence": 0.7011,
+    "tempo": 117.5278,
+    "loudness": -10.1625,
+    "acousticness": 0.8229,
+    "instrumentalness": 0.0445,
+    "speechiness": 0.0507,
+    "liveness": 0.1416
+   },
+   "z": {
+    "danceability": 1.7321,
+    "energy": 1.2786,
+    "valence": 1.3881,
+    "tempo": -0.2687,
+    "loudness": 0.7319,
+    "acousticness": 0.3334
+   }
+  },
+  {
+   "id": "6gNwm165L4q9uVVTwM2Xrw",
+   "performer": "The Walker Brothers",
+   "artists": [
+    "The Walker Brothers"
+   ],
+   "title": "Summertime",
+   "year": 1965,
+   "year_is_draft": true,
+   "era": "1960s",
+   "album": "Portrait (Deluxe Edition)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3166f4ce7f46092f25e1b475d4c8ce57/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6gNwm165L4q9uVVTwM2Xrw",
+   "preview": {
+    "source": "deezer",
+    "id": 700709332
+   },
+   "notes": null,
+   "x": -1.6851,
+   "y": -0.5499,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3867,
+    "energy": 0.0974,
+    "valence": 0.2145,
+    "tempo": 111.4172,
+    "loudness": -16.3634,
+    "acousticness": 0.9348,
+    "instrumentalness": 0.0166,
+    "speechiness": 0.0372,
+    "liveness": 0.1302
+   },
+   "z": {
+    "danceability": -0.9515,
+    "energy": -0.8607,
+    "valence": -0.7907,
+    "tempo": -0.6388,
+    "loudness": -0.4005,
+    "acousticness": 0.747
+   }
+  },
+  {
+   "id": "0hGAnrrap2GpetDQOKb0LU",
+   "performer": "Dennis DeYoung",
+   "artists": [
+    "Dennis DeYoung"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "10 On Broadway",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c77fbb227a1c8da643805888b0faa271/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0hGAnrrap2GpetDQOKb0LU",
+   "preview": {
+    "source": "deezer",
+    "id": 675649
+   },
+   "notes": null,
+   "x": -0.8229,
+   "y": 0.8102,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5028,
+    "energy": 0.1343,
+    "valence": 0.2164,
+    "tempo": 136.5716,
+    "loudness": -14.3015,
+    "acousticness": 0.8304,
+    "instrumentalness": 0.0031,
+    "speechiness": 0.043,
+    "liveness": 0.1048
+   },
+   "z": {
+    "danceability": -0.0136,
+    "energy": -0.6973,
+    "valence": -0.7822,
+    "tempo": 0.8846,
+    "loudness": -0.024,
+    "acousticness": 0.3611
+   }
+  },
+  {
+   "id": "60dhNWYYf8Lupp69SNGSA1",
+   "performer": "Big Time Sarah And The BTS Express",
+   "artists": [
+    "Big Time Sarah And The BTS Express"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Lay It On 'Em Girls",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4af07deda956942ab56de0e4094a3b1c/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/60dhNWYYf8Lupp69SNGSA1",
+   "preview": {
+    "source": "deezer",
+    "id": 11153326
+   },
+   "notes": null,
+   "x": 1.2421,
+   "y": 2.1573,
+   "cluster": 4,
+   "features": {
+    "danceability": 0.5612,
+    "energy": 0.31,
+    "valence": 0.4722,
+    "tempo": 166.8342,
+    "loudness": -11.6773,
+    "acousticness": 0.372,
+    "instrumentalness": 0.1897,
+    "speechiness": 0.049,
+    "liveness": 0.1123
+   },
+   "z": {
+    "danceability": 0.4582,
+    "energy": 0.0811,
+    "valence": 0.3632,
+    "tempo": 2.7173,
+    "loudness": 0.4553,
+    "acousticness": -1.3332
+   }
+  },
+  {
+   "id": "1NhKAakE0UawNoKlVXws24",
+   "performer": "Jason Rebello",
+   "artists": [
+    "Jason Rebello"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Make It Real",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e46fe021ed2c7ff56578fe7de5201980/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/1NhKAakE0UawNoKlVXws24",
+   "preview": {
+    "source": "deezer",
+    "id": 13177259
+   },
+   "notes": null,
+   "x": -0.1517,
+   "y": 0.0834,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5872,
+    "energy": 0.1952,
+    "valence": 0.4565,
+    "tempo": 117.7382,
+    "loudness": -17.0505,
+    "acousticness": 0.7967,
+    "instrumentalness": 0.0208,
+    "speechiness": 0.0843,
+    "liveness": 0.1367
+   },
+   "z": {
+    "danceability": 0.6682,
+    "energy": -0.4275,
+    "valence": 0.2929,
+    "tempo": -0.256,
+    "loudness": -0.526,
+    "acousticness": 0.2365
+   }
+  },
+  {
+   "id": "1XF21mYSZ0B2llwNWbBX8m",
+   "performer": "Smoma",
+   "artists": [
+    "Smoma"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Songs to Remember",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffaab44e38a06307ed7e162e5df873b8/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/1XF21mYSZ0B2llwNWbBX8m",
+   "preview": {
+    "source": "deezer",
+    "id": 2841684
+   },
+   "notes": null,
+   "x": 4.6827,
+   "y": -0.3741,
+   "cluster": 5,
+   "features": {
+    "danceability": 0.7267,
+    "energy": 0.8586,
+    "valence": 0.8426,
+    "tempo": 122.6979,
+    "loudness": -5.1477,
+    "acousticness": 0.0459,
+    "instrumentalness": 0.009,
+    "speechiness": 0.048,
+    "liveness": 0.123
+   },
+   "z": {
+    "danceability": 1.7951,
+    "energy": 2.5115,
+    "valence": 2.0217,
+    "tempo": 0.0444,
+    "loudness": 1.6478,
+    "acousticness": -2.5386
+   }
+  },
+  {
+   "id": "0eN8NDK8du5jB0vHftkait",
+   "performer": "Tok Tok Tok",
+   "artists": [
+    "Tok Tok Tok"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Gershwin With Strings",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3fbca80817212830bc68fbd7a6cd05f3/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0eN8NDK8du5jB0vHftkait",
+   "preview": {
+    "source": "deezer",
+    "id": 3713434872
+   },
+   "notes": null,
+   "x": 0.228,
+   "y": 0.267,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6125,
+    "energy": 0.1946,
+    "valence": 0.275,
+    "tempo": 129.2663,
+    "loudness": -13.5978,
+    "acousticness": 0.5675,
+    "instrumentalness": 0.0224,
+    "speechiness": 0.0528,
+    "liveness": 0.1078
+   },
+   "z": {
+    "danceability": 0.8726,
+    "energy": -0.4301,
+    "valence": -0.5198,
+    "tempo": 0.4422,
+    "loudness": 0.1046,
+    "acousticness": -0.6106
+   }
+  },
+  {
+   "id": "1B7iyRqm0HblZsE1C8kE7y",
+   "performer": "Frances Faye",
+   "artists": [
+    "Frances Faye"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "No Reservations (Expanded Edition)",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/d7/ec/f1d7ec83-bd5e-1f64-4fd7-11f9ccd2f078/00602567584124.rgb.jpg/500x500bb.jpg",
+   "spotify_url": "https://open.spotify.com/track/1B7iyRqm0HblZsE1C8kE7y",
+   "preview": {
+    "source": "itunes",
+    "id": 1386353999
+   },
+   "notes": null,
+   "x": 2.8847,
+   "y": 0.3673,
+   "cluster": 4,
+   "features": {
+    "danceability": 0.7157,
+    "energy": 0.5402,
+    "valence": 0.9047,
+    "tempo": 118.2412,
+    "loudness": -7.8682,
+    "acousticness": 0.6888,
+    "instrumentalness": 0.003,
+    "speechiness": 0.0926,
+    "liveness": 0.104
+   },
+   "z": {
+    "danceability": 1.7063,
+    "energy": 1.1009,
+    "valence": 2.2997,
+    "tempo": -0.2255,
+    "loudness": 1.151,
+    "acousticness": -0.1623
+   }
+  },
+  {
+   "id": "3umB3aX3AWA4SWxtG6asRb",
+   "performer": "The Buckinghams",
+   "artists": [
+    "The Buckinghams"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Kind of a Drag (Expanded Edition)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/03c919b57eec8f0d75e2e259fe2d38bd/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3umB3aX3AWA4SWxtG6asRb",
+   "preview": {
+    "source": "deezer",
+    "id": 142748114
+   },
+   "notes": null,
+   "x": 0.3262,
+   "y": 1.7495,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.424,
+    "energy": 0.2968,
+    "valence": 0.606,
+    "tempo": 150.9217,
+    "loudness": -12.2723,
+    "acousticness": 0.784,
+    "instrumentalness": 0.0075,
+    "speechiness": 0.0296,
+    "liveness": 0.1362
+   },
+   "z": {
+    "danceability": -0.6502,
+    "energy": 0.0226,
+    "valence": 0.9623,
+    "tempo": 1.7537,
+    "loudness": 0.3466,
+    "acousticness": 0.1896
+   }
+  },
+  {
+   "id": "4qOmCa9X92UUxYHKGPaBeM",
+   "performer": "The Twilight Singers",
+   "artists": [
+    "The Twilight Singers"
+   ],
+   "title": "Summertime",
+   "year": 2004,
+   "year_is_draft": true,
+   "era": "2000s+",
+   "album": "She Loves You",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39375ef5f2079ed7e80015160752f830/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4qOmCa9X92UUxYHKGPaBeM",
+   "preview": {
+    "source": "deezer",
+    "id": 2629584602
+   },
+   "notes": null,
+   "x": -2.1952,
+   "y": -1.1101,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3234,
+    "energy": 0.1225,
+    "valence": 0.1278,
+    "tempo": 105.3184,
+    "loudness": -19.2063,
+    "acousticness": 0.8797,
+    "instrumentalness": 0.1262,
+    "speechiness": 0.0361,
+    "liveness": 0.1167
+   },
+   "z": {
+    "danceability": -1.4628,
+    "energy": -0.7495,
+    "valence": -1.1789,
+    "tempo": -1.0082,
+    "loudness": -0.9197,
+    "acousticness": 0.5433
+   }
+  },
+  {
+   "id": "4F8k7mgRdwo4aLFRjj1DaF",
+   "performer": "James Brown",
+   "artists": [
+    "James Brown"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Mutha's Nature",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/775282981659938b438544c453dc91b2/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4F8k7mgRdwo4aLFRjj1DaF",
+   "preview": {
+    "source": "deezer",
+    "id": 81836302
+   },
+   "notes": null,
+   "x": -0.1451,
+   "y": 0.2444,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5113,
+    "energy": 0.2927,
+    "valence": 0.3439,
+    "tempo": 126.7025,
+    "loudness": -14.7997,
+    "acousticness": 0.7539,
+    "instrumentalness": 0.0661,
+    "speechiness": 0.0743,
+    "liveness": 0.1277
+   },
+   "z": {
+    "danceability": 0.0551,
+    "energy": 0.0045,
+    "valence": -0.2113,
+    "tempo": 0.2869,
+    "loudness": -0.1149,
+    "acousticness": 0.0783
+   }
+  },
+  {
+   "id": "4PwMetKhBeRyOfzj3s4wtT",
+   "performer": "Ethel Waters",
+   "artists": [
+    "Ethel Waters"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Presenting Ethel Waters",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80543eaa55253f75a2ce2525fe798b40/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4PwMetKhBeRyOfzj3s4wtT",
+   "preview": {
+    "source": "deezer",
+    "id": 1555561492
+   },
+   "notes": null,
+   "x": -0.2841,
+   "y": 1.0756,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.4959,
+    "energy": 0.183,
+    "valence": 0.4697,
+    "tempo": 134.4031,
+    "loudness": -12.4298,
+    "acousticness": 0.9731,
+    "instrumentalness": 0.0058,
+    "speechiness": 0.0858,
+    "liveness": 0.1383
+   },
+   "z": {
+    "danceability": -0.0693,
+    "energy": -0.4815,
+    "valence": 0.352,
+    "tempo": 0.7533,
+    "loudness": 0.3179,
+    "acousticness": 0.8886
+   }
+  },
+  {
+   "id": "68TaHJltl3UYHjOQYvYwiu",
+   "performer": "Willie Nelson",
+   "artists": [
+    "Willie Nelson"
+   ],
+   "title": "Summertime",
+   "year": 2016,
+   "year_is_draft": true,
+   "era": "2000s+",
+   "album": "Summertime: Willie Nelson Sings Gershwin",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3e7521d336ea1111aea3c646dc3ee917/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/68TaHJltl3UYHjOQYvYwiu",
+   "preview": {
+    "source": "deezer",
+    "id": 119870932
+   },
+   "notes": null,
+   "x": -0.445,
+   "y": 0.9225,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.4912,
+    "energy": 0.2465,
+    "valence": 0.2443,
+    "tempo": 139.9909,
+    "loudness": -13.3499,
+    "acousticness": 0.8118,
+    "instrumentalness": 0.0725,
+    "speechiness": 0.0502,
+    "liveness": 0.1099
+   },
+   "z": {
+    "danceability": -0.1073,
+    "energy": -0.2002,
+    "valence": -0.6573,
+    "tempo": 1.0917,
+    "loudness": 0.1498,
+    "acousticness": 0.2924
+   }
+  },
+  {
+   "id": "5rM0K6lM6copSHIN4CNTad",
+   "performer": "Billy Strings",
+   "artists": [
+    "Billy Strings",
+    "Don Julin"
+   ],
+   "title": "Summertime",
+   "year": 2013,
+   "year_is_draft": true,
+   "era": "2000s+",
+   "album": "Rock Of Ages",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6eb7c1a3531ead010aad596f87eb13ae/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5rM0K6lM6copSHIN4CNTad",
+   "preview": {
+    "source": "deezer",
+    "id": 73433473
+   },
+   "notes": null,
+   "x": -0.9444,
+   "y": -0.252,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.4939,
+    "energy": 0.1396,
+    "valence": 0.4585,
+    "tempo": 111.1971,
+    "loudness": -19.8272,
+    "acousticness": 0.8702,
+    "instrumentalness": 0.6284,
+    "speechiness": 0.0456,
+    "liveness": 0.1121
+   },
+   "z": {
+    "danceability": -0.0855,
+    "energy": -0.6738,
+    "valence": 0.3018,
+    "tempo": -0.6521,
+    "loudness": -1.0331,
+    "acousticness": 0.5082
+   }
+  },
+  {
+   "id": "7rTU4UoVvRDrX6HFK96cng",
+   "performer": "Helen Jepson",
+   "artists": [
+    "George Gershwin",
+    "Helen Jepson",
+    "Alexander Smallens",
+    "Orchestra and Chorus of the New York Production"
+   ],
+   "title": "Porgy and Bess, Act I Scene 1: Summertime (Recorded 1935)",
+   "year": 1935,
+   "year_is_draft": false,
+   "era": "1930s–40s",
+   "album": "Lawrence Tibbett: From Broadway to Hollywood",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f43a53ca7817e24fb2eb641f4439ea30/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7rTU4UoVvRDrX6HFK96cng",
+   "preview": {
+    "source": "deezer",
+    "id": 121391276
+   },
+   "notes": null,
+   "x": -2.7428,
+   "y": 0.1643,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.2944,
+    "energy": 0.0248,
+    "valence": 0.1603,
+    "tempo": 125.4817,
+    "loudness": -21.6305,
+    "acousticness": 0.9742,
+    "instrumentalness": 0.2542,
+    "speechiness": 0.0488,
+    "liveness": 0.1071
+   },
+   "z": {
+    "danceability": -1.6971,
+    "energy": -1.1824,
+    "valence": -1.0334,
+    "tempo": 0.213,
+    "loudness": -1.3624,
+    "acousticness": 0.8926
+   }
+  },
+  {
+   "id": "4epXXOUcdAe11QuDQGaff7",
+   "performer": "Betty Lane",
+   "artists": [
+    "George Gershwin",
+    "Betty Lane",
+    "Houston Grand Opera Women\"s Ensemble",
+    "Houston Grand Opera Orchestra",
+    "John DeMain",
+    "Houston Grand Opera"
+   ],
+   "title": "Porgy And Bess: Summertime",
+   "year": 1976,
+   "year_is_draft": true,
+   "era": "1970s–90s",
+   "album": "Porgy And Bess",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4f1758cc6b9ee457061021cd9ed8e553/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4epXXOUcdAe11QuDQGaff7",
+   "preview": {
+    "source": "deezer",
+    "id": 71860814
+   },
+   "notes": null,
+   "x": -3.8401,
+   "y": -0.1345,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.2276,
+    "energy": 0.0205,
+    "valence": 0.0525,
+    "tempo": 123.3284,
+    "loudness": -29.6429,
+    "acousticness": 0.9411,
+    "instrumentalness": 0.6185,
+    "speechiness": 0.0438,
+    "liveness": 0.1099
+   },
+   "z": {
+    "danceability": -2.2367,
+    "energy": -1.2014,
+    "valence": -1.5161,
+    "tempo": 0.0826,
+    "loudness": -2.8257,
+    "acousticness": 0.7703
+   }
+  },
+  {
+   "id": "0SfJizRad1aiyUca8voBTu",
+   "performer": "Sir Simon Rattle",
+   "artists": [
+    "George Gershwin",
+    "Sir Simon Rattle",
+    "Glyndebourne Chorus",
+    "Harolyn Blackwell",
+    "London Philharmonic Orchestra"
+   ],
+   "title": "Gershwin: Porgy and Bess, Act 1, Scene 1: \"Summertime\" (Clara, Chorus)",
+   "year": 1988,
+   "year_is_draft": true,
+   "era": "1970s–90s",
+   "album": "Gershwin: Porgy and Bess (Highlights)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c799816e9a9d7745cdf1d5ee9846627/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0SfJizRad1aiyUca8voBTu",
+   "preview": {
+    "source": "deezer",
+    "id": 3269498
+   },
+   "notes": null,
+   "x": -3.3116,
+   "y": -0.2515,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.2082,
+    "energy": 0.0427,
+    "valence": 0.0729,
+    "tempo": 121.8501,
+    "loudness": -23.5245,
+    "acousticness": 0.9542,
+    "instrumentalness": 0.0789,
+    "speechiness": 0.0393,
+    "liveness": 0.1122
+   },
+   "z": {
+    "danceability": -2.3935,
+    "energy": -1.1031,
+    "valence": -1.4248,
+    "tempo": -0.007,
+    "loudness": -1.7083,
+    "acousticness": 0.8187
+   }
+  }
+ ]
+}
