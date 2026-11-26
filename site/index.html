@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Summertime Map</title>
+  <meta name="description" content="Dozens of versions of Gershwin's “Summertime”, mapped by how they sound and grouped with unsupervised learning.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-head">
+    <h1>Summertime, <span id="song-count">many</span> ways</h1>
+    <p class="lede">
+      Every point is a recording of George Gershwin’s “Summertime”. The melody is the same in all of them,
+      so whatever separates them on the map comes from how each artist performs it.
+      Points close together sound alike; hover one to see it, click to pin it.
+    </p>
+  </header>
+
+  <main class="layout">
+    <section class="map-card" aria-labelledby="map-title">
+      <div class="map-toolbar">
+        <h2 id="map-title" class="visually-hidden">The map</h2>
+        <div class="segmented" role="radiogroup" aria-label="Colour points by">
+          <span class="segmented-label">Colour by</span>
+          <button type="button" role="radio" aria-checked="true" data-color-by="cluster">Cluster</button>
+          <button type="button" role="radio" aria-checked="false" data-color-by="era">Era</button>
+        </div>
+        <ul id="legend" class="legend" aria-label="Legend"></ul>
+      </div>
+      <div id="map" class="map" role="img" aria-label="Scatter plot of every version, positioned by how it sounds"></div>
+      <div id="tooltip" class="tooltip" role="status" aria-live="polite" hidden></div>
+      <p class="map-foot" id="map-foot"></p>
+    </section>
+
+    <aside class="side">
+      <section id="detail" class="detail card" aria-live="polite">
+        <p class="placeholder">Click a point to see that version here.</p>
+      </section>
+
+      <section class="card" aria-labelledby="clusters-title">
+        <h2 id="clusters-title">The groups</h2>
+        <p class="note" id="cluster-note"></p>
+        <ol id="clusters" class="clusters"></ol>
+      </section>
+    </aside>
+  </main>
+
+  <section class="card wide" aria-labelledby="how-title">
+    <h2 id="how-title">How this works</h2>
+    <div id="how" class="how"></div>
+  </section>
+
+  <section class="card wide">
+    <details>
+      <summary><h2 class="inline">All versions as a table</h2></summary>
+      <div class="table-wrap">
+        <table id="song-table">
+          <thead>
+            <tr>
+              <th scope="col">Performer</th><th scope="col">Year</th><th scope="col">Group</th>
+              <th scope="col">Energy</th><th scope="col">Valence</th><th scope="col">Tempo</th>
+              <th scope="col">Acousticness</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <footer class="page-foot">
+    <p>
+      Audio features computed from 30-second previews by ReccoBeats; covers and previews from Deezer and Apple.
+      <a href="https://github.com/yezegeye/summertime-map">Source and method on GitHub</a>.
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

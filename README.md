@@ -121,7 +121,7 @@ summertime/        Python package
 notebooks/
   summertime.ipynb the analysis, step by step
 tests/             tests for matching, playlist sync and the analysis
-site/              the website (to come); data.json is its data
+site/              the website: index.html, style.css, app.js, data.json
 ```
 
 ## Running locally
@@ -132,5 +132,10 @@ conda activate summertime
 python -m summertime.update          # bring data up to date with the playlist
 jupyter lab notebooks/summertime.ipynb
 python -m summertime.export          # rebuild site/data.json without the notebook
+python -m http.server -d site 8000   # view the website at http://localhost:8000
 pytest                               # run the tests
 ```
+
+The website is plain HTML, CSS and JavaScript in `site/` (no build step), reading
+`site/data.json`. Add `?theme=light` or `?theme=dark` to force a theme, and
+`#<spotify track id>` to open with that version selected.
