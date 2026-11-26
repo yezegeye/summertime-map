@@ -30,15 +30,19 @@ def analyze_clip(http: httpx.Client, source: str, source_id: int) -> dict[str, f
     clip = CLIPS / f"{source}-{source_id}.{ext}"
     if not clip.exists():
         clip.write_bytes(http.get(preview_url(http, source, source_id)).content)
-    for _ in range(3):
-        with clip.open("rb") as f:
-            r = http.post(ANALYZE_URL, files={"audioFile": (clip.name, f, mime)})
-        if r.status_code == 429:  # rate limited: wait and retry
+    for attempt in range(4):
+        try:
+            with clip.open("rb") as f:
+                r = http.post(ANALYZE_URL, files={"audioFile": (clip.name, f, mime)})
+        except httpx.TimeoutException:   # analysis server busy: back off and retry
+            time.sleep(10 * (attempt + 1))
+            continue
+        if r.status_code == 429:         # rate limited: wait as long as asked, then retry
             time.sleep(min(int(r.headers.get("Retry-After", "5")), 30))
             continue
         r.raise_for_status()
         return {f: float(r.json()[f]) for f in FEATURES}
-    raise RuntimeError(f"ReccoBeats kept rate-limiting {source} {source_id}")
+    raise RuntimeError(f"ReccoBeats didn't analyze {source} {source_id} after 4 tries; run the update again later")
 
 
 def load_features() -> pd.DataFrame:

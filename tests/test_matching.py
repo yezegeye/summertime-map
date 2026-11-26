@@ -57,3 +57,29 @@ def test_matches_any_listed_artist():
     best = pick_best([cand("Ella Fitzgerald", "Summertime", 298)],
                      "Ella Fitzgerald;Louis Armstrong", "Summertime", 298)
     assert best is not None
+
+
+# Opera recordings: Spotify lists the composer first and wraps the song in the opera's context.
+JEPSON = "George Gershwin;Helen Jepson;Alexander Smallens;Orchestra and Chorus of the New York Production"
+
+
+def test_performers_skip_the_composer():
+    from summertime.matching import performers
+    assert performers(JEPSON)[0] == "Helen Jepson"
+    assert performers("George Gershwin") == ["George Gershwin"]   # nothing else to go on
+
+
+@pytest.mark.parametrize("title", [
+    "Porgy and Bess, Act I Scene 1: Summertime (Recorded 1935)",
+    "Porgy And Bess: Summertime",
+    'Gershwin: Porgy and Bess, Act 1, Scene 1: "Summertime" (Clara, Chorus)',
+])
+def test_base_title_opera(title):
+    assert base_title(title) == "summertime"
+
+
+def test_opera_match_by_any_performer_not_the_composer():
+    cands = [cand("George Gershwin", "Summertime", 160),            # composer credit: not evidence
+             cand("Helen Jepson", "Porgy and Bess, Act I Scene 1: Summertime (Recorded 1935)", 160)]
+    best = pick_best(cands, JEPSON, "Porgy and Bess, Act I Scene 1: Summertime (Recorded 1935)", 160)
+    assert best["artist"] == "Helen Jepson"

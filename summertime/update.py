@@ -25,6 +25,9 @@ def main(argv: list[str]) -> None:
 
     result = sync(playlist)
     print(f"Playlist: {result.in_playlist} tracks, {len(result.added)} new")
+    if len(set(result.versions_seen)) > 1:
+        print(f"  (Spotify returned out-of-date copies too: {sorted(set(result.versions_seen))} tracks;"
+              f" using the largest)")
     for name in result.added:
         print(f"  + {name}")
 

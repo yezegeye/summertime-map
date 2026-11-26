@@ -18,6 +18,9 @@ from .data import MATCHES
 
 TAGS = ["instrumental", "remix", "live", "dub", "karaoke", "demo"]
 MATCH_COLUMNS = ["track_id", "source", "source_id", "match_title", "album", "cover", "length_diff_s"]
+# Spotify sometimes lists the composer first (classical and opera recordings);
+# composers aren't performers, so they're never used to search or match.
+COMPOSERS = {"george gershwin", "ira gershwin", "dubose heyward"}
 
 
 def norm(s: str) -> str:
@@ -25,22 +28,33 @@ def norm(s: str) -> str:
     return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
 
 
+def performers(artist: str) -> list[str]:
+    """'George Gershwin;Helen Jepson;Alexander Smallens' -> ['Helen Jepson', 'Alexander Smallens']."""
+    names = [a.strip() for a in artist.split(";") if a.strip()]
+    return [a for a in names if norm(a) not in COMPOSERS] or names
+
+
 def base_title(title: str) -> str:
-    """'Summertime - Mono Version' / 'Summertime (Live)' / 'Summertime / Motherless Child' -> 'summertime'."""
-    return norm(re.split(r" - |\(|\[|/", title)[0]).strip()
+    """The song's own name, without versions, medleys or opera context:
+    'Summertime - Mono Version', 'Summertime (Live)', 'Summertime / Motherless Child',
+    'Porgy and Bess, Act I Scene 1: Summertime (Recorded 1935)' -> 'summertime'."""
+    song = title.rsplit(":", 1)[-1]            # opera tracks: "Work, Act, Scene: Song"
+    song = re.split(r" - |\(|\[|/", song)[0]
+    return norm(song).strip(" \"'“”‘’")
 
 
 def pick_best(cands: list[dict], artist: str, title: str, duration_s: int) -> dict | None:
     """Choose the candidate most likely to be the same recording.
 
     `cands` are dicts with at least "artist", "title" and "duration" (seconds).
-    `artist` may list several artists separated by ";"; the first is the main one.
+    `artist` may list several artists separated by ";"; any performer among them counts.
     """
-    main = norm(artist.split(";")[0])
+    names = [norm(p) for p in performers(artist)]
     short = base_title(title)
 
     def same_artist(c):
-        return main in norm(c["artist"]) or norm(c["artist"]) in norm(artist)
+        a = norm(c["artist"])
+        return bool(a) and a not in COMPOSERS and any(n in a or a in n for n in names)
 
     wanted = {t for t in TAGS if t in norm(title)}
 
@@ -54,10 +68,10 @@ def pick_best(cands: list[dict], artist: str, title: str, duration_s: int) -> di
     return min(ok, key=lambda c: (tag_mismatches(c), abs(c["duration"] - duration_s)))
 
 
-def deezer_candidates(http: httpx.Client, artist: str, title: str) -> list[dict]:
-    main, short = artist.split(";")[0], base_title(title)
+def deezer_candidates(http: httpx.Client, performer: str, title: str) -> list[dict]:
+    short = base_title(title)
     raw = []
-    for q in [f'artist:"{main}" track:"{short}"', f"{main} {short}"]:
+    for q in [f'artist:"{performer}" track:"{short}"', f"{performer} {short}"]:
         raw += http.get("https://api.deezer.com/search", params={"q": q, "limit": 25}).json().get("data", [])
     return [
         {"source": "deezer", "source_id": c["id"], "artist": c["artist"]["name"], "title": c["title"],
@@ -66,10 +80,10 @@ def deezer_candidates(http: httpx.Client, artist: str, title: str) -> list[dict]
     ]
 
 
-def itunes_candidates(http: httpx.Client, artist: str, title: str) -> list[dict]:
-    main, short = artist.split(";")[0], base_title(title)
+def itunes_candidates(http: httpx.Client, performer: str, title: str) -> list[dict]:
+    short = base_title(title)
     r = http.get("https://itunes.apple.com/search",
-                 params={"term": f"{main} {short}", "media": "music", "entity": "song", "limit": 25})
+                 params={"term": f"{performer} {short}", "media": "music", "entity": "song", "limit": 25})
     return [
         {"source": "itunes", "source_id": c["trackId"], "artist": c["artistName"], "title": c["trackName"],
          "duration": round(c["trackTimeMillis"] / 1000), "album": c["collectionName"],
@@ -80,8 +94,14 @@ def itunes_candidates(http: httpx.Client, artist: str, title: str) -> list[dict]
 
 
 def find_recording(http: httpx.Client, artist: str, title: str, duration_s: int) -> dict:
+    # Search by each of the first few performers in turn (an opera track may be filed
+    # under the soprano, the conductor or the orchestra), Deezer first, then iTunes.
     for candidates in (deezer_candidates, itunes_candidates):
-        best = pick_best(candidates(http, artist, title), artist, title, duration_s)
+        best = None
+        for performer in performers(artist)[:3]:
+            best = pick_best(candidates(http, performer, title), artist, title, duration_s)
+            if best:
+                break
         if best:
             return {
                 "source": best["source"], "source_id": best["source_id"],
