@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-26",
- "song_count": 59,
+ "generated": "2026-12-02",
+ "song_count": 159,
  "features_used": [
   "danceability",
   "energy",
@@ -13,83 +13,83 @@
   "axes": [
    {
     "name": "PC1",
-    "share_of_variation": 0.6168,
+    "share_of_variation": 0.5943,
     "summary": "+energy, +loudness, +valence",
     "loadings": {
-     "danceability": 0.416,
-     "energy": 0.49,
-     "valence": 0.4505,
-     "tempo": 0.0368,
-     "loudness": 0.4717,
-     "acousticness": -0.4001
+     "danceability": 0.4194,
+     "energy": 0.4919,
+     "valence": 0.4431,
+     "tempo": 0.0623,
+     "loudness": 0.4602,
+     "acousticness": -0.4125
     }
    },
    {
     "name": "PC2",
-    "share_of_variation": 0.1792,
-    "summary": "+tempo, +acousticness, +valence",
+    "share_of_variation": 0.1664,
+    "summary": "+tempo, −danceability, −valence",
     "loadings": {
-     "danceability": 0.1506,
-     "energy": -0.1245,
-     "valence": 0.2344,
-     "tempo": 0.8993,
-     "loudness": -0.0332,
-     "acousticness": 0.3115
+     "danceability": -0.1376,
+     "energy": -0.0098,
+     "valence": -0.0712,
+     "tempo": 0.9864,
+     "loudness": 0.0298,
+     "acousticness": -0.0458
     }
    }
   ]
  },
  "clustering": {
-  "k": 5,
-  "chosen_by_fallback": true,
-  "note": "No number of groups gave clusters that are all stable; these are tendencies within a continuous spread.",
+  "k": 2,
+  "chosen_by_fallback": false,
+  "note": "Every cluster is at least fairly stable.",
   "k_scores": [
    {
     "k": 2,
-    "silhouette": 0.3829,
-    "no_structure_95": 0.3847,
-    "weakest_cluster_stability": 0.912,
-    "beats_no_structure": false
+    "silhouette": 0.3705,
+    "no_structure_95": 0.3421,
+    "weakest_cluster_stability": 0.9677,
+    "beats_no_structure": true
    },
    {
     "k": 3,
-    "silhouette": 0.2519,
-    "no_structure_95": 0.3106,
-    "weakest_cluster_stability": 0.8324,
+    "silhouette": 0.2421,
+    "no_structure_95": 0.258,
+    "weakest_cluster_stability": 0.8751,
     "beats_no_structure": false
    },
    {
     "k": 4,
-    "silhouette": 0.2522,
-    "no_structure_95": 0.2823,
-    "weakest_cluster_stability": 0.7129,
-    "beats_no_structure": false
+    "silhouette": 0.2381,
+    "no_structure_95": 0.235,
+    "weakest_cluster_stability": 0.8277,
+    "beats_no_structure": true
    },
    {
     "k": 5,
-    "silhouette": 0.2741,
-    "no_structure_95": 0.2688,
-    "weakest_cluster_stability": 0.6831,
+    "silhouette": 0.2314,
+    "no_structure_95": 0.2205,
+    "weakest_cluster_stability": 0.8125,
     "beats_no_structure": true
    },
    {
     "k": 6,
-    "silhouette": 0.2744,
-    "no_structure_95": 0.26,
-    "weakest_cluster_stability": 0.5314,
+    "silhouette": 0.2343,
+    "no_structure_95": 0.2146,
+    "weakest_cluster_stability": 0.6705,
     "beats_no_structure": true
    },
    {
     "k": 7,
-    "silhouette": 0.2551,
-    "no_structure_95": 0.2545,
-    "weakest_cluster_stability": 0.5856,
+    "silhouette": 0.24,
+    "no_structure_95": 0.2087,
+    "weakest_cluster_stability": 0.4215,
     "beats_no_structure": true
    }
   ],
   "era_test": {
-   "cramers_v": 0.2514,
-   "p_value": 0.9834,
+   "cramers_v": 0.3259,
+   "p_value": 0.5192,
    "songs_with_year": 33,
    "follows_era": false
   }
@@ -97,122 +97,50 @@
  "clusters": [
   {
    "id": 1,
-   "label": "quiet, loose, free-flowing rhythm, sombre",
-   "draft_label": "quiet, loose, free-flowing rhythm, sombre",
+   "label": "subdued, sombre, quiet",
+   "draft_label": "subdued, sombre, quiet",
    "label_is_draft": true,
    "verdict": "strong: stable and well separated",
-   "size": 15,
-   "stability": 0.8497,
-   "silhouette": 0.3158,
+   "size": 100,
+   "stability": 0.9809,
+   "silhouette": 0.405,
    "profile": {
-    "danceability": -1.1816,
-    "energy": -0.9542,
-    "valence": -1.0266,
-    "tempo": -0.2812,
-    "loudness": -1.202,
-    "acousticness": 0.7509
+    "danceability": -0.485,
+    "energy": -0.6369,
+    "valence": -0.5592,
+    "tempo": -0.1211,
+    "loudness": -0.5292,
+    "acousticness": 0.5134
    },
    "typical": [
-    "1E3TzJD7KXG9iY2zKRsjej",
+    "7mf3iTIdmhueJXHTceXPQ9",
+    "2Tytxn0kGCllrNVPcRYgiV",
     "7M7dVpnyNk0a1omstZbr52",
-    "7rTU4UoVvRDrX6HFK96cng",
-    "4qOmCa9X92UUxYHKGPaBeM"
+    "0lvTAaeb83luNcLYGCKEDS"
    ]
   },
   {
    "id": 2,
-   "label": "close to the average version",
-   "draft_label": "close to the average version",
+   "label": "energetic, bright, happy-sounding, loud",
+   "draft_label": "energetic, bright, happy-sounding, loud",
    "label_is_draft": true,
-   "verdict": "weak: a tendency, not a reliable group",
-   "size": 22,
-   "stability": 0.7441,
-   "silhouette": 0.294,
+   "verdict": "strong: stable and well separated",
+   "size": 59,
+   "stability": 0.9677,
+   "silhouette": 0.3119,
    "profile": {
-    "danceability": 0.2198,
-    "energy": -0.4584,
-    "valence": -0.1387,
-    "tempo": 0.1736,
-    "loudness": -0.1088,
-    "acousticness": 0.4155
+    "danceability": 0.8221,
+    "energy": 1.0796,
+    "valence": 0.9478,
+    "tempo": 0.2052,
+    "loudness": 0.8969,
+    "acousticness": -0.8702
    },
    "typical": [
-    "0cT4DcsibPLP3Dklk4Z8rj",
-    "4F8k7mgRdwo4aLFRjj1DaF",
-    "5xV7bCTvuIcxvB1NcjshNY",
-    "0YRlrc4JzUCXHLS2j5keej"
-   ]
-  },
-  {
-   "id": 3,
-   "label": "electric / produced, energetic, loud",
-   "draft_label": "electric / produced, energetic, loud",
-   "label_is_draft": true,
-   "verdict": "weak: a tendency, not a reliable group",
-   "size": 8,
-   "stability": 0.6831,
-   "silhouette": 0.2024,
-   "profile": {
-    "danceability": -0.4994,
-    "energy": 0.7251,
-    "valence": -0.1702,
-    "tempo": -0.3832,
-    "loudness": 0.7214,
-    "acousticness": -0.9497
-   },
-   "typical": [
-    "4pmkEew2OQX3ZjaaVerw9r",
-    "1Dc14MP8y19FcLDV7ufzql",
-    "5QumkfFPdLSTyHEfub7IU0",
-    "3eYCJXTViFwl5mdtcTsF4G"
-   ]
-  },
-  {
-   "id": 4,
-   "label": "bright, happy-sounding, steady, danceable groove, energetic",
-   "draft_label": "bright, happy-sounding, steady, danceable groove, energetic",
-   "label_is_draft": true,
-   "verdict": "real but loose: stable core, blurry edges",
-   "size": 9,
-   "stability": 0.7592,
-   "silhouette": 0.2244,
-   "profile": {
-    "danceability": 1.1884,
-    "energy": 0.9216,
-    "valence": 1.4308,
-    "tempo": 0.8369,
-    "loudness": 0.7955,
-    "acousticness": -0.2078
-   },
-   "typical": [
-    "5zquV7va41xkZZNXWBA4Tw",
-    "6B19PPleLDXMn3QJjjTLio",
-    "7Hi0NTfHWFTjBrIPNEsvWB",
-    "0cLS7FslBJgsuWwJNRnPWB"
-   ]
-  },
-  {
-   "id": 5,
-   "label": "very electric / produced, very energetic, loud",
-   "draft_label": "very electric / produced, very energetic, loud",
-   "label_is_draft": true,
-   "verdict": "weak: a tendency, not a reliable group",
-   "size": 5,
-   "stability": 0.6913,
-   "silhouette": 0.2662,
-   "profile": {
-    "danceability": 1.2379,
-    "energy": 2.0604,
-    "valence": 1.3869,
-    "tempo": -0.8135,
-    "loudness": 1.4987,
-    "acousticness": -2.1875
-   },
-   "typical": [
-    "3LfBPWyTz2M8PCUZheSedI",
-    "1XF21mYSZ0B2llwNWbBX8m",
-    "4qH8fQ5Ub2r6llHnrRGM3w",
-    "2DhUfgd0W13gEJfAaHrHmw"
+    "16Yls7NFrXfG1xpuO5Lzxy",
+    "3rvVlbvGtVURBg7XBXDYG1",
+    "20YyILCs8lg6Ziba1iXHpa",
+    "2urSBQat1mXT6bLgCunxAy"
    ]
   }
  ],
@@ -236,9 +164,9 @@
     "id": 15613154
    },
    "notes": null,
-   "x": 1.3738,
-   "y": -1.6874,
-   "cluster": 3,
+   "x": 1.3675,
+   "y": -0.9248,
+   "cluster": 2,
    "features": {
     "danceability": 0.508,
     "energy": 0.3982,
@@ -251,12 +179,12 @@
     "liveness": 0.1409
    },
    "z": {
-    "danceability": 0.0284,
-    "energy": 0.4718,
-    "valence": 0.249,
-    "tempo": -1.2496,
-    "loudness": 0.7823,
-    "acousticness": -1.7387
+    "danceability": -0.0502,
+    "energy": 0.5166,
+    "valence": 0.254,
+    "tempo": -1.0246,
+    "loudness": 0.871,
+    "acousticness": -1.6606
    }
   },
   {
@@ -278,8 +206,8 @@
     "id": 548860832
    },
    "notes": null,
-   "x": -2.1425,
-   "y": -0.6708,
+   "x": -2.2026,
+   "y": -0.1568,
    "cluster": 1,
    "features": {
     "danceability": 0.3021,
@@ -293,12 +221,12 @@
     "liveness": 0.1015
    },
    "z": {
-    "danceability": -1.6349,
-    "energy": -0.9095,
-    "valence": -1.1113,
-    "tempo": -0.6187,
-    "loudness": -0.3144,
-    "acousticness": 0.8623
+    "danceability": -1.6063,
+    "energy": -0.9788,
+    "valence": -1.205,
+    "tempo": -0.4306,
+    "loudness": -0.2623,
+    "acousticness": 0.887
    }
   },
   {
@@ -319,9 +247,9 @@
     "id": 3838313341
    },
    "notes": null,
-   "x": -0.881,
-   "y": -0.8376,
-   "cluster": 2,
+   "x": -0.9522,
+   "y": -0.6098,
+   "cluster": 1,
    "features": {
     "danceability": 0.4929,
     "energy": 0.204,
@@ -334,12 +262,12 @@
     "liveness": 0.1146
    },
    "z": {
-    "danceability": -0.0936,
-    "energy": -0.3885,
-    "valence": -0.8395,
-    "tempo": -0.8919,
-    "loudness": -0.1809,
-    "acousticness": 0.3885
+    "danceability": -0.1643,
+    "energy": -0.4148,
+    "valence": -0.9135,
+    "tempo": -0.6878,
+    "loudness": -0.1243,
+    "acousticness": 0.4228
    }
   },
   {
@@ -360,8 +288,8 @@
     "id": 119940690
    },
    "notes": null,
-   "x": 0.5282,
-   "y": -0.1029,
+   "x": 0.5008,
+   "y": -0.3499,
    "cluster": 2,
    "features": {
     "danceability": 0.598,
@@ -375,12 +303,12 @@
     "liveness": 0.1426
    },
    "z": {
-    "danceability": 0.7555,
-    "energy": 0.1817,
-    "valence": 0.2499,
-    "tempo": -0.4162,
-    "loudness": 0.429,
-    "acousticness": 0.4365
+    "danceability": 0.63,
+    "energy": 0.2024,
+    "valence": 0.255,
+    "tempo": -0.24,
+    "loudness": 0.5059,
+    "acousticness": 0.4699
    }
   },
   {
@@ -401,9 +329,9 @@
     "id": 127245097
    },
    "notes": "based on Summertime",
-   "x": 3.9033,
-   "y": -3.4456,
-   "cluster": 5,
+   "x": 3.941,
+   "y": -2.7404,
+   "cluster": 2,
    "features": {
     "danceability": 0.6311,
     "energy": 0.795,
@@ -416,12 +344,12 @@
     "liveness": 0.1651
    },
    "z": {
-    "danceability": 1.0228,
-    "energy": 2.2297,
-    "valence": 1.23,
-    "tempo": -3.045,
-    "loudness": 1.9191,
-    "acousticness": -2.5944
+    "danceability": 0.8801,
+    "energy": 2.4197,
+    "valence": 1.3062,
+    "tempo": -2.7152,
+    "loudness": 2.0456,
+    "acousticness": -2.4987
    }
   },
   {
@@ -442,9 +370,9 @@
     "id": 128946090
    },
    "notes": null,
-   "x": -0.1848,
-   "y": 1.302,
-   "cluster": 2,
+   "x": -0.1622,
+   "y": 1.2454,
+   "cluster": 1,
    "features": {
     "danceability": 0.4292,
     "energy": 0.233,
@@ -457,12 +385,12 @@
     "liveness": 0.1331
    },
    "z": {
-    "danceability": -0.6082,
-    "energy": -0.26,
-    "valence": 0.3932,
-    "tempo": 1.1318,
-    "loudness": 0.6984,
-    "acousticness": 0.8812
+    "danceability": -0.6458,
+    "energy": -0.2757,
+    "valence": 0.4086,
+    "tempo": 1.2176,
+    "loudness": 0.7843,
+    "acousticness": 0.9054
    }
   },
   {
@@ -483,8 +411,8 @@
     "id": 140302347
    },
    "notes": null,
-   "x": 0.7152,
-   "y": 1.1592,
+   "x": 0.7134,
+   "y": 0.8472,
    "cluster": 2,
    "features": {
     "danceability": 0.6177,
@@ -498,12 +426,12 @@
     "liveness": 0.1258
    },
    "z": {
-    "danceability": 0.9146,
-    "energy": -0.0221,
-    "valence": 0.6005,
-    "tempo": 0.9156,
-    "loudness": 0.2598,
-    "acousticness": 0.2029
+    "danceability": 0.7789,
+    "energy": -0.0182,
+    "valence": 0.631,
+    "tempo": 1.0141,
+    "loudness": 0.3311,
+    "acousticness": 0.2411
    }
   },
   {
@@ -524,9 +452,9 @@
     "id": 739421482
    },
    "notes": "cover of Sublime's Doin' Time",
-   "x": 2.0364,
-   "y": 1.1212,
-   "cluster": 4,
+   "x": 2.086,
+   "y": 1.3799,
+   "cluster": 2,
    "features": {
     "danceability": 0.6541,
     "energy": 0.5275,
@@ -539,12 +467,12 @@
     "liveness": 0.1345
    },
    "z": {
-    "danceability": 1.2086,
-    "energy": 1.0447,
-    "valence": 0.3797,
-    "tempo": 1.4478,
-    "loudness": 0.8957,
-    "acousticness": -0.937
+    "danceability": 1.054,
+    "energy": 1.1367,
+    "valence": 0.3942,
+    "tempo": 1.5152,
+    "loudness": 0.9881,
+    "acousticness": -0.8754
    }
   },
   {
@@ -566,9 +494,9 @@
     "id": 65936420
    },
    "notes": null,
-   "x": -0.4038,
-   "y": 0.8847,
-   "cluster": 2,
+   "x": -0.4463,
+   "y": 0.5755,
+   "cluster": 1,
    "features": {
     "danceability": 0.566,
     "energy": 0.1578,
@@ -581,12 +509,12 @@
     "liveness": 0.1179
    },
    "z": {
-    "danceability": 0.497,
-    "energy": -0.5932,
-    "valence": 0.0049,
-    "tempo": 0.5481,
-    "loudness": -0.0735,
-    "acousticness": 0.7688
+    "danceability": 0.3881,
+    "energy": -0.6364,
+    "valence": -0.0077,
+    "tempo": 0.6681,
+    "loudness": -0.0134,
+    "acousticness": 0.7954
    }
   },
   {
@@ -607,9 +535,9 @@
     "id": 606116112
    },
    "notes": null,
-   "x": 3.296,
-   "y": -0.4835,
-   "cluster": 5,
+   "x": 3.3532,
+   "y": -0.7084,
+   "cluster": 2,
    "features": {
     "danceability": 0.7095,
     "energy": 0.66,
@@ -622,12 +550,12 @@
     "liveness": 0.1391
    },
    "z": {
-    "danceability": 1.6562,
-    "energy": 1.6316,
-    "valence": 1.8632,
-    "tempo": -0.6284,
-    "loudness": 1.109,
-    "acousticness": -1.1702
+    "danceability": 1.4727,
+    "energy": 1.7722,
+    "valence": 1.9853,
+    "tempo": -0.4397,
+    "loudness": 1.2085,
+    "acousticness": -1.1038
    }
   },
   {
@@ -648,9 +576,9 @@
     "id": 91932358
    },
    "notes": null,
-   "x": 2.4482,
-   "y": 1.1744,
-   "cluster": 4,
+   "x": 2.5304,
+   "y": 0.6392,
+   "cluster": 2,
    "features": {
     "danceability": 0.6537,
     "energy": 0.5984,
@@ -663,12 +591,12 @@
     "liveness": 0.1193
    },
    "z": {
-    "danceability": 1.2054,
-    "energy": 1.3587,
-    "valence": 1.852,
-    "tempo": 0.8214,
-    "loudness": 0.9388,
-    "acousticness": 0.0658
+    "danceability": 1.051,
+    "energy": 1.4767,
+    "valence": 1.9733,
+    "tempo": 0.9254,
+    "loudness": 1.0327,
+    "acousticness": 0.1068
    }
   },
   {
@@ -689,8 +617,8 @@
     "id": 106249326
    },
    "notes": null,
-   "x": -2.0508,
-   "y": 0.6937,
+   "x": -2.1128,
+   "y": 0.846,
    "cluster": 1,
    "features": {
     "danceability": 0.4087,
@@ -704,12 +632,12 @@
     "liveness": 0.1009
    },
    "z": {
-    "danceability": -0.7738,
-    "energy": -1.1598,
-    "valence": -0.9358,
-    "tempo": 0.6134,
-    "loudness": -0.7766,
-    "acousticness": 0.988
+    "danceability": -0.8007,
+    "energy": -1.2498,
+    "valence": -1.0167,
+    "tempo": 0.7295,
+    "loudness": -0.7398,
+    "acousticness": 1.0101
    }
   },
   {
@@ -730,8 +658,8 @@
     "id": 1146796312
    },
    "notes": null,
-   "x": -1.8453,
-   "y": 0.5829,
+   "x": -1.8886,
+   "y": 0.9374,
    "cluster": 1,
    "features": {
     "danceability": 0.3786,
@@ -745,12 +673,12 @@
     "liveness": 0.1177
    },
    "z": {
-    "danceability": -1.0169,
-    "energy": -0.8753,
-    "valence": -1.0097,
-    "tempo": 0.6579,
-    "loudness": -0.4969,
-    "acousticness": 0.8205
+    "danceability": -1.0282,
+    "energy": -0.9419,
+    "valence": -1.096,
+    "tempo": 0.7714,
+    "loudness": -0.4509,
+    "acousticness": 0.8461
    }
   },
   {
@@ -771,9 +699,9 @@
     "id": 872356
    },
    "notes": null,
-   "x": -0.6872,
-   "y": 0.0038,
-   "cluster": 2,
+   "x": -0.749,
+   "y": 0.2029,
+   "cluster": 1,
    "features": {
     "danceability": 0.5164,
     "energy": 0.1291,
@@ -786,12 +714,12 @@
     "liveness": 0.0915
    },
    "z": {
-    "danceability": 0.0963,
-    "energy": -0.7203,
-    "valence": -0.5588,
-    "tempo": 0.0133,
-    "loudness": -0.2311,
-    "acousticness": 0.0351
+    "danceability": 0.0133,
+    "energy": -0.7741,
+    "valence": -0.6124,
+    "tempo": 0.1645,
+    "loudness": -0.1763,
+    "acousticness": 0.0767
    }
   },
   {
@@ -812,9 +740,9 @@
     "id": 2585586772
    },
    "notes": null,
-   "x": 0.9779,
-   "y": -0.6893,
-   "cluster": 3,
+   "x": 0.9876,
+   "y": -0.1555,
+   "cluster": 2,
    "features": {
     "danceability": 0.5245,
     "energy": 0.4367,
@@ -827,12 +755,12 @@
     "liveness": 0.1337
    },
    "z": {
-    "danceability": 0.1617,
-    "energy": 0.6424,
-    "valence": 0.1321,
-    "tempo": -0.3606,
-    "loudness": 0.262,
-    "acousticness": -1.0649
+    "danceability": 0.0745,
+    "energy": 0.7012,
+    "valence": 0.1287,
+    "tempo": -0.1875,
+    "loudness": 0.3333,
+    "acousticness": -1.0007
    }
   },
   {
@@ -853,9 +781,9 @@
     "id": 1526609722
    },
    "notes": null,
-   "x": 1.7953,
-   "y": 0.3954,
-   "cluster": 4,
+   "x": 1.8262,
+   "y": -0.2011,
+   "cluster": 2,
    "features": {
     "danceability": 0.6752,
     "energy": 0.5573,
@@ -868,12 +796,12 @@
     "liveness": 0.1474
    },
    "z": {
-    "danceability": 1.3791,
-    "energy": 1.1767,
-    "valence": 1.1763,
-    "tempo": -0.087,
-    "loudness": 0.6853,
-    "acousticness": 0.5123
+    "danceability": 1.2134,
+    "energy": 1.2796,
+    "valence": 1.2486,
+    "tempo": 0.0701,
+    "loudness": 0.7707,
+    "acousticness": 0.5441
    }
   },
   {
@@ -894,9 +822,9 @@
     "id": 519669746
    },
    "notes": null,
-   "x": 3.1477,
-   "y": 1.8408,
-   "cluster": 4,
+   "x": 3.2762,
+   "y": 1.6561,
+   "cluster": 2,
    "features": {
     "danceability": 0.632,
     "energy": 0.6034,
@@ -909,12 +837,12 @@
     "liveness": 0.1253
    },
    "z": {
-    "danceability": 1.0301,
-    "energy": 1.3809,
-    "valence": 2.3933,
-    "tempo": 1.8784,
-    "loudness": 0.9114,
-    "acousticness": -1.1632
+    "danceability": 0.887,
+    "energy": 1.5007,
+    "valence": 2.5539,
+    "tempo": 1.9206,
+    "loudness": 1.0044,
+    "acousticness": -1.097
    }
   },
   {
@@ -935,9 +863,9 @@
     "id": 60974360
    },
    "notes": null,
-   "x": 1.3095,
-   "y": 2.6824,
-   "cluster": 4,
+   "x": 1.3619,
+   "y": 1.7941,
+   "cluster": 2,
    "features": {
     "danceability": 0.6518,
     "energy": 0.3211,
@@ -950,12 +878,12 @@
     "liveness": 0.1074
    },
    "z": {
-    "danceability": 1.1901,
-    "energy": 0.1303,
-    "valence": 1.8184,
-    "tempo": 2.0982,
-    "loudness": 0.2777,
-    "acousticness": 0.6916
+    "danceability": 1.0366,
+    "energy": 0.1468,
+    "valence": 1.9373,
+    "tempo": 2.1277,
+    "loudness": 0.3495,
+    "acousticness": 0.7197
    }
   },
   {
@@ -976,8 +904,8 @@
     "id": 1137981742
    },
    "notes": "preview is a different Nina Simone recording (Spotify 339 s, Deezer 362 s)",
-   "x": -3.1113,
-   "y": 0.2252,
+   "x": -3.1638,
+   "y": 0.7309,
    "cluster": 1,
    "features": {
     "danceability": 0.3066,
@@ -991,12 +919,12 @@
     "liveness": 0.1186
    },
    "z": {
-    "danceability": -1.5986,
-    "energy": -0.9808,
-    "valence": -1.2434,
-    "tempo": 0.3914,
-    "loudness": -2.4621,
-    "acousticness": 0.6465
+    "danceability": -1.5723,
+    "energy": -1.0561,
+    "valence": -1.3466,
+    "tempo": 0.5205,
+    "loudness": -2.4816,
+    "acousticness": 0.6755
    }
   },
   {
@@ -1018,8 +946,8 @@
     "id": 3255112221
    },
    "notes": null,
-   "x": -1.7358,
-   "y": -0.1687,
+   "x": -1.7992,
+   "y": -0.0553,
    "cluster": 1,
    "features": {
     "danceability": 0.4337,
@@ -1033,12 +961,12 @@
     "liveness": 0.1048
    },
    "z": {
-    "danceability": -0.5718,
-    "energy": -0.7916,
-    "valence": -0.6165,
-    "tempo": -0.3018,
-    "loudness": -1.2114,
-    "acousticness": 0.6243
+    "danceability": -0.6117,
+    "energy": -0.8513,
+    "valence": -0.6743,
+    "tempo": -0.1322,
+    "loudness": -1.1892,
+    "acousticness": 0.6538
    }
   },
   {
@@ -1059,9 +987,9 @@
     "id": 63317147
    },
    "notes": null,
-   "x": -0.644,
-   "y": 1.2519,
-   "cluster": 2,
+   "x": -0.6544,
+   "y": 1.4498,
+   "cluster": 1,
    "features": {
     "danceability": 0.4845,
     "energy": 0.2218,
@@ -1074,12 +1002,12 @@
     "liveness": 0.107
    },
    "z": {
-    "danceability": -0.1614,
-    "energy": -0.3096,
-    "valence": -0.5592,
-    "tempo": 1.3415,
-    "loudness": -0.0328,
-    "acousticness": 0.5175
+    "danceability": -0.2278,
+    "energy": -0.3295,
+    "valence": -0.6128,
+    "tempo": 1.4152,
+    "loudness": 0.0286,
+    "acousticness": 0.5492
    }
   },
   {
@@ -1100,8 +1028,8 @@
     "id": 1016637582
    },
    "notes": null,
-   "x": -1.3108,
-   "y": -1.4712,
+   "x": -1.3786,
+   "y": -0.887,
    "cluster": 1,
    "features": {
     "danceability": 0.3878,
@@ -1115,12 +1043,12 @@
     "liveness": 0.1156
    },
    "z": {
-    "danceability": -0.9426,
-    "energy": -0.3823,
-    "valence": -1.1507,
-    "tempo": -1.3406,
-    "loudness": -0.0869,
-    "acousticness": 0.3068
+    "danceability": -0.9586,
+    "energy": -0.4081,
+    "valence": -1.2472,
+    "tempo": -1.1103,
+    "loudness": -0.0272,
+    "acousticness": 0.3428
    }
   },
   {
@@ -1141,9 +1069,9 @@
     "id": 1450510
    },
    "notes": null,
-   "x": -0.6977,
-   "y": -0.0224,
-   "cluster": 2,
+   "x": -0.7756,
+   "y": -0.3667,
+   "cluster": 1,
    "features": {
     "danceability": 0.5735,
     "energy": 0.1153,
@@ -1156,12 +1084,12 @@
     "liveness": 0.1199
    },
    "z": {
-    "danceability": 0.5575,
-    "energy": -0.7814,
-    "valence": -0.1101,
-    "tempo": -0.4609,
-    "loudness": -0.4106,
-    "acousticness": 0.7159
+    "danceability": 0.4448,
+    "energy": -0.8402,
+    "valence": -0.1311,
+    "tempo": -0.282,
+    "loudness": -0.3617,
+    "acousticness": 0.7436
    }
   },
   {
@@ -1182,8 +1110,8 @@
     "id": 6628738
    },
    "notes": null,
-   "x": -2.0265,
-   "y": 0.6144,
+   "x": -2.0843,
+   "y": 0.3587,
    "cluster": 1,
    "features": {
     "danceability": 0.4511,
@@ -1197,12 +1125,12 @@
     "liveness": 0.1138
    },
    "z": {
-    "danceability": -0.4312,
-    "energy": -1.0366,
-    "valence": -0.1482,
-    "tempo": 0.2389,
+    "danceability": -0.4802,
+    "energy": -1.1165,
+    "valence": -0.172,
+    "tempo": 0.3769,
     "loudness": -1.8783,
-    "acousticness": 0.988
+    "acousticness": 1.0101
    }
   },
   {
@@ -1223,9 +1151,9 @@
     "id": 611224492
    },
    "notes": null,
-   "x": -1.2768,
-   "y": 0.0811,
-   "cluster": 2,
+   "x": -1.338,
+   "y": 0.3935,
+   "cluster": 1,
    "features": {
     "danceability": 0.4574,
     "energy": 0.1099,
@@ -1238,12 +1166,12 @@
     "liveness": 0.1378
    },
    "z": {
-    "danceability": -0.3804,
-    "energy": -0.8054,
-    "valence": -0.8839,
-    "tempo": 0.1453,
-    "loudness": -0.4286,
-    "acousticness": 0.3223
+    "danceability": -0.4326,
+    "energy": -0.8661,
+    "valence": -0.961,
+    "tempo": 0.2888,
+    "loudness": -0.3803,
+    "acousticness": 0.358
    }
   },
   {
@@ -1264,9 +1192,9 @@
     "id": 786691
    },
    "notes": null,
-   "x": -1.2259,
-   "y": 0.3197,
-   "cluster": 2,
+   "x": -1.2955,
+   "y": 0.2463,
+   "cluster": 1,
    "features": {
     "danceability": 0.5044,
     "energy": 0.0753,
@@ -1279,12 +1207,12 @@
     "liveness": 0.108
    },
    "z": {
-    "danceability": -0.0007,
-    "energy": -0.9586,
-    "valence": -0.4701,
-    "tempo": 0.0938,
-    "loudness": -0.5988,
-    "acousticness": 0.6627
+    "danceability": -0.0774,
+    "energy": -1.0321,
+    "valence": -0.5173,
+    "tempo": 0.2403,
+    "loudness": -0.5562,
+    "acousticness": 0.6915
    }
   },
   {
@@ -1305,8 +1233,8 @@
     "id": 724551
    },
    "notes": null,
-   "x": -1.6533,
-   "y": -0.6908,
+   "x": -1.7394,
+   "y": -0.4703,
    "cluster": 1,
    "features": {
     "danceability": 0.4389,
@@ -1320,12 +1248,12 @@
     "liveness": 0.1075
    },
    "z": {
-    "danceability": -0.5298,
-    "energy": -0.9462,
-    "valence": -0.8874,
-    "tempo": -0.7885,
-    "loudness": -0.6963,
-    "acousticness": 0.53
+    "danceability": -0.5724,
+    "energy": -1.0187,
+    "valence": -0.9649,
+    "tempo": -0.5905,
+    "loudness": -0.6569,
+    "acousticness": 0.5615
    }
   },
   {
@@ -1346,9 +1274,9 @@
     "id": 2788442102
    },
    "notes": null,
-   "x": -0.4252,
-   "y": -1.8632,
-   "cluster": 3,
+   "x": -0.4779,
+   "y": -1.0667,
+   "cluster": 1,
    "features": {
     "danceability": 0.4191,
     "energy": 0.2718,
@@ -1361,12 +1289,12 @@
     "liveness": 0.1206
    },
    "z": {
-    "danceability": -0.6897,
-    "energy": -0.0881,
-    "valence": -0.8355,
-    "tempo": -1.524,
-    "loudness": 0.1757,
-    "acousticness": -0.6361
+    "danceability": -0.7221,
+    "energy": -0.0897,
+    "valence": -0.9091,
+    "tempo": -1.283,
+    "loudness": 0.2441,
+    "acousticness": -0.5807
    }
   },
   {
@@ -1387,8 +1315,8 @@
     "id": 87886583
    },
    "notes": null,
-   "x": -2.0177,
-   "y": -0.3037,
+   "x": -2.0968,
+   "y": -0.0157,
    "cluster": 1,
    "features": {
     "danceability": 0.3982,
@@ -1402,12 +1330,12 @@
     "liveness": 0.1113
    },
    "z": {
-    "danceability": -0.8586,
-    "energy": -1.018,
-    "valence": -1.1404,
-    "tempo": -0.3532,
-    "loudness": -0.6304,
-    "acousticness": 0.8438
+    "danceability": -0.88,
+    "energy": -1.0963,
+    "valence": -1.2362,
+    "tempo": -0.1806,
+    "loudness": -0.5889,
+    "acousticness": 0.8689
    }
   },
   {
@@ -1428,9 +1356,9 @@
     "id": 13177131
    },
    "notes": null,
-   "x": 1.3948,
-   "y": -1.2001,
-   "cluster": 3,
+   "x": 1.407,
+   "y": -0.4602,
+   "cluster": 2,
    "features": {
     "danceability": 0.5211,
     "energy": 0.5234,
@@ -1443,12 +1371,12 @@
     "liveness": 0.1372
    },
    "z": {
-    "danceability": 0.1342,
-    "energy": 1.0265,
-    "valence": -0.2453,
-    "tempo": -0.7484,
-    "loudness": 1.1867,
-    "acousticness": -1.0353
+    "danceability": 0.0488,
+    "energy": 1.117,
+    "valence": -0.2762,
+    "tempo": -0.5527,
+    "loudness": 1.2889,
+    "acousticness": -0.9717
    }
   },
   {
@@ -1469,9 +1397,9 @@
     "id": 4202660872
    },
    "notes": null,
-   "x": -0.4905,
-   "y": -1.0941,
-   "cluster": 2,
+   "x": -0.597,
+   "y": -1.7081,
+   "cluster": 1,
    "features": {
     "danceability": 0.6152,
     "energy": 0.1066,
@@ -1484,12 +1412,12 @@
     "liveness": 0.125
    },
    "z": {
-    "danceability": 0.8944,
-    "energy": -0.82,
-    "valence": 0.3403,
-    "tempo": -1.8184,
-    "loudness": -0.6029,
-    "acousticness": 0.6568
+    "danceability": 0.76,
+    "energy": -0.882,
+    "valence": 0.352,
+    "tempo": -1.5603,
+    "loudness": -0.5604,
+    "acousticness": 0.6857
    }
   },
   {
@@ -1510,9 +1438,9 @@
     "id": 7108570
    },
    "notes": null,
-   "x": -1.0503,
-   "y": -0.791,
-   "cluster": 2,
+   "x": -1.1652,
+   "y": -1.0195,
+   "cluster": 1,
    "features": {
     "danceability": 0.5815,
     "energy": 0.0966,
@@ -1525,12 +1453,12 @@
     "liveness": 0.1089
    },
    "z": {
-    "danceability": 0.6222,
-    "energy": -0.8643,
-    "valence": -0.7321,
-    "tempo": -1.2031,
-    "loudness": -0.4102,
-    "acousticness": 0.795
+    "danceability": 0.5053,
+    "energy": -0.9299,
+    "valence": -0.7982,
+    "tempo": -0.9809,
+    "loudness": -0.3613,
+    "acousticness": 0.8211
    }
   },
   {
@@ -1551,9 +1479,9 @@
     "id": 3472447401
    },
    "notes": null,
-   "x": 2.1137,
-   "y": -0.4903,
-   "cluster": 3,
+   "x": 2.2151,
+   "y": 1.1073,
+   "cluster": 2,
    "features": {
     "danceability": 0.4342,
     "energy": 0.7047,
@@ -1566,12 +1494,12 @@
     "liveness": 0.1658
    },
    "z": {
-    "danceability": -0.5678,
-    "energy": 1.8297,
-    "valence": -0.2646,
-    "tempo": 0.7801,
-    "loudness": 1.1542,
-    "acousticness": -2.4979
+    "danceability": -0.608,
+    "energy": 1.9866,
+    "valence": -0.2968,
+    "tempo": 0.8865,
+    "loudness": 1.2552,
+    "acousticness": -2.4042
    }
   },
   {
@@ -1592,9 +1520,9 @@
     "id": 964201
    },
    "notes": null,
-   "x": 0.2886,
-   "y": 0.1587,
-   "cluster": 3,
+   "x": 0.322,
+   "y": 0.5247,
+   "cluster": 1,
    "features": {
     "danceability": 0.4215,
     "energy": 0.4196,
@@ -1607,12 +1535,12 @@
     "liveness": 0.139
    },
    "z": {
-    "danceability": -0.6704,
-    "energy": 0.5666,
-    "valence": -0.0233,
-    "tempo": 0.2894,
-    "loudness": 0.901,
-    "acousticness": 0.3382
+    "danceability": -0.704,
+    "energy": 0.6192,
+    "valence": -0.038,
+    "tempo": 0.4244,
+    "loudness": 0.9936,
+    "acousticness": 0.3736
    }
   },
   {
@@ -1633,9 +1561,9 @@
     "id": 2540323
    },
    "notes": null,
-   "x": 3.399,
-   "y": -0.4729,
-   "cluster": 5,
+   "x": 3.4884,
+   "y": 0.5716,
+   "cluster": 2,
    "features": {
     "danceability": 0.6322,
     "energy": 0.7906,
@@ -1648,12 +1576,12 @@
     "liveness": 0.158
    },
    "z": {
-    "danceability": 1.0317,
-    "energy": 2.2102,
-    "valence": 0.3372,
-    "tempo": 0.4649,
-    "loudness": 1.4588,
-    "acousticness": -2.5737
+    "danceability": 0.8885,
+    "energy": 2.3985,
+    "valence": 0.3486,
+    "tempo": 0.5897,
+    "loudness": 1.5699,
+    "acousticness": -2.4785
    }
   },
   {
@@ -1674,8 +1602,8 @@
     "id": 748023
    },
    "notes": null,
-   "x": -2.8207,
-   "y": -1.1112,
+   "x": -2.9396,
+   "y": -1.0248,
    "cluster": 1,
    "features": {
     "danceability": 0.4272,
@@ -1689,12 +1617,12 @@
     "liveness": 0.1068
    },
    "z": {
-    "danceability": -0.6243,
-    "energy": -1.1159,
-    "valence": -1.2121,
-    "tempo": -1.3584,
-    "loudness": -2.2593,
-    "acousticness": 0.8812
+    "danceability": -0.6609,
+    "energy": -1.2023,
+    "valence": -1.313,
+    "tempo": -1.1271,
+    "loudness": -2.2719,
+    "acousticness": 0.9054
    }
   },
   {
@@ -1715,9 +1643,9 @@
     "id": 886718662
    },
    "notes": null,
-   "x": -0.0602,
-   "y": -0.9647,
-   "cluster": 3,
+   "x": -0.0466,
+   "y": 0.1224,
+   "cluster": 1,
    "features": {
     "danceability": 0.3558,
     "energy": 0.3677,
@@ -1730,12 +1658,12 @@
     "liveness": 0.1399
    },
    "z": {
-    "danceability": -1.2011,
-    "energy": 0.3367,
-    "valence": -0.5221,
-    "tempo": -0.3059,
-    "loudness": 0.1829,
-    "acousticness": -1.0863
+    "danceability": -1.2005,
+    "energy": 0.3703,
+    "valence": -0.573,
+    "tempo": -0.1361,
+    "loudness": 0.2516,
+    "acousticness": -1.0216
    }
   },
   {
@@ -1756,9 +1684,9 @@
     "id": 488168982
    },
    "notes": null,
-   "x": 1.6786,
-   "y": -0.454,
-   "cluster": 4,
+   "x": 1.6924,
+   "y": -0.8,
+   "cluster": 2,
    "features": {
     "danceability": 0.6017,
     "energy": 0.4594,
@@ -1771,12 +1699,12 @@
     "liveness": 0.1515
    },
    "z": {
-    "danceability": 0.7853,
-    "energy": 0.743,
-    "valence": 1.2067,
-    "tempo": -0.8494,
-    "loudness": 1.1121,
-    "acousticness": 0.1227
+    "danceability": 0.658,
+    "energy": 0.8101,
+    "valence": 1.2812,
+    "tempo": -0.6479,
+    "loudness": 1.2117,
+    "acousticness": 0.1625
    }
   },
   {
@@ -1797,9 +1725,9 @@
     "id": 1502698702
    },
    "notes": "preview from Deezer version 13 s longer than Spotify's (likely same recording, different ending)",
-   "x": -0.2166,
-   "y": 0.2945,
-   "cluster": 2,
+   "x": -0.2643,
+   "y": -0.0588,
+   "cluster": 1,
    "features": {
     "danceability": 0.5756,
     "energy": 0.2075,
@@ -1812,12 +1740,12 @@
     "liveness": 0.1137
    },
    "z": {
-    "danceability": 0.5745,
-    "energy": -0.373,
-    "valence": 0.0663,
-    "tempo": -0.1187,
-    "loudness": 0.0614,
-    "acousticness": 0.818
+    "danceability": 0.4607,
+    "energy": -0.398,
+    "valence": 0.0581,
+    "tempo": 0.0403,
+    "loudness": 0.126,
+    "acousticness": 0.8435
    }
   },
   {
@@ -1838,9 +1766,9 @@
     "id": 1032375623
    },
    "notes": null,
-   "x": -0.1971,
-   "y": 0.2803,
-   "cluster": 2,
+   "x": -0.2463,
+   "y": 0.3395,
+   "cluster": 1,
    "features": {
     "danceability": 0.566,
     "energy": 0.1818,
@@ -1853,12 +1781,12 @@
     "liveness": 0.1104
    },
    "z": {
-    "danceability": 0.497,
-    "energy": -0.4868,
-    "valence": -0.2901,
-    "tempo": 0.2344,
-    "loudness": -0.0944,
-    "acousticness": -0.0033
+    "danceability": 0.3881,
+    "energy": -0.5213,
+    "valence": -0.3242,
+    "tempo": 0.3727,
+    "loudness": -0.0349,
+    "acousticness": 0.0391
    }
   },
   {
@@ -1879,9 +1807,9 @@
     "id": 744344
    },
    "notes": null,
-   "x": 3.2267,
-   "y": -1.2631,
-   "cluster": 5,
+   "x": 3.2996,
+   "y": -0.7628,
+   "cluster": 2,
    "features": {
     "danceability": 0.5891,
     "energy": 0.6797,
@@ -1894,12 +1822,12 @@
     "liveness": 0.1598
    },
    "z": {
-    "danceability": 0.6836,
-    "energy": 1.7189,
-    "valence": 1.4826,
-    "tempo": -0.9034,
-    "loudness": 1.359,
-    "acousticness": -2.0607
+    "danceability": 0.5627,
+    "energy": 1.8667,
+    "valence": 1.5771,
+    "tempo": -0.6987,
+    "loudness": 1.4669,
+    "acousticness": -1.976
    }
   },
   {
@@ -1920,9 +1848,9 @@
     "id": 2595493372
    },
    "notes": null,
-   "x": 0.5526,
-   "y": -0.2219,
-   "cluster": 3,
+   "x": 0.6181,
+   "y": 0.3715,
+   "cluster": 2,
    "features": {
     "danceability": 0.3571,
     "energy": 0.5209,
@@ -1935,12 +1863,12 @@
     "liveness": 0.1906
    },
    "z": {
-    "danceability": -1.1906,
-    "energy": 1.0154,
-    "valence": 0.1478,
-    "tempo": 0.0536,
-    "loudness": 1.1262,
-    "acousticness": 0.1234
+    "danceability": -1.1907,
+    "energy": 1.105,
+    "valence": 0.1455,
+    "tempo": 0.2024,
+    "loudness": 1.2264,
+    "acousticness": 0.1633
    }
   },
   {
@@ -1961,9 +1889,9 @@
     "id": 1787668347
    },
    "notes": null,
-   "x": 2.1744,
-   "y": 0.2648,
-   "cluster": 4,
+   "x": 2.2035,
+   "y": -0.4232,
+   "cluster": 2,
    "features": {
     "danceability": 0.7189,
     "energy": 0.5803,
@@ -1976,12 +1904,12 @@
     "liveness": 0.1416
    },
    "z": {
-    "danceability": 1.7321,
-    "energy": 1.2786,
-    "valence": 1.3881,
-    "tempo": -0.2687,
-    "loudness": 0.7319,
-    "acousticness": 0.3334
+    "danceability": 1.5437,
+    "energy": 1.3899,
+    "valence": 1.4757,
+    "tempo": -0.1011,
+    "loudness": 0.8189,
+    "acousticness": 0.3689
    }
   },
   {
@@ -2002,8 +1930,8 @@
     "id": 700709332
    },
    "notes": null,
-   "x": -1.6851,
-   "y": -0.5499,
+   "x": -1.7516,
+   "y": -0.2859,
    "cluster": 1,
    "features": {
     "danceability": 0.3867,
@@ -2017,12 +1945,12 @@
     "liveness": 0.1302
    },
    "z": {
-    "danceability": -0.9515,
-    "energy": -0.8607,
-    "valence": -0.7907,
-    "tempo": -0.6388,
-    "loudness": -0.4005,
-    "acousticness": 0.747
+    "danceability": -0.967,
+    "energy": -0.9261,
+    "valence": -0.8611,
+    "tempo": -0.4495,
+    "loudness": -0.3513,
+    "acousticness": 0.774
    }
   },
   {
@@ -2043,9 +1971,9 @@
     "id": 675649
    },
    "notes": null,
-   "x": -0.8229,
-   "y": 0.8102,
-   "cluster": 2,
+   "x": -0.8682,
+   "y": 1.0348,
+   "cluster": 1,
    "features": {
     "danceability": 0.5028,
     "energy": 0.1343,
@@ -2058,12 +1986,12 @@
     "liveness": 0.1048
    },
    "z": {
-    "danceability": -0.0136,
-    "energy": -0.6973,
-    "valence": -0.7822,
-    "tempo": 0.8846,
-    "loudness": -0.024,
-    "acousticness": 0.3611
+    "danceability": -0.0895,
+    "energy": -0.7491,
+    "valence": -0.852,
+    "tempo": 0.9849,
+    "loudness": 0.0378,
+    "acousticness": 0.3961
    }
   },
   {
@@ -2084,9 +2012,9 @@
     "id": 11153326
    },
    "notes": null,
-   "x": 1.2421,
-   "y": 2.1573,
-   "cluster": 4,
+   "x": 1.2957,
+   "y": 2.6713,
+   "cluster": 2,
    "features": {
     "danceability": 0.5612,
     "energy": 0.31,
@@ -2099,12 +2027,12 @@
     "liveness": 0.1123
    },
    "z": {
-    "danceability": 0.4582,
-    "energy": 0.0811,
-    "valence": 0.3632,
-    "tempo": 2.7173,
-    "loudness": 0.4553,
-    "acousticness": -1.3332
+    "danceability": 0.3519,
+    "energy": 0.0936,
+    "valence": 0.3765,
+    "tempo": 2.7106,
+    "loudness": 0.5331,
+    "acousticness": -1.2635
    }
   },
   {
@@ -2125,9 +2053,9 @@
     "id": 13177259
    },
    "notes": null,
-   "x": -0.1517,
-   "y": 0.0834,
-   "cluster": 2,
+   "x": -0.2013,
+   "y": -0.2072,
+   "cluster": 1,
    "features": {
     "danceability": 0.5872,
     "energy": 0.1952,
@@ -2140,12 +2068,12 @@
     "liveness": 0.1367
    },
    "z": {
-    "danceability": 0.6682,
-    "energy": -0.4275,
-    "valence": 0.2929,
-    "tempo": -0.256,
-    "loudness": -0.526,
-    "acousticness": 0.2365
+    "danceability": 0.5484,
+    "energy": -0.457,
+    "valence": 0.3011,
+    "tempo": -0.0891,
+    "loudness": -0.4809,
+    "acousticness": 0.2741
    }
   },
   {
@@ -2166,9 +2094,9 @@
     "id": 2841684
    },
    "notes": null,
-   "x": 4.6827,
-   "y": -0.3741,
-   "cluster": 5,
+   "x": 4.8,
+   "y": -0.0448,
+   "cluster": 2,
    "features": {
     "danceability": 0.7267,
     "energy": 0.8586,
@@ -2181,12 +2109,12 @@
     "liveness": 0.123
    },
    "z": {
-    "danceability": 1.7951,
-    "energy": 2.5115,
-    "valence": 2.0217,
-    "tempo": 0.0444,
-    "loudness": 1.6478,
-    "acousticness": -2.5386
+    "danceability": 1.6027,
+    "energy": 2.7247,
+    "valence": 2.1553,
+    "tempo": 0.1938,
+    "loudness": 1.7653,
+    "acousticness": -2.4441
    }
   },
   {
@@ -2207,9 +2135,9 @@
     "id": 3713434872
    },
    "notes": null,
-   "x": 0.228,
-   "y": 0.267,
-   "cluster": 2,
+   "x": 0.1743,
+   "y": 0.5345,
+   "cluster": 1,
    "features": {
     "danceability": 0.6125,
     "energy": 0.1946,
@@ -2222,12 +2150,12 @@
     "liveness": 0.1078
    },
    "z": {
-    "danceability": 0.8726,
-    "energy": -0.4301,
-    "valence": -0.5198,
-    "tempo": 0.4422,
-    "loudness": 0.1046,
-    "acousticness": -0.6106
+    "danceability": 0.7396,
+    "energy": -0.4599,
+    "valence": -0.5706,
+    "tempo": 0.5683,
+    "loudness": 0.1706,
+    "acousticness": -0.5557
    }
   },
   {
@@ -2248,9 +2176,9 @@
     "id": 1386353999
    },
    "notes": null,
-   "x": 2.8847,
-   "y": 0.3673,
-   "cluster": 4,
+   "x": 2.934,
+   "y": -0.4123,
+   "cluster": 2,
    "features": {
     "danceability": 0.7157,
     "energy": 0.5402,
@@ -2263,12 +2191,12 @@
     "liveness": 0.104
    },
    "z": {
-    "danceability": 1.7063,
-    "energy": 1.1009,
-    "valence": 2.2997,
-    "tempo": -0.2255,
-    "loudness": 1.151,
-    "acousticness": -0.1623
+    "danceability": 1.5195,
+    "energy": 1.1976,
+    "valence": 2.4535,
+    "tempo": -0.0604,
+    "loudness": 1.2519,
+    "acousticness": -0.1166
    }
   },
   {
@@ -2289,8 +2217,8 @@
     "id": 142748114
    },
    "notes": null,
-   "x": 0.3262,
-   "y": 1.7495,
+   "x": 0.391,
+   "y": 1.8021,
    "cluster": 2,
    "features": {
     "danceability": 0.424,
@@ -2304,12 +2232,12 @@
     "liveness": 0.1362
    },
    "z": {
-    "danceability": -0.6502,
-    "energy": 0.0226,
-    "valence": 0.9623,
-    "tempo": 1.7537,
-    "loudness": 0.3466,
-    "acousticness": 0.1896
+    "danceability": -0.6851,
+    "energy": 0.0302,
+    "valence": 1.019,
+    "tempo": 1.8032,
+    "loudness": 0.4208,
+    "acousticness": 0.2281
    }
   },
   {
@@ -2330,8 +2258,8 @@
     "id": 2629584602
    },
    "notes": null,
-   "x": -2.1952,
-   "y": -1.1101,
+   "x": -2.2638,
+   "y": -0.5416,
    "cluster": 1,
    "features": {
     "danceability": 0.3234,
@@ -2345,12 +2273,12 @@
     "liveness": 0.1167
    },
    "z": {
-    "danceability": -1.4628,
-    "energy": -0.7495,
-    "valence": -1.1789,
-    "tempo": -1.0082,
-    "loudness": -0.9197,
-    "acousticness": 0.5433
+    "danceability": -1.4454,
+    "energy": -0.8057,
+    "valence": -1.2775,
+    "tempo": -0.7973,
+    "loudness": -0.8878,
+    "acousticness": 0.5745
    }
   },
   {
@@ -2371,9 +2299,9 @@
     "id": 81836302
    },
    "notes": null,
-   "x": -0.1451,
-   "y": 0.2444,
-   "cluster": 2,
+   "x": -0.1603,
+   "y": 0.4297,
+   "cluster": 1,
    "features": {
     "danceability": 0.5113,
     "energy": 0.2927,
@@ -2386,12 +2314,12 @@
     "liveness": 0.1277
    },
    "z": {
-    "danceability": 0.0551,
-    "energy": 0.0045,
-    "valence": -0.2113,
-    "tempo": 0.2869,
-    "loudness": -0.1149,
-    "acousticness": 0.0783
+    "danceability": -0.0253,
+    "energy": 0.0106,
+    "valence": -0.2397,
+    "tempo": 0.4221,
+    "loudness": -0.0562,
+    "acousticness": 0.1191
    }
   },
   {
@@ -2412,9 +2340,9 @@
     "id": 1555561492
    },
    "notes": null,
-   "x": -0.2841,
-   "y": 1.0756,
-   "cluster": 2,
+   "x": -0.2944,
+   "y": 0.8179,
+   "cluster": 1,
    "features": {
     "danceability": 0.4959,
     "energy": 0.183,
@@ -2427,12 +2355,12 @@
     "liveness": 0.1383
    },
    "z": {
-    "danceability": -0.0693,
-    "energy": -0.4815,
-    "valence": 0.352,
-    "tempo": 0.7533,
-    "loudness": 0.3179,
-    "acousticness": 0.8886
+    "danceability": -0.1417,
+    "energy": -0.5155,
+    "valence": 0.3645,
+    "tempo": 0.8612,
+    "loudness": 0.3911,
+    "acousticness": 0.9127
    }
   },
   {
@@ -2453,9 +2381,9 @@
     "id": 119870932
    },
    "notes": null,
-   "x": -0.445,
-   "y": 0.9225,
-   "cluster": 2,
+   "x": -0.4583,
+   "y": 1.2328,
+   "cluster": 1,
    "features": {
     "danceability": 0.4912,
     "energy": 0.2465,
@@ -2468,12 +2396,12 @@
     "liveness": 0.1099
    },
    "z": {
-    "danceability": -0.1073,
-    "energy": -0.2002,
-    "valence": -0.6573,
-    "tempo": 1.0917,
-    "loudness": 0.1498,
-    "acousticness": 0.2924
+    "danceability": -0.1772,
+    "energy": -0.211,
+    "valence": -0.718,
+    "tempo": 1.1799,
+    "loudness": 0.2174,
+    "acousticness": 0.3287
    }
   },
   {
@@ -2495,9 +2423,9 @@
     "id": 73433473
    },
    "notes": null,
-   "x": -0.9444,
-   "y": -0.252,
-   "cluster": 2,
+   "x": -0.9981,
+   "y": -0.504,
+   "cluster": 1,
    "features": {
     "danceability": 0.4939,
     "energy": 0.1396,
@@ -2510,12 +2438,12 @@
     "liveness": 0.1121
    },
    "z": {
-    "danceability": -0.0855,
-    "energy": -0.6738,
-    "valence": 0.3018,
-    "tempo": -0.6521,
-    "loudness": -1.0331,
-    "acousticness": 0.5082
+    "danceability": -0.1568,
+    "energy": -0.7237,
+    "valence": 0.3107,
+    "tempo": -0.4621,
+    "loudness": -1.0049,
+    "acousticness": 0.5401
    }
   },
   {
@@ -2539,8 +2467,8 @@
     "id": 121391276
    },
    "notes": null,
-   "x": -2.7428,
-   "y": 0.1643,
+   "x": -2.7971,
+   "y": 0.5869,
    "cluster": 1,
    "features": {
     "danceability": 0.2944,
@@ -2554,12 +2482,12 @@
     "liveness": 0.1071
    },
    "z": {
-    "danceability": -1.6971,
-    "energy": -1.1824,
-    "valence": -1.0334,
-    "tempo": 0.213,
-    "loudness": -1.3624,
-    "acousticness": 0.8926
+    "danceability": -1.6645,
+    "energy": -1.2743,
+    "valence": -1.1214,
+    "tempo": 0.3525,
+    "loudness": -1.3452,
+    "acousticness": 0.9167
    }
   },
   {
@@ -2585,8 +2513,8 @@
     "id": 71860814
    },
    "notes": null,
-   "x": -3.8401,
-   "y": -0.1345,
+   "x": -3.9024,
+   "y": 0.5326,
    "cluster": 1,
    "features": {
     "danceability": 0.2276,
@@ -2600,12 +2528,12 @@
     "liveness": 0.1099
    },
    "z": {
-    "danceability": -2.2367,
-    "energy": -1.2014,
-    "valence": -1.5161,
-    "tempo": 0.0826,
-    "loudness": -2.8257,
-    "acousticness": 0.7703
+    "danceability": -2.1694,
+    "energy": -1.2949,
+    "valence": -1.6391,
+    "tempo": 0.2297,
+    "loudness": -2.8573,
+    "acousticness": 0.7968
    }
   },
   {
@@ -2630,8 +2558,8 @@
     "id": 3269498
    },
    "notes": null,
-   "x": -3.3116,
-   "y": -0.2515,
+   "x": -3.3616,
+   "y": 0.4939,
    "cluster": 1,
    "features": {
     "danceability": 0.2082,
@@ -2645,12 +2573,4151 @@
     "liveness": 0.1122
    },
    "z": {
-    "danceability": -2.3935,
-    "energy": -1.1031,
-    "valence": -1.4248,
-    "tempo": -0.007,
-    "loudness": -1.7083,
-    "acousticness": 0.8187
+    "danceability": -2.316,
+    "energy": -1.1884,
+    "valence": -1.5411,
+    "tempo": 0.1454,
+    "loudness": -1.7027,
+    "acousticness": 0.8442
+   }
+  },
+  {
+   "id": "5adNkxFBgFYu3N6m8J6muG",
+   "performer": "Denis Solee",
+   "artists": [
+    "Denis Solee",
+    "The Beegie Adair Trio",
+    "The Jeff Steinberg Orchestra"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Gershwin on Sax: The Timeless Music Of George Gershwin Featuring Tenor Sax and Orchestra",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07bb8b62adf0b983d27a42d6939d8ca4/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5adNkxFBgFYu3N6m8J6muG",
+   "preview": {
+    "source": "deezer",
+    "id": 2295100775
+   },
+   "notes": null,
+   "x": -1.3859,
+   "y": -1.9899,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4564,
+    "energy": 0.1531,
+    "valence": 0.2355,
+    "tempo": 82.4763,
+    "loudness": -15.9056,
+    "acousticness": 0.9136,
+    "instrumentalness": 0.7287,
+    "speechiness": 0.0444,
+    "liveness": 0.1184
+   },
+   "z": {
+    "danceability": -0.4402,
+    "energy": -0.6589,
+    "valence": -0.7603,
+    "tempo": -2.0999,
+    "loudness": -0.2649,
+    "acousticness": 0.6973
+   }
+  },
+  {
+   "id": "3SEt66pkLYUxRjpfgWxMr5",
+   "performer": "Greta Leja",
+   "artists": [
+    "Greta Leja"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Summertime",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a84f289f4988f8d67d9bac02e8771fd9/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3SEt66pkLYUxRjpfgWxMr5",
+   "preview": {
+    "source": "deezer",
+    "id": 1660841432
+   },
+   "notes": null,
+   "x": -2.7316,
+   "y": 0.6804,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3728,
+    "energy": 0.0109,
+    "valence": 0.2121,
+    "tempo": 129.2047,
+    "loudness": -24.898,
+    "acousticness": 0.9675,
+    "instrumentalness": 0.9451,
+    "speechiness": 0.0507,
+    "liveness": 0.1015
+   },
+   "z": {
+    "danceability": -1.072,
+    "energy": -1.3409,
+    "valence": -0.8726,
+    "tempo": 0.5648,
+    "loudness": -1.9619,
+    "acousticness": 0.8924
+   }
+  },
+  {
+   "id": "25MaZaBUq2ebBEqQbb8lhl",
+   "performer": "Jazzamor",
+   "artists": [
+    "Jazzamor"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Lazy Sunday Afternoon",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c72b63624e2efff76a6faf23df3a342/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/25MaZaBUq2ebBEqQbb8lhl",
+   "preview": {
+    "source": "deezer",
+    "id": 8017539
+   },
+   "notes": null,
+   "x": -0.721,
+   "y": -0.8649,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4895,
+    "energy": 0.2963,
+    "valence": 0.266,
+    "tempo": 102.6806,
+    "loudness": -23.543,
+    "acousticness": 0.4122,
+    "instrumentalness": 0.8228,
+    "speechiness": 0.0971,
+    "liveness": 0.1781
+   },
+   "z": {
+    "danceability": -0.19,
+    "energy": 0.0279,
+    "valence": -0.6138,
+    "tempo": -0.9477,
+    "loudness": -1.7062,
+    "acousticness": -1.1179
+   }
+  },
+  {
+   "id": "0aF34IuZX9k0OUkkMKNJdo",
+   "performer": "Chet Baker",
+   "artists": [
+    "Chet Baker"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Chet In Paris: Everything Happens To Me - The Complete Barclay Recording Vol. 2",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c448ff9dbdd0cad9a68306511a6a3561/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0aF34IuZX9k0OUkkMKNJdo",
+   "preview": {
+    "source": "deezer",
+    "id": 1415359252
+   },
+   "notes": null,
+   "x": 0.3378,
+   "y": 0.1369,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.584,
+    "energy": 0.223,
+    "valence": 0.583,
+    "tempo": 124.5037,
+    "loudness": -12.9768,
+    "acousticness": 0.9061,
+    "instrumentalness": 0.6268,
+    "speechiness": 0.045,
+    "liveness": 0.1134
+   },
+   "z": {
+    "danceability": 0.5242,
+    "energy": -0.3237,
+    "valence": 0.9086,
+    "tempo": 0.2967,
+    "loudness": 0.2878,
+    "acousticness": 0.6701
+   }
+  },
+  {
+   "id": "0EIVfSsMX5NNTLKJPqej7Y",
+   "performer": "Joanne Shaw Taylor",
+   "artists": [
+    "Joanne Shaw Taylor"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Wild",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb0519fa6b5adf46a12727d400bc756f/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0EIVfSsMX5NNTLKJPqej7Y",
+   "preview": {
+    "source": "deezer",
+    "id": 501399482
+   },
+   "notes": null,
+   "x": -0.0084,
+   "y": 1.1832,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4771,
+    "energy": 0.2785,
+    "valence": 0.1805,
+    "tempo": 137.5917,
+    "loudness": -10.3164,
+    "acousticness": 0.6109,
+    "instrumentalness": 0.0164,
+    "speechiness": 0.0426,
+    "liveness": 0.1119
+   },
+   "z": {
+    "danceability": -0.2837,
+    "energy": -0.0575,
+    "valence": -1.0244,
+    "tempo": 1.0431,
+    "loudness": 0.7899,
+    "acousticness": -0.3986
+   }
+  },
+  {
+   "id": "45nAI87D88LnFr6pnTv86c",
+   "performer": "Lars Gullin",
+   "artists": [
+    "Lars Gullin"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "With Gösta Theselius Orchestra Vol. 1",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2fa4c4a7a51d873de6e6cc5d796b803/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/45nAI87D88LnFr6pnTv86c",
+   "preview": {
+    "source": "deezer",
+    "id": 98231398
+   },
+   "notes": null,
+   "x": -1.1772,
+   "y": 1.4866,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.2948,
+    "energy": 0.2185,
+    "valence": 0.2542,
+    "tempo": 140.9575,
+    "loudness": -14.1884,
+    "acousticness": 0.7997,
+    "instrumentalness": 0.528,
+    "speechiness": 0.036,
+    "liveness": 0.1251
+   },
+   "z": {
+    "danceability": -1.6615,
+    "energy": -0.3453,
+    "valence": -0.6705,
+    "tempo": 1.235,
+    "loudness": 0.0592,
+    "acousticness": 0.2849
+   }
+  },
+  {
+   "id": "6kR3RAEgHPo9kBXfKk8t6t",
+   "performer": "Nina Simone",
+   "artists": [
+    "Nina Simone"
+   ],
+   "title": "Summertime - Mono; Single Edit; 2017 Remaster",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Soft Silk - My Baby Just Cares For Me",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bddac5be8f0de0899a74b37ba4be748b/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6kR3RAEgHPo9kBXfKk8t6t",
+   "preview": {
+    "source": "deezer",
+    "id": 1137981742
+   },
+   "notes": null,
+   "x": -3.1638,
+   "y": 0.7309,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3066,
+    "energy": 0.0703,
+    "valence": 0.1134,
+    "tempo": 128.4282,
+    "loudness": -27.6519,
+    "acousticness": 0.9076,
+    "instrumentalness": 0.8574,
+    "speechiness": 0.0454,
+    "liveness": 0.1186
+   },
+   "z": {
+    "danceability": -1.5723,
+    "energy": -1.0561,
+    "valence": -1.3466,
+    "tempo": 0.5205,
+    "loudness": -2.4816,
+    "acousticness": 0.6755
+   }
+  },
+  {
+   "id": "7MMFn5zmIVUAxMcYUhTmIY",
+   "performer": "Klaus Wunderlich",
+   "artists": [
+    "Klaus Wunderlich"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Golden Sound of Hammond",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b8943f8cce353d45dd394dabab1da57d/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7MMFn5zmIVUAxMcYUhTmIY",
+   "preview": {
+    "source": "deezer",
+    "id": 1751998947
+   },
+   "notes": null,
+   "x": 1.4181,
+   "y": 1.5609,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.563,
+    "energy": 0.4334,
+    "valence": 0.703,
+    "tempo": 149.6377,
+    "loudness": -14.3157,
+    "acousticness": 0.6234,
+    "instrumentalness": 0.8041,
+    "speechiness": 0.0395,
+    "liveness": 0.1302
+   },
+   "z": {
+    "danceability": 0.3655,
+    "energy": 0.6854,
+    "valence": 1.4849,
+    "tempo": 1.73,
+    "loudness": 0.0352,
+    "acousticness": -0.3533
+   }
+  },
+  {
+   "id": "04ptRnX17bfLoQ7i4pZAKc",
+   "performer": "Manhattan Jazz Quartett",
+   "artists": [
+    "Manhattan Jazz Quartett",
+    "Debby Davis"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "New York Lounge Jazz (Vocal Classics)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df33d9a2ef680d0082aa05180dd4f1b2/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/04ptRnX17bfLoQ7i4pZAKc",
+   "preview": {
+    "source": "deezer",
+    "id": 6475508
+   },
+   "notes": null,
+   "x": 0.8148,
+   "y": -0.0619,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5298,
+    "energy": 0.4595,
+    "valence": 0.479,
+    "tempo": 118.9876,
+    "loudness": -11.4249,
+    "acousticness": 0.7741,
+    "instrumentalness": 0.6411,
+    "speechiness": 0.0324,
+    "liveness": 0.1138
+   },
+   "z": {
+    "danceability": 0.1145,
+    "energy": 0.8106,
+    "valence": 0.4091,
+    "tempo": -0.0178,
+    "loudness": 0.5807,
+    "acousticness": 0.1922
+   }
+  },
+  {
+   "id": "3gu0yBxwWCULD3nhiASu9D",
+   "performer": "Bengt Hallberg",
+   "artists": [
+    "Bengt Hallberg"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Dinah",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37205adad4ca111858ec3db6bf67293d/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3gu0yBxwWCULD3nhiASu9D",
+   "preview": {
+    "source": "deezer",
+    "id": 1085316
+   },
+   "notes": null,
+   "x": -1.2125,
+   "y": -1.5734,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4962,
+    "energy": 0.0853,
+    "valence": 0.5762,
+    "tempo": 93.3783,
+    "loudness": -20.8544,
+    "acousticness": 0.9985,
+    "instrumentalness": 0.9355,
+    "speechiness": 0.0564,
+    "liveness": 0.1222
+   },
+   "z": {
+    "danceability": -0.1394,
+    "energy": -0.9841,
+    "valence": 0.8759,
+    "tempo": -1.4782,
+    "loudness": -1.1988,
+    "acousticness": 1.0046
+   }
+  },
+  {
+   "id": "3rvVlbvGtVURBg7XBXDYG1",
+   "performer": "Harry Manx",
+   "artists": [
+    "Harry Manx"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "20 Strings and the Truth",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f7df084eed4a1f18ab27f5cd65b301ef/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3rvVlbvGtVURBg7XBXDYG1",
+   "preview": {
+    "source": "deezer",
+    "id": 93019590
+   },
+   "notes": null,
+   "x": 1.4895,
+   "y": -0.0342,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6623,
+    "energy": 0.4386,
+    "valence": 0.4532,
+    "tempo": 121.1684,
+    "loudness": -9.9179,
+    "acousticness": 0.6266,
+    "instrumentalness": 0.2585,
+    "speechiness": 0.0415,
+    "liveness": 0.1186
+   },
+   "z": {
+    "danceability": 1.116,
+    "energy": 0.7103,
+    "valence": 0.2852,
+    "tempo": 0.1065,
+    "loudness": 0.8651,
+    "acousticness": -0.3418
+   }
+  },
+  {
+   "id": "2urSBQat1mXT6bLgCunxAy",
+   "performer": "John Coltrane",
+   "artists": [
+    "John Coltrane"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "My Favorite Things (2022 Remaster)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ab93ff6a891d5dbffa53239ce360e10/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2urSBQat1mXT6bLgCunxAy",
+   "preview": {
+    "source": "deezer",
+    "id": 1744121937
+   },
+   "notes": null,
+   "x": 1.669,
+   "y": -0.1212,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5104,
+    "energy": 0.535,
+    "valence": 0.5232,
+    "tempo": 116.8911,
+    "loudness": -7.6347,
+    "acousticness": 0.5586,
+    "instrumentalness": 0.0912,
+    "speechiness": 0.0518,
+    "liveness": 0.1361
+   },
+   "z": {
+    "danceability": -0.0321,
+    "energy": 1.1727,
+    "valence": 0.6214,
+    "tempo": -0.1374,
+    "loudness": 1.296,
+    "acousticness": -0.5879
+   }
+  },
+  {
+   "id": "6NUPYhCYr3529Jf4HJ5qPK",
+   "performer": "Eva Cassidy",
+   "artists": [
+    "Eva Cassidy"
+   ],
+   "title": "Summertime (Somewhere)",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Somewhere",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/085ec664840dab919043d9b8766e3d63/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6NUPYhCYr3529Jf4HJ5qPK",
+   "preview": {
+    "source": "deezer",
+    "id": 2852642
+   },
+   "notes": null,
+   "x": -0.2104,
+   "y": -1.3884,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5821,
+    "energy": 0.2047,
+    "valence": 0.4024,
+    "tempo": 96.3221,
+    "loudness": -12.1741,
+    "acousticness": 0.9625,
+    "instrumentalness": 0.0106,
+    "speechiness": 0.0398,
+    "liveness": 0.1143
+   },
+   "z": {
+    "danceability": 0.5098,
+    "energy": -0.4115,
+    "valence": 0.0413,
+    "tempo": -1.3103,
+    "loudness": 0.4393,
+    "acousticness": 0.8743
+   }
+  },
+  {
+   "id": "72zhtYECxT2Zt0NN7pvDhG",
+   "performer": "The George Benson Quartet",
+   "artists": [
+    "The George Benson Quartet",
+    "Dorothy Heyward"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "It's Uptown",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b1ef4c9d40f3ea33b890aaf0e366f0d/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/72zhtYECxT2Zt0NN7pvDhG",
+   "preview": {
+    "source": "deezer",
+    "id": 856417
+   },
+   "notes": null,
+   "x": 1.7193,
+   "y": -0.0135,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.7408,
+    "energy": 0.2959,
+    "valence": 0.6051,
+    "tempo": 123.6854,
+    "loudness": -11.8316,
+    "acousticness": 0.5251,
+    "instrumentalness": 0.0,
+    "speechiness": 0.2101,
+    "liveness": 0.1387
+   },
+   "z": {
+    "danceability": 1.7092,
+    "energy": 0.0259,
+    "valence": 1.0147,
+    "tempo": 0.2501,
+    "loudness": 0.5039,
+    "acousticness": -0.7092
+   }
+  },
+  {
+   "id": "1Vnqdb4nkckUfOlTHXhThn",
+   "performer": "Sarah Vaughan",
+   "artists": [
+    "Sarah Vaughan",
+    "Studio Rio"
+   ],
+   "title": "Summertime - Studio Rio Version",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Summertime (Remastered)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1851b1005c2d68f45738b8afb82b095b/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/1Vnqdb4nkckUfOlTHXhThn",
+   "preview": {
+    "source": "deezer",
+    "id": 567010342
+   },
+   "notes": null,
+   "x": -0.557,
+   "y": -0.7227,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3844,
+    "energy": 0.3147,
+    "valence": 0.2645,
+    "tempo": 103.2959,
+    "loudness": -10.6274,
+    "acousticness": 0.8587,
+    "instrumentalness": 0.0109,
+    "speechiness": 0.0343,
+    "liveness": 0.1354
+   },
+   "z": {
+    "danceability": -0.9843,
+    "energy": 0.1161,
+    "valence": -0.621,
+    "tempo": -0.9126,
+    "loudness": 0.7312,
+    "acousticness": 0.4985
+   }
+  },
+  {
+   "id": "6acUcpLOd1rTiZsKRYRkdB",
+   "performer": "Arbee Trio",
+   "artists": [
+    "Arbee Trio"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Summertime",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc56bd1fd8c11706011cce52a88531c7/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6acUcpLOd1rTiZsKRYRkdB",
+   "preview": {
+    "source": "deezer",
+    "id": 404749082
+   },
+   "notes": null,
+   "x": -1.5441,
+   "y": -0.219,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5178,
+    "energy": 0.1405,
+    "valence": 0.1372,
+    "tempo": 114.7752,
+    "loudness": -18.2224,
+    "acousticness": 0.932,
+    "instrumentalness": 0.8095,
+    "speechiness": 0.0462,
+    "liveness": 0.1069
+   },
+   "z": {
+    "danceability": 0.0239,
+    "energy": -0.7194,
+    "valence": -1.2323,
+    "tempo": -0.258,
+    "loudness": -0.7021,
+    "acousticness": 0.7639
+   }
+  },
+  {
+   "id": "4xu3MGg41n91QNs6NByGs6",
+   "performer": "Soul Jazz Unit",
+   "artists": [
+    "Soul Jazz Unit"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Il caffè italiano: Roma (Italian Lounge Espresso Music)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5f9b145e9e30aadbb31838c27f1eaf21/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4xu3MGg41n91QNs6NByGs6",
+   "preview": {
+    "source": "deezer",
+    "id": 117036822
+   },
+   "notes": null,
+   "x": -0.2461,
+   "y": -3.2329,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.2771,
+    "energy": 0.451,
+    "valence": 0.3721,
+    "tempo": 56.688,
+    "loudness": -13.9732,
+    "acousticness": 0.486,
+    "instrumentalness": 0.8611,
+    "speechiness": 0.0542,
+    "liveness": 0.1798
+   },
+   "z": {
+    "danceability": -1.7953,
+    "energy": 0.7698,
+    "valence": -0.1043,
+    "tempo": -3.5704,
+    "loudness": 0.0998,
+    "acousticness": -0.8508
+   }
+  },
+  {
+   "id": "0XL0j2T7CMEJFLfWvwDP5J",
+   "performer": "Giovanni Hidalgo",
+   "artists": [
+    "Giovanni Hidalgo",
+    "George Gershwin"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "¡Con Mucho Ritmo! The Very Best Of TropiJazz",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d37b02dae0d4ec3230c5e649378bd728/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0XL0j2T7CMEJFLfWvwDP5J",
+   "preview": {
+    "source": "deezer",
+    "id": 1574936
+   },
+   "notes": null,
+   "x": 3.5538,
+   "y": 1.0665,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.638,
+    "energy": 0.705,
+    "valence": 0.7413,
+    "tempo": 140.8322,
+    "loudness": -7.0023,
+    "acousticness": 0.2404,
+    "instrumentalness": 0.3112,
+    "speechiness": 0.0374,
+    "liveness": 0.1327
+   },
+   "z": {
+    "danceability": 0.9323,
+    "energy": 1.988,
+    "valence": 1.6688,
+    "tempo": 1.2279,
+    "loudness": 1.4153,
+    "acousticness": -1.7399
+   }
+  },
+  {
+   "id": "6NWRR78D9Zfb1XyJ5kMDdJ",
+   "performer": "New York Lounge Quartett",
+   "artists": [
+    "New York Lounge Quartett"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Sunny Jazz Quietude",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c77b9a1048d2239bcc5a4b51b28e3ec/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6NWRR78D9Zfb1XyJ5kMDdJ",
+   "preview": {
+    "source": "deezer",
+    "id": 2871351032
+   },
+   "notes": null,
+   "x": -1.3608,
+   "y": 1.1426,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5379,
+    "energy": 0.0929,
+    "valence": 0.3474,
+    "tempo": 141.0205,
+    "loudness": -20.7666,
+    "acousticness": 0.9907,
+    "instrumentalness": 0.9283,
+    "speechiness": 0.0534,
+    "liveness": 0.1204
+   },
+   "z": {
+    "danceability": 0.1758,
+    "energy": -0.9477,
+    "valence": -0.2229,
+    "tempo": 1.2386,
+    "loudness": -1.1822,
+    "acousticness": 0.9764
+   }
+  },
+  {
+   "id": "3LvZCkEeiOnie93iUxWD39",
+   "performer": "Billie Holiday",
+   "artists": [
+    "Billie Holiday"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "The Essential Billie Holiday",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/89ab32aee3f051169efc7ea40c822374/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3LvZCkEeiOnie93iUxWD39",
+   "preview": {
+    "source": "deezer",
+    "id": 7511777
+   },
+   "notes": null,
+   "x": 0.6517,
+   "y": -0.1068,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5734,
+    "energy": 0.2439,
+    "valence": 0.5998,
+    "tempo": 119.7593,
+    "loudness": -9.9334,
+    "acousticness": 0.896,
+    "instrumentalness": 0.0045,
+    "speechiness": 0.0421,
+    "liveness": 0.1371
+   },
+   "z": {
+    "danceability": 0.4441,
+    "energy": -0.2235,
+    "valence": 0.9893,
+    "tempo": 0.0262,
+    "loudness": 0.8622,
+    "acousticness": 0.6335
+   }
+  },
+  {
+   "id": "0elUr9C5C7kVupgjlm5P1x",
+   "performer": "Steven C",
+   "artists": [
+    "Steven C"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "30 Greatest Pop Classics on Piano",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/380e4dcf5e4571d1e8b9d51ef8352a11/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0elUr9C5C7kVupgjlm5P1x",
+   "preview": {
+    "source": "deezer",
+    "id": 3725555292
+   },
+   "notes": null,
+   "x": -2.1238,
+   "y": 0.7732,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3643,
+    "energy": 0.1232,
+    "valence": 0.105,
+    "tempo": 129.4258,
+    "loudness": -18.3946,
+    "acousticness": 0.9459,
+    "instrumentalness": 0.913,
+    "speechiness": 0.0391,
+    "liveness": 0.1004
+   },
+   "z": {
+    "danceability": -1.1363,
+    "energy": -0.8023,
+    "valence": -1.387,
+    "tempo": 0.5774,
+    "loudness": -0.7346,
+    "acousticness": 0.8142
+   }
+  },
+  {
+   "id": "2wae5OnZ2PfyhY73qIuMB3",
+   "performer": "Parov Stelar",
+   "artists": [
+    "Parov Stelar",
+    "Maya Bensalem"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "The Demon Diaries",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ddea6f7dea3cc8101b6b0867b347134/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2wae5OnZ2PfyhY73qIuMB3",
+   "preview": {
+    "source": "deezer",
+    "id": 3677802432
+   },
+   "notes": null,
+   "x": -0.2531,
+   "y": 0.772,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.448,
+    "energy": 0.339,
+    "valence": 0.2297,
+    "tempo": 130.6671,
+    "loudness": -12.633,
+    "acousticness": 0.7275,
+    "instrumentalness": 0.0648,
+    "speechiness": 0.0355,
+    "liveness": 0.1162
+   },
+   "z": {
+    "danceability": -0.5037,
+    "energy": 0.2326,
+    "valence": -0.7881,
+    "tempo": 0.6482,
+    "loudness": 0.3527,
+    "acousticness": 0.0235
+   }
+  },
+  {
+   "id": "7gMTbGbUBQ1X2HZgMBo6Td",
+   "performer": "Monica Zetterlund",
+   "artists": [
+    "Monica Zetterlund",
+    "Carli Tornehave"
+   ],
+   "title": "Summertime (feat. Carli Tornehave)",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Diamanter - 50-talet",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/518076c6bb996244970dd3f98b4794ee/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7gMTbGbUBQ1X2HZgMBo6Td",
+   "preview": {
+    "source": "deezer",
+    "id": 77482623
+   },
+   "notes": null,
+   "x": -1.3523,
+   "y": 0.9509,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3906,
+    "energy": 0.1538,
+    "valence": 0.2644,
+    "tempo": 133.7517,
+    "loudness": -15.5469,
+    "acousticness": 0.9365,
+    "instrumentalness": 0.0099,
+    "speechiness": 0.0342,
+    "liveness": 0.1194
+   },
+   "z": {
+    "danceability": -0.9375,
+    "energy": -0.6556,
+    "valence": -0.6215,
+    "tempo": 0.8241,
+    "loudness": -0.1972,
+    "acousticness": 0.7802
+   }
+  },
+  {
+   "id": "18bC6vwQf5L5QTgMb8DGWs",
+   "performer": "Nigel Kennedy",
+   "artists": [
+    "George Gershwin",
+    "Nigel Kennedy"
+   ],
+   "title": "Gershwin / Arr. Kennedy: Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Kennedy Meets Gershwin",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4a11d5d19bbdfb23528cb5f6195cee19/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/18bC6vwQf5L5QTgMb8DGWs",
+   "preview": {
+    "source": "deezer",
+    "id": 491310672
+   },
+   "notes": null,
+   "x": -3.1593,
+   "y": 1.0751,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.1384,
+    "energy": 0.0893,
+    "valence": 0.0818,
+    "tempo": 130.6152,
+    "loudness": -21.4197,
+    "acousticness": 0.9001,
+    "instrumentalness": 0.9091,
+    "speechiness": 0.0432,
+    "liveness": 0.1134
+   },
+   "z": {
+    "danceability": -2.8435,
+    "energy": -0.9649,
+    "valence": -1.4984,
+    "tempo": 0.6452,
+    "loudness": -1.3055,
+    "acousticness": 0.6484
+   }
+  },
+  {
+   "id": "20YyILCs8lg6Ziba1iXHpa",
+   "performer": "The Go Getters",
+   "artists": [
+    "The Go Getters"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Motormouth",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/47da708b30307abf59da3a2e4ecf41ff/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/20YyILCs8lg6Ziba1iXHpa",
+   "preview": {
+    "source": "deezer",
+    "id": 72000554
+   },
+   "notes": null,
+   "x": 2.9974,
+   "y": -0.1163,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6407,
+    "energy": 0.5999,
+    "valence": 0.6972,
+    "tempo": 119.7589,
+    "loudness": -7.4395,
+    "acousticness": 0.3143,
+    "instrumentalness": 0.0,
+    "speechiness": 0.0458,
+    "liveness": 0.1268
+   },
+   "z": {
+    "danceability": 0.9527,
+    "energy": 1.4839,
+    "valence": 1.457,
+    "tempo": 0.0262,
+    "loudness": 1.3328,
+    "acousticness": -1.4724
+   }
+  },
+  {
+   "id": "6i4JId2CAtxXgYknmKewZM",
+   "performer": "George Nascimento",
+   "artists": [
+    "George Nascimento"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Gershwin Solo Piano",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/996ea37c7103b6f9c1744516e7ce0003/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6i4JId2CAtxXgYknmKewZM",
+   "preview": {
+    "source": "deezer",
+    "id": 74332402
+   },
+   "notes": null,
+   "x": -2.4563,
+   "y": -1.3471,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4656,
+    "energy": 0.0283,
+    "valence": 0.1676,
+    "tempo": 94.4745,
+    "loudness": -22.5181,
+    "acousticness": 1.0,
+    "instrumentalness": 0.9388,
+    "speechiness": 0.0539,
+    "liveness": 0.1059
+   },
+   "z": {
+    "danceability": -0.3707,
+    "energy": -1.2575,
+    "valence": -1.0864,
+    "tempo": -1.4157,
+    "loudness": -1.5127,
+    "acousticness": 1.0101
+   }
+  },
+  {
+   "id": "4hdLlKWTBWEj0DE0dR4Qmt",
+   "performer": "Sarah Vaughan",
+   "artists": [
+    "Sarah Vaughan"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Summertime (Remastered)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1851b1005c2d68f45738b8afb82b095b/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4hdLlKWTBWEj0DE0dR4Qmt",
+   "preview": {
+    "source": "deezer",
+    "id": 567010342
+   },
+   "notes": null,
+   "x": -0.557,
+   "y": -0.7227,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3844,
+    "energy": 0.3147,
+    "valence": 0.2645,
+    "tempo": 103.2959,
+    "loudness": -10.6274,
+    "acousticness": 0.8587,
+    "instrumentalness": 0.0109,
+    "speechiness": 0.0343,
+    "liveness": 0.1354
+   },
+   "z": {
+    "danceability": -0.9843,
+    "energy": 0.1161,
+    "valence": -0.621,
+    "tempo": -0.9126,
+    "loudness": 0.7312,
+    "acousticness": 0.4985
+   }
+  },
+  {
+   "id": "5RrOG5qJHXmuPCDXZVfi3P",
+   "performer": "Stan Getz",
+   "artists": [
+    "Stan Getz"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "West Coast Jazz (Expanded Edition)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a27df4899211f072f5f02adf11dfeb8/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5RrOG5qJHXmuPCDXZVfi3P",
+   "preview": {
+    "source": "deezer",
+    "id": 2537923
+   },
+   "notes": null,
+   "x": -1.5077,
+   "y": -0.2738,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4436,
+    "energy": 0.1125,
+    "valence": 0.3884,
+    "tempo": 114.2031,
+    "loudness": -19.824,
+    "acousticness": 0.9693,
+    "instrumentalness": 0.5991,
+    "speechiness": 0.0454,
+    "liveness": 0.1179
+   },
+   "z": {
+    "danceability": -0.5369,
+    "energy": -0.8537,
+    "valence": -0.026,
+    "tempo": -0.2907,
+    "loudness": -1.0043,
+    "acousticness": 0.8989
+   }
+  },
+  {
+   "id": "2dMyPRpSv1mjHta3Usx6HM",
+   "performer": "Milk & Sugar",
+   "artists": [
+    "Milk & Sugar"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "20 Years of Milk & Sugar",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1894fea376d739e6174dff11758cadd2/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2dMyPRpSv1mjHta3Usx6HM",
+   "preview": {
+    "source": "deezer",
+    "id": 412522332
+   },
+   "notes": null,
+   "x": 4.3166,
+   "y": -0.0445,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.7859,
+    "energy": 0.7734,
+    "valence": 0.6354,
+    "tempo": 122.5181,
+    "loudness": -5.2202,
+    "acousticness": 0.0608,
+    "instrumentalness": 0.026,
+    "speechiness": 0.0574,
+    "liveness": 0.1109
+   },
+   "z": {
+    "danceability": 2.0501,
+    "energy": 2.3161,
+    "valence": 1.1602,
+    "tempo": 0.1835,
+    "loudness": 1.7516,
+    "acousticness": -2.3901
+   }
+  },
+  {
+   "id": "5Z6MDu3UQ7Fd3dCKZBEeX0",
+   "performer": "Acker Bilk",
+   "artists": [
+    "Acker Bilk"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Clarinet Moods",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/401b17f6509d1b972e57bf6da6ed2112/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5Z6MDu3UQ7Fd3dCKZBEeX0",
+   "preview": {
+    "source": "deezer",
+    "id": 3368089
+   },
+   "notes": null,
+   "x": -1.6666,
+   "y": -0.4946,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3376,
+    "energy": 0.1747,
+    "valence": 0.2352,
+    "tempo": 106.9452,
+    "loudness": -16.1504,
+    "acousticness": 0.927,
+    "instrumentalness": 0.8868,
+    "speechiness": 0.0379,
+    "liveness": 0.1161
+   },
+   "z": {
+    "danceability": -1.338,
+    "energy": -0.5554,
+    "valence": -0.7617,
+    "tempo": -0.7045,
+    "loudness": -0.3111,
+    "acousticness": 0.7458
+   }
+  },
+  {
+   "id": "5TErQt6kbcJ8K2vg9bv7lE",
+   "performer": "Gare Du Nord",
+   "artists": [
+    "Gare Du Nord"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Love For Lunch",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a6d0cf44ec09f198162ddbf0e1eb3950/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5TErQt6kbcJ8K2vg9bv7lE",
+   "preview": {
+    "source": "deezer",
+    "id": 432135112
+   },
+   "notes": null,
+   "x": 3.0358,
+   "y": -0.1501,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.7007,
+    "energy": 0.6086,
+    "valence": 0.5087,
+    "tempo": 118.51,
+    "loudness": -9.6578,
+    "acousticness": 0.0291,
+    "instrumentalness": 0.1246,
+    "speechiness": 0.0487,
+    "liveness": 0.1356
+   },
+   "z": {
+    "danceability": 1.4062,
+    "energy": 1.5257,
+    "valence": 0.5518,
+    "tempo": -0.0451,
+    "loudness": 0.9142,
+    "acousticness": -2.5049
+   }
+  },
+  {
+   "id": "1YBUcPx2RFfmzLDOVPMXgW",
+   "performer": "Klazz Brothers",
+   "artists": [
+    "Klazz Brothers",
+    "Cuba Percussion"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Jazz Meets Cuba",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/88355b7b6d6140c6934e217a204e691f/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/1YBUcPx2RFfmzLDOVPMXgW",
+   "preview": {
+    "source": "deezer",
+    "id": 899409
+   },
+   "notes": null,
+   "x": 1.8521,
+   "y": -0.888,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6217,
+    "energy": 0.6334,
+    "valence": 0.6643,
+    "tempo": 107.2925,
+    "loudness": -11.5777,
+    "acousticness": 0.7767,
+    "instrumentalness": 0.8569,
+    "speechiness": 0.0439,
+    "liveness": 0.1354
+   },
+   "z": {
+    "danceability": 0.8091,
+    "energy": 1.6446,
+    "valence": 1.299,
+    "tempo": -0.6847,
+    "loudness": 0.5519,
+    "acousticness": 0.2016
+   }
+  },
+  {
+   "id": "0o4Mql3kfYpNbYb7lixZQz",
+   "performer": "C-M Carlsson",
+   "artists": [
+    "C-M Carlsson"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Live Från Pianobaren På Hotel Tylösand",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d086d727f826ccf8d51acf56e4d869c8/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0o4Mql3kfYpNbYb7lixZQz",
+   "preview": {
+    "source": "deezer",
+    "id": 593294622
+   },
+   "notes": null,
+   "x": 2.9178,
+   "y": 0.8415,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6908,
+    "energy": 0.5689,
+    "valence": 0.6201,
+    "tempo": 137.335,
+    "loudness": -7.5763,
+    "acousticness": 0.349,
+    "instrumentalness": 0.0113,
+    "speechiness": 0.0602,
+    "liveness": 0.1199
+   },
+   "z": {
+    "danceability": 1.3313,
+    "energy": 1.3353,
+    "valence": 1.0867,
+    "tempo": 1.0284,
+    "loudness": 1.307,
+    "acousticness": -1.3468
+   }
+  },
+  {
+   "id": "4r7XZEtthvaoXeYCcOVTUO",
+   "performer": "Sissel",
+   "artists": [
+    "Sissel"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Sissel",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3fd6a7bb7fb94dce568b68d220e72f00/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4r7XZEtthvaoXeYCcOVTUO",
+   "preview": {
+    "source": "deezer",
+    "id": 3055408
+   },
+   "notes": null,
+   "x": -2.2606,
+   "y": 0.8053,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3542,
+    "energy": 0.0709,
+    "valence": 0.1191,
+    "tempo": 129.8716,
+    "loudness": -18.4667,
+    "acousticness": 0.9504,
+    "instrumentalness": 0.0105,
+    "speechiness": 0.0515,
+    "liveness": 0.1096
+   },
+   "z": {
+    "danceability": -1.2126,
+    "energy": -1.0532,
+    "valence": -1.3193,
+    "tempo": 0.6028,
+    "loudness": -0.7482,
+    "acousticness": 0.8305
+   }
+  },
+  {
+   "id": "5vMsDQyPSp88z8kuEzH9MD",
+   "performer": "MauColi",
+   "artists": [
+    "MauColi"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Piano Jazz",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/0a/36/ee0a3657-3dfb-32f6-180b-55db6b11ce5a/7509995101264.jpg/500x500bb.jpg",
+   "spotify_url": "https://open.spotify.com/track/5vMsDQyPSp88z8kuEzH9MD",
+   "preview": {
+    "source": "itunes",
+    "id": 6805239831
+   },
+   "notes": null,
+   "x": -1.244,
+   "y": -1.405,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4647,
+    "energy": 0.1931,
+    "valence": 0.3111,
+    "tempo": 93.7537,
+    "loudness": -17.6423,
+    "acousticness": 0.9329,
+    "instrumentalness": 0.8543,
+    "speechiness": 0.0485,
+    "liveness": 0.1274
+   },
+   "z": {
+    "danceability": -0.3775,
+    "energy": -0.4671,
+    "valence": -0.3972,
+    "tempo": -1.4568,
+    "loudness": -0.5926,
+    "acousticness": 0.7671
+   }
+  },
+  {
+   "id": "1LUrd2yfbNGl7BTKUophsB",
+   "performer": "David Marston",
+   "artists": [
+    "David Marston",
+    "Brigitte Zozula",
+    "Aquiles Navarro",
+    "Frano"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Summertime",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ad838d0581ef48699e831c2c73d1101/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/1LUrd2yfbNGl7BTKUophsB",
+   "preview": {
+    "source": "deezer",
+    "id": 514307012
+   },
+   "notes": null,
+   "x": 2.1677,
+   "y": -0.2891,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.8195,
+    "energy": 0.4354,
+    "valence": 0.3099,
+    "tempo": 117.5613,
+    "loudness": -11.4745,
+    "acousticness": 0.1978,
+    "instrumentalness": 0.0645,
+    "speechiness": 0.0909,
+    "liveness": 0.102
+   },
+   "z": {
+    "danceability": 2.304,
+    "energy": 0.695,
+    "valence": -0.403,
+    "tempo": -0.0992,
+    "loudness": 0.5713,
+    "acousticness": -1.8941
+   }
+  },
+  {
+   "id": "20C1dI1cNlftf7odf7bDVp",
+   "performer": "The Spotnicks",
+   "artists": [
+    "The Spotnicks"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Tracks",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37ee3b561e2686900e777ba8abc96043/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/20C1dI1cNlftf7odf7bDVp",
+   "preview": {
+    "source": "deezer",
+    "id": 894529822
+   },
+   "notes": null,
+   "x": 1.443,
+   "y": -0.568,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.614,
+    "energy": 0.4984,
+    "valence": 0.3914,
+    "tempo": 110.1348,
+    "loudness": -10.7034,
+    "acousticness": 0.4897,
+    "instrumentalness": 0.8024,
+    "speechiness": 0.0356,
+    "liveness": 0.1098
+   },
+   "z": {
+    "danceability": 0.7509,
+    "energy": 0.9971,
+    "valence": -0.0116,
+    "tempo": -0.5226,
+    "loudness": 0.7168,
+    "acousticness": -0.8374
+   }
+  },
+  {
+   "id": "38yOLdSikIxqR1tWtqnE4h",
+   "performer": "Paul Desmond",
+   "artists": [
+    "Paul Desmond"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Summertime",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/867084ed288258ba29befa23b7132963/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/38yOLdSikIxqR1tWtqnE4h",
+   "preview": {
+    "source": "deezer",
+    "id": 7508851
+   },
+   "notes": null,
+   "x": 0.317,
+   "y": -0.061,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5819,
+    "energy": 0.2323,
+    "valence": 0.6549,
+    "tempo": 121.6617,
+    "loudness": -14.1225,
+    "acousticness": 0.9593,
+    "instrumentalness": 0.0914,
+    "speechiness": 0.0451,
+    "liveness": 0.134
+   },
+   "z": {
+    "danceability": 0.5083,
+    "energy": -0.2791,
+    "valence": 1.2539,
+    "tempo": 0.1347,
+    "loudness": 0.0716,
+    "acousticness": 0.8627
+   }
+  },
+  {
+   "id": "6e5xqzCnQJnsEg9ZilGdxd",
+   "performer": "Scary Pockets",
+   "artists": [
+    "Scary Pockets",
+    "Olivia Kuper Harris"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Funk Ninja",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f523d18b769ea0bac1fd4d0bffda3649/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6e5xqzCnQJnsEg9ZilGdxd",
+   "preview": {
+    "source": "deezer",
+    "id": 1137974782
+   },
+   "notes": null,
+   "x": 2.694,
+   "y": 1.1858,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6795,
+    "energy": 0.5745,
+    "valence": 0.6982,
+    "tempo": 144.383,
+    "loudness": -9.2311,
+    "acousticness": 0.5155,
+    "instrumentalness": 0.0127,
+    "speechiness": 0.0818,
+    "liveness": 0.1148
+   },
+   "z": {
+    "danceability": 1.2459,
+    "energy": 1.3621,
+    "valence": 1.4618,
+    "tempo": 1.4303,
+    "loudness": 0.9947,
+    "acousticness": -0.744
+   }
+  },
+  {
+   "id": "6IOF1qql91tgiS1VoMb54H",
+   "performer": "Kenny G",
+   "artists": [
+    "Kenny G",
+    "George Benson"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Classics In The Key Of G",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/86c1639ed51fcb0a3611c8b3e42830a2/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6IOF1qql91tgiS1VoMb54H",
+   "preview": {
+    "source": "deezer",
+    "id": 15412140
+   },
+   "notes": null,
+   "x": -1.4698,
+   "y": -0.6022,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3693,
+    "energy": 0.156,
+    "valence": 0.1635,
+    "tempo": 104.6403,
+    "loudness": -15.1964,
+    "acousticness": 0.7808,
+    "instrumentalness": 0.895,
+    "speechiness": 0.0388,
+    "liveness": 0.1055
+   },
+   "z": {
+    "danceability": -1.0985,
+    "energy": -0.645,
+    "valence": -1.106,
+    "tempo": -0.836,
+    "loudness": -0.131,
+    "acousticness": 0.2165
+   }
+  },
+  {
+   "id": "4NikDsr8RCjT0CV1Kmfbx6",
+   "performer": "Artie Shaw",
+   "artists": [
+    "Artie Shaw",
+    "Gramercy Five"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "The Complete Spotlight Band 1945 Broadcasts",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5e8c57e6bd6554188cfff966170d65f/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4NikDsr8RCjT0CV1Kmfbx6",
+   "preview": {
+    "source": "deezer",
+    "id": 2200966667
+   },
+   "notes": null,
+   "x": -1.4632,
+   "y": -1.1658,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3768,
+    "energy": 0.2203,
+    "valence": 0.3269,
+    "tempo": 96.5669,
+    "loudness": -18.0373,
+    "acousticness": 0.9423,
+    "instrumentalness": 0.8669,
+    "speechiness": 0.0456,
+    "liveness": 0.1486
+   },
+   "z": {
+    "danceability": -1.0418,
+    "energy": -0.3367,
+    "valence": -0.3213,
+    "tempo": -1.2963,
+    "loudness": -0.6672,
+    "acousticness": 0.8012
+   }
+  },
+  {
+   "id": "6vcDutEdbPCJlDcPMElzxB",
+   "performer": "Rebecca Ferguson",
+   "artists": [
+    "Rebecca Ferguson"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Lady Sings the Blues",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8379ab103ac65f07ec29c9fa33c36e45/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6vcDutEdbPCJlDcPMElzxB",
+   "preview": {
+    "source": "deezer",
+    "id": 94515454
+   },
+   "notes": null,
+   "x": -1.1269,
+   "y": -0.4524,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3646,
+    "energy": 0.2063,
+    "valence": 0.1675,
+    "tempo": 107.1082,
+    "loudness": -11.4983,
+    "acousticness": 0.8473,
+    "instrumentalness": 0.0135,
+    "speechiness": 0.025,
+    "liveness": 0.1267
+   },
+   "z": {
+    "danceability": -1.134,
+    "energy": -0.4038,
+    "valence": -1.0868,
+    "tempo": -0.6952,
+    "loudness": 0.5668,
+    "acousticness": 0.4572
+   }
+  },
+  {
+   "id": "0Z5ylE8yV1j3gLFWdmkTgS",
+   "performer": "Aaron Neville",
+   "artists": [
+    "Aaron Neville"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Nature Boy: The Standards Album",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d7a773d317f3203e85602e3df127f58b/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0Z5ylE8yV1j3gLFWdmkTgS",
+   "preview": {
+    "source": "deezer",
+    "id": 2628414
+   },
+   "notes": null,
+   "x": 1.3698,
+   "y": -1.0437,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.7605,
+    "energy": 0.3241,
+    "valence": 0.5871,
+    "tempo": 106.3607,
+    "loudness": -12.325,
+    "acousticness": 0.75,
+    "instrumentalness": 0.0398,
+    "speechiness": 0.0713,
+    "liveness": 0.1104
+   },
+   "z": {
+    "danceability": 1.8581,
+    "energy": 0.1612,
+    "valence": 0.9283,
+    "tempo": -0.7379,
+    "loudness": 0.4108,
+    "acousticness": 0.105
+   }
+  },
+  {
+   "id": "5HwWyIt6nymEdmCmTf1Vhy",
+   "performer": "Molly Johnson",
+   "artists": [
+    "Molly Johnson"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Another Day",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea9b2483e73ee08df5ae5edd2bb116d7/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5HwWyIt6nymEdmCmTf1Vhy",
+   "preview": {
+    "source": "deezer",
+    "id": 65960525
+   },
+   "notes": null,
+   "x": 2.34,
+   "y": -0.0543,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.8386,
+    "energy": 0.2639,
+    "valence": 0.6447,
+    "tempo": 124.2731,
+    "loudness": -13.4716,
+    "acousticness": 0.229,
+    "instrumentalness": 0.0299,
+    "speechiness": 0.1562,
+    "liveness": 0.1167
+   },
+   "z": {
+    "danceability": 2.4484,
+    "energy": -0.1275,
+    "valence": 1.2049,
+    "tempo": 0.2836,
+    "loudness": 0.1945,
+    "acousticness": -1.7812
+   }
+  },
+  {
+   "id": "2u9iEBZyrgNSHDu6IIfuv4",
+   "performer": "Stan Getz Quartet",
+   "artists": [
+    "Stan Getz Quartet"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Standards: Great Songs/Great Performances",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/85109f2711bf8663051ecee211f96cf9/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2u9iEBZyrgNSHDu6IIfuv4",
+   "preview": {
+    "source": "deezer",
+    "id": 649752572
+   },
+   "notes": null,
+   "x": -1.2902,
+   "y": 0.6877,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4219,
+    "energy": 0.1504,
+    "valence": 0.3525,
+    "tempo": 130.4895,
+    "loudness": -16.9432,
+    "acousticness": 0.9926,
+    "instrumentalness": 0.2486,
+    "speechiness": 0.034,
+    "liveness": 0.1261
+   },
+   "z": {
+    "danceability": -0.7009,
+    "energy": -0.6719,
+    "valence": -0.1984,
+    "tempo": 0.6381,
+    "loudness": -0.4607,
+    "acousticness": 0.9833
+   }
+  },
+  {
+   "id": "0pYdAlNrx5swqUOto7DPS8",
+   "performer": "Ray Conniff",
+   "artists": [
+    "Ray Conniff"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Say It With Music",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/89a9f9744697ed682b130893f2a4c423/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0pYdAlNrx5swqUOto7DPS8",
+   "preview": {
+    "source": "deezer",
+    "id": 72189563
+   },
+   "notes": null,
+   "x": -0.7486,
+   "y": -2.1461,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4842,
+    "energy": 0.2095,
+    "valence": 0.2498,
+    "tempo": 79.8578,
+    "loudness": -11.8489,
+    "acousticness": 0.885,
+    "instrumentalness": 0.0927,
+    "speechiness": 0.0348,
+    "liveness": 0.1133
+   },
+   "z": {
+    "danceability": -0.2301,
+    "energy": -0.3884,
+    "valence": -0.6916,
+    "tempo": -2.2492,
+    "loudness": 0.5007,
+    "acousticness": 0.5937
+   }
+  },
+  {
+   "id": "7F8SfuKQEXj70q3w2LImpK",
+   "performer": "The Platters",
+   "artists": [
+    "The Platters"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Encore Of Broadway Golden Hits",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/757ef1117a5412373771ae3d4a40836c/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7F8SfuKQEXj70q3w2LImpK",
+   "preview": {
+    "source": "deezer",
+    "id": 3140449371
+   },
+   "notes": null,
+   "x": -0.6103,
+   "y": 1.0179,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.451,
+    "energy": 0.2385,
+    "valence": 0.2721,
+    "tempo": 135.7831,
+    "loudness": -12.0055,
+    "acousticness": 0.9234,
+    "instrumentalness": 0.003,
+    "speechiness": 0.0303,
+    "liveness": 0.1161
+   },
+   "z": {
+    "danceability": -0.481,
+    "energy": -0.2494,
+    "valence": -0.5845,
+    "tempo": 0.9399,
+    "loudness": 0.4711,
+    "acousticness": 0.7327
+   }
+  },
+  {
+   "id": "70cYMx8O0hXc2C04MzjtPK",
+   "performer": "Armand Van Helden",
+   "artists": [
+    "Armand Van Helden"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "2 Future 4 U",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e957c64e0333d10ada19e3623e60b936/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/70cYMx8O0hXc2C04MzjtPK",
+   "preview": {
+    "source": "deezer",
+    "id": 6166677
+   },
+   "notes": null,
+   "x": 3.2438,
+   "y": 0.129,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.8821,
+    "energy": 0.4306,
+    "valence": 0.7937,
+    "tempo": 129.5566,
+    "loudness": -9.9837,
+    "acousticness": 0.4072,
+    "instrumentalness": 0.7441,
+    "speechiness": 0.0638,
+    "liveness": 0.0929
+   },
+   "z": {
+    "danceability": 2.7771,
+    "energy": 0.672,
+    "valence": 1.9205,
+    "tempo": 0.5849,
+    "loudness": 0.8527,
+    "acousticness": -1.136
+   }
+  },
+  {
+   "id": "3Gtw57HEmgNmZBADu2ft83",
+   "performer": "Nina Simone",
+   "artists": [
+    "Nina Simone"
+   ],
+   "title": "Summertime - Live at Town Hall; 2004 Remaster",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Soft Silk - My Baby Just Cares For Me",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bddac5be8f0de0899a74b37ba4be748b/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3Gtw57HEmgNmZBADu2ft83",
+   "preview": {
+    "source": "deezer",
+    "id": 1137981742
+   },
+   "notes": null,
+   "x": -3.1638,
+   "y": 0.7309,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3066,
+    "energy": 0.0703,
+    "valence": 0.1134,
+    "tempo": 128.4282,
+    "loudness": -27.6519,
+    "acousticness": 0.9076,
+    "instrumentalness": 0.8574,
+    "speechiness": 0.0454,
+    "liveness": 0.1186
+   },
+   "z": {
+    "danceability": -1.5723,
+    "energy": -1.0561,
+    "valence": -1.3466,
+    "tempo": 0.5205,
+    "loudness": -2.4816,
+    "acousticness": 0.6755
+   }
+  },
+  {
+   "id": "4wJAYGLzX0EiqI24MB3LEz",
+   "performer": "MFSB",
+   "artists": [
+    "MFSB"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Summertime",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9c08635152b3e9829241c72c1d02b544/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4wJAYGLzX0EiqI24MB3LEz",
+   "preview": {
+    "source": "deezer",
+    "id": 16161536
+   },
+   "notes": null,
+   "x": 0.744,
+   "y": 0.5058,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.4342,
+    "energy": 0.4522,
+    "valence": 0.3978,
+    "tempo": 125.9598,
+    "loudness": -12.3933,
+    "acousticness": 0.4516,
+    "instrumentalness": 0.6854,
+    "speechiness": 0.04,
+    "liveness": 0.1375
+   },
+   "z": {
+    "danceability": -0.608,
+    "energy": 0.7756,
+    "valence": 0.0192,
+    "tempo": 0.3798,
+    "loudness": 0.3979,
+    "acousticness": -0.9753
+   }
+  },
+  {
+   "id": "2LXX9kvLZyyoJVEvtYWZdh",
+   "performer": "Larry Adler",
+   "artists": [
+    "Larry Adler",
+    "Peter Gabriel"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "The Piano Roll Recordings",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9f492a79cbd6fdca681c426782eecdeb/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2LXX9kvLZyyoJVEvtYWZdh",
+   "preview": {
+    "source": "deezer",
+    "id": 3677241102
+   },
+   "notes": null,
+   "x": -0.767,
+   "y": 1.2112,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3739,
+    "energy": 0.226,
+    "valence": 0.3395,
+    "tempo": 138.1697,
+    "loudness": -13.3281,
+    "acousticness": 0.8697,
+    "instrumentalness": 0.003,
+    "speechiness": 0.0427,
+    "liveness": 0.1049
+   },
+   "z": {
+    "danceability": -1.0637,
+    "energy": -0.3093,
+    "valence": -0.2608,
+    "tempo": 1.076,
+    "loudness": 0.2215,
+    "acousticness": 0.5383
+   }
+  },
+  {
+   "id": "3CTPUstYBBTjg0nfYAFn8N",
+   "performer": "Willie \"The Lion\" Smith",
+   "artists": [
+    "Willie \"The Lion\" Smith"
+   ],
+   "title": "Summertime - Instrumental",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Willie The Lion Smith",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/60fbc2733fff030aec056c7ae3965d1b/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3CTPUstYBBTjg0nfYAFn8N",
+   "preview": {
+    "source": "deezer",
+    "id": 5975216
+   },
+   "notes": null,
+   "x": -2.4435,
+   "y": 0.4957,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4855,
+    "energy": 0.0165,
+    "valence": 0.1489,
+    "tempo": 127.5804,
+    "loudness": -23.9216,
+    "acousticness": 0.9855,
+    "instrumentalness": 0.9281,
+    "speechiness": 0.0514,
+    "liveness": 0.0987
+   },
+   "z": {
+    "danceability": -0.2203,
+    "energy": -1.3141,
+    "valence": -1.1762,
+    "tempo": 0.4722,
+    "loudness": -1.7776,
+    "acousticness": 0.9576
+   }
+  },
+  {
+   "id": "7mo9S3KcT5Kynv1ZQaq3U9",
+   "performer": "Foggy Mountain Rockers",
+   "artists": [
+    "Foggy Mountain Rockers"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Dressed in Black",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fdeb4d4b690bedd3e2a3e64ce11038e6/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7mo9S3KcT5Kynv1ZQaq3U9",
+   "preview": {
+    "source": "deezer",
+    "id": 1148725802
+   },
+   "notes": null,
+   "x": -0.8745,
+   "y": -1.2609,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4485,
+    "energy": 0.1853,
+    "valence": 0.2816,
+    "tempo": 95.2195,
+    "loudness": -12.446,
+    "acousticness": 0.9024,
+    "instrumentalness": 0.011,
+    "speechiness": 0.0578,
+    "liveness": 0.1401
+   },
+   "z": {
+    "danceability": -0.4999,
+    "energy": -0.5045,
+    "valence": -0.5389,
+    "tempo": -1.3732,
+    "loudness": 0.388,
+    "acousticness": 0.6567
+   }
+  },
+  {
+   "id": "5s6pZT235EW8XsHBeIATj4",
+   "performer": "Gershwin / Heyward",
+   "artists": [
+    "Gershwin / Heyward",
+    "Gershwin",
+    "Heyward",
+    "George Gershwin",
+    "Royal Philharmonic Orchestra"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Start It Up",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fba07fe4f0e26b30ebcc17c71aac8169/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5s6pZT235EW8XsHBeIATj4",
+   "preview": {
+    "source": "deezer",
+    "id": 9463522
+   },
+   "notes": null,
+   "x": 2.7285,
+   "y": -0.6233,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.7309,
+    "energy": 0.5543,
+    "valence": 0.6937,
+    "tempo": 113.1368,
+    "loudness": -7.9739,
+    "acousticness": 0.562,
+    "instrumentalness": 0.0,
+    "speechiness": 0.0428,
+    "liveness": 0.1282
+   },
+   "z": {
+    "danceability": 1.6344,
+    "energy": 1.2652,
+    "valence": 1.4402,
+    "tempo": -0.3515,
+    "loudness": 1.2319,
+    "acousticness": -0.5756
+   }
+  },
+  {
+   "id": "6SM1OIotklQBzX8w6HfSda",
+   "performer": "Allen Hoist",
+   "artists": [
+    "Allen Hoist"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Best Of Lounge Paris, Vol. 2",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6a7710fb9d556d4b12b88b01841f9d3/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6SM1OIotklQBzX8w6HfSda",
+   "preview": {
+    "source": "deezer",
+    "id": 64655401
+   },
+   "notes": null,
+   "x": 2.4205,
+   "y": 0.8248,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5479,
+    "energy": 0.5994,
+    "valence": 0.3577,
+    "tempo": 131.8862,
+    "loudness": -7.9735,
+    "acousticness": 0.0168,
+    "instrumentalness": 0.0242,
+    "speechiness": 0.059,
+    "liveness": 0.147
+   },
+   "z": {
+    "danceability": 0.2513,
+    "energy": 1.4815,
+    "valence": -0.1734,
+    "tempo": 0.7177,
+    "loudness": 1.232,
+    "acousticness": -2.5494
+   }
+  },
+  {
+   "id": "06x9W4ZDdFTlBbRukGwJMJ",
+   "performer": "The O'Neill Brothers Group",
+   "artists": [
+    "The O'Neill Brothers Group"
+   ],
+   "title": "Summertime (Instrumental Version)",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Harp Ballads",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a2cebb693a879c27e5903b4310398b0/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/06x9W4ZDdFTlBbRukGwJMJ",
+   "preview": {
+    "source": "deezer",
+    "id": 128445093
+   },
+   "notes": null,
+   "x": -1.953,
+   "y": 0.3125,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4034,
+    "energy": 0.1024,
+    "valence": 0.2203,
+    "tempo": 122.8265,
+    "loudness": -19.2832,
+    "acousticness": 0.9786,
+    "instrumentalness": 0.9134,
+    "speechiness": 0.0449,
+    "liveness": 0.1123
+   },
+   "z": {
+    "danceability": -0.8407,
+    "energy": -0.9021,
+    "valence": -0.8333,
+    "tempo": 0.2011,
+    "loudness": -0.9023,
+    "acousticness": 0.9326
+   }
+  },
+  {
+   "id": "3xLNYFYdienYFoSJRXjtAd",
+   "performer": "Patricia Barber",
+   "artists": [
+    "Patricia Barber"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "A Distortion Of Love",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/582f2e851a320bc3f84c65e092803c97/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3xLNYFYdienYFoSJRXjtAd",
+   "preview": {
+    "source": "deezer",
+    "id": 1580207
+   },
+   "notes": null,
+   "x": -1.1194,
+   "y": -0.1716,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5728,
+    "energy": 0.0547,
+    "valence": 0.3844,
+    "tempo": 117.8363,
+    "loudness": -23.7761,
+    "acousticness": 0.6654,
+    "instrumentalness": 0.0208,
+    "speechiness": 0.0547,
+    "liveness": 0.1049
+   },
+   "z": {
+    "danceability": 0.4395,
+    "energy": -1.1309,
+    "valence": -0.0452,
+    "tempo": -0.0835,
+    "loudness": -1.7501,
+    "acousticness": -0.2013
+   }
+  },
+  {
+   "id": "6lMgA8uoWj9yiDpb6vVZve",
+   "performer": "Justin Johnson",
+   "artists": [
+    "Justin Johnson"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "If Walls Could Talk",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c325c1e8f44c26a6337af4c9375fe459/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6lMgA8uoWj9yiDpb6vVZve",
+   "preview": {
+    "source": "deezer",
+    "id": 129218356
+   },
+   "notes": null,
+   "x": -0.7087,
+   "y": 1.3037,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5204,
+    "energy": 0.2291,
+    "valence": 0.1459,
+    "tempo": 141.2015,
+    "loudness": -15.708,
+    "acousticness": 0.7395,
+    "instrumentalness": 0.8552,
+    "speechiness": 0.0428,
+    "liveness": 0.1116
+   },
+   "z": {
+    "danceability": 0.0435,
+    "energy": -0.2944,
+    "valence": -1.1906,
+    "tempo": 1.2489,
+    "loudness": -0.2276,
+    "acousticness": 0.067
+   }
+  },
+  {
+   "id": "59bmPu29KSFEFN0sCVKNia",
+   "performer": "Magnus Johansson",
+   "artists": [
+    "Magnus Johansson"
+   ],
+   "title": "SUMMERTIME",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Silversound (Trumpet Sweets)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b69718409a596debf11cdce9f4e44571/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/59bmPu29KSFEFN0sCVKNia",
+   "preview": {
+    "source": "deezer",
+    "id": 580134612
+   },
+   "notes": null,
+   "x": 0.5358,
+   "y": -0.0921,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.4004,
+    "energy": 0.4562,
+    "valence": 0.1553,
+    "tempo": 112.4795,
+    "loudness": -10.4145,
+    "acousticness": 0.263,
+    "instrumentalness": 0.7604,
+    "speechiness": 0.0355,
+    "liveness": 0.1378
+   },
+   "z": {
+    "danceability": -0.8634,
+    "energy": 0.7947,
+    "valence": -1.1454,
+    "tempo": -0.3889,
+    "loudness": 0.7714,
+    "acousticness": -1.6581
+   }
+  },
+  {
+   "id": "4qV0xLbVAi43XhpUiOVQKn",
+   "performer": "Jurr",
+   "artists": [
+    "Jurr",
+    "Roelove",
+    "Wendy Lewis"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Music For Cocktails",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/014be962fc3e4e243614995012514fac/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4qV0xLbVAi43XhpUiOVQKn",
+   "preview": {
+    "source": "deezer",
+    "id": 52792471
+   },
+   "notes": null,
+   "x": 3.8389,
+   "y": -0.2106,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.752,
+    "energy": 0.7396,
+    "valence": 0.647,
+    "tempo": 119.2767,
+    "loudness": -9.4961,
+    "acousticness": 0.0155,
+    "instrumentalness": 0.7827,
+    "speechiness": 0.0546,
+    "liveness": 0.1161
+   },
+   "z": {
+    "danceability": 1.7939,
+    "energy": 2.1539,
+    "valence": 1.2159,
+    "tempo": -0.0013,
+    "loudness": 0.9447,
+    "acousticness": -2.5541
+   }
+  },
+  {
+   "id": "1KQqos2HFJJgoavOg7jm6s",
+   "performer": "Jim Hall",
+   "artists": [
+    "Jim Hall",
+    "Pat Metheny"
+   ],
+   "title": "Summertime - Live Recording",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Jim Hall & Pat Metheny",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/77c80c3a32ea7529a37adcbe3ab12259/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/1KQqos2HFJJgoavOg7jm6s",
+   "preview": {
+    "source": "deezer",
+    "id": 3719169312
+   },
+   "notes": null,
+   "x": -1.2861,
+   "y": -1.1396,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3888,
+    "energy": 0.2614,
+    "valence": 0.3655,
+    "tempo": 97.5051,
+    "loudness": -19.4867,
+    "acousticness": 0.8871,
+    "instrumentalness": 0.9088,
+    "speechiness": 0.0375,
+    "liveness": 0.1298
+   },
+   "z": {
+    "danceability": -0.9511,
+    "energy": -0.1395,
+    "valence": -0.136,
+    "tempo": -1.2428,
+    "loudness": -0.9407,
+    "acousticness": 0.6013
+   }
+  },
+  {
+   "id": "75M0whWI15GllXyv4t9VnL",
+   "performer": "Dami Im",
+   "artists": [
+    "Dami Im"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "I Hear a Song",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/742a9c166c910ce10c7a7e329aa11d63/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/75M0whWI15GllXyv4t9VnL",
+   "preview": {
+    "source": "deezer",
+    "id": 461081992
+   },
+   "notes": null,
+   "x": 1.0828,
+   "y": -0.7657,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6111,
+    "energy": 0.44,
+    "valence": 0.4255,
+    "tempo": 107.3841,
+    "loudness": -9.0902,
+    "acousticness": 0.7684,
+    "instrumentalness": 0.0044,
+    "speechiness": 0.0432,
+    "liveness": 0.1122
+   },
+   "z": {
+    "danceability": 0.729,
+    "energy": 0.717,
+    "valence": 0.1522,
+    "tempo": -0.6795,
+    "loudness": 1.0213,
+    "acousticness": 0.1716
+   }
+  },
+  {
+   "id": "2vbkJ5QPA5u0liNyhtXrqg",
+   "performer": "Deodato",
+   "artists": [
+    "Deodato",
+    "John Tropea"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "The Crossing",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4cf97e1ad8318f48780d9705ecf64827/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2vbkJ5QPA5u0liNyhtXrqg",
+   "preview": {
+    "source": "deezer",
+    "id": 72174727
+   },
+   "notes": null,
+   "x": 2.0592,
+   "y": -0.9806,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6273,
+    "energy": 0.6187,
+    "valence": 0.4724,
+    "tempo": 103.1454,
+    "loudness": -13.6711,
+    "acousticness": 0.2216,
+    "instrumentalness": 0.8224,
+    "speechiness": 0.0398,
+    "liveness": 0.1304
+   },
+   "z": {
+    "danceability": 0.8514,
+    "energy": 1.5741,
+    "valence": 0.3774,
+    "tempo": -0.9212,
+    "loudness": 0.1568,
+    "acousticness": -1.808
+   }
+  },
+  {
+   "id": "7wQ16WfqaA1EMY0rUhfhpy",
+   "performer": "Marv Johnson",
+   "artists": [
+    "Marv Johnson"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Anthology Vol.1",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9195a0889b99b5d9a1e5fc661dfe9232/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7wQ16WfqaA1EMY0rUhfhpy",
+   "preview": {
+    "source": "deezer",
+    "id": 69987429
+   },
+   "notes": null,
+   "x": 0.9627,
+   "y": -0.4115,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5833,
+    "energy": 0.3102,
+    "valence": 0.6221,
+    "tempo": 114.5768,
+    "loudness": -9.2899,
+    "acousticness": 0.8704,
+    "instrumentalness": 0.0045,
+    "speechiness": 0.0306,
+    "liveness": 0.1272
+   },
+   "z": {
+    "danceability": 0.5189,
+    "energy": 0.0945,
+    "valence": 1.0964,
+    "tempo": -0.2693,
+    "loudness": 0.9836,
+    "acousticness": 0.5409
+   }
+  },
+  {
+   "id": "5kRiX6tU26qie2JmPtjyci",
+   "performer": "Michel Bestrin",
+   "artists": [
+    "Michel Bestrin"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Enchanting Panpipes",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/64ba69212987767a0c933dac0707deb2/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5kRiX6tU26qie2JmPtjyci",
+   "preview": {
+    "source": "deezer",
+    "id": 75672484
+   },
+   "notes": null,
+   "x": 1.1205,
+   "y": 2.7025,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.4998,
+    "energy": 0.3393,
+    "valence": 0.3612,
+    "tempo": 165.3355,
+    "loudness": -10.1289,
+    "acousticness": 0.3336,
+    "instrumentalness": 0.0769,
+    "speechiness": 0.0404,
+    "liveness": 0.1204
+   },
+   "z": {
+    "danceability": -0.1122,
+    "energy": 0.2341,
+    "valence": -0.1566,
+    "tempo": 2.6251,
+    "loudness": 0.8253,
+    "acousticness": -1.4025
+   }
+  },
+  {
+   "id": "7pG0sqEWNtsAfPpMKOItfn",
+   "performer": "Sinne Eeg",
+   "artists": [
+    "Sinne Eeg",
+    "Thomas Fonnesbæk"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Eeg - Fonnesbæk",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a3a148ef906f1af29e057006a50001d7/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7pG0sqEWNtsAfPpMKOItfn",
+   "preview": {
+    "source": "deezer",
+    "id": 96861684
+   },
+   "notes": null,
+   "x": -0.2914,
+   "y": -0.6074,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.6463,
+    "energy": 0.1282,
+    "valence": 0.3875,
+    "tempo": 111.2705,
+    "loudness": -15.2256,
+    "acousticness": 0.8691,
+    "instrumentalness": 0.0136,
+    "speechiness": 0.07,
+    "liveness": 0.0929
+   },
+   "z": {
+    "danceability": 0.995,
+    "energy": -0.7784,
+    "valence": -0.0303,
+    "tempo": -0.4579,
+    "loudness": -0.1366,
+    "acousticness": 0.5362
+   }
+  },
+  {
+   "id": "1fYlktrO7wlsyEpVHWR0Wh",
+   "performer": "Camille Berthollet",
+   "artists": [
+    "George Gershwin",
+    "Camille Berthollet",
+    "Julie Berthollet",
+    "Guillaume Vincent"
+   ],
+   "title": "Gershwin: Porgy and Bess, Act 1: Summertime (Arr. J. Berthollet)",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Camille & Julie Berthollet",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/74d7c9b0d8441ff4aa52ec05a18d75e4/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/1fYlktrO7wlsyEpVHWR0Wh",
+   "preview": {
+    "source": "deezer",
+    "id": 133639110
+   },
+   "notes": null,
+   "x": -1.9699,
+   "y": 0.0862,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3588,
+    "energy": 0.1026,
+    "valence": 0.1904,
+    "tempo": 117.4879,
+    "loudness": -17.8918,
+    "acousticness": 0.9212,
+    "instrumentalness": 0.121,
+    "speechiness": 0.0419,
+    "liveness": 0.1161
+   },
+   "z": {
+    "danceability": -1.1778,
+    "energy": -0.9011,
+    "valence": -0.9769,
+    "tempo": -0.1033,
+    "loudness": -0.6397,
+    "acousticness": 0.7248
+   }
+  },
+  {
+   "id": "4rhDZTVAK8BeMQRxocstVE",
+   "performer": "Love Sculpture",
+   "artists": [
+    "Love Sculpture"
+   ],
+   "title": "Summertime - 1999 RemasterStereo",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Blues Helping",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5f0824a7538b1e18b243430589ac05f5/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4rhDZTVAK8BeMQRxocstVE",
+   "preview": {
+    "source": "deezer",
+    "id": 3541768
+   },
+   "notes": null,
+   "x": 0.0456,
+   "y": 0.5292,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4279,
+    "energy": 0.2654,
+    "valence": 0.2254,
+    "tempo": 124.6296,
+    "loudness": -14.6629,
+    "acousticness": 0.23,
+    "instrumentalness": 0.0218,
+    "speechiness": 0.0361,
+    "liveness": 0.128
+   },
+   "z": {
+    "danceability": -0.6556,
+    "energy": -0.1203,
+    "valence": -0.8088,
+    "tempo": 0.3039,
+    "loudness": -0.0304,
+    "acousticness": -1.7776
+   }
+  },
+  {
+   "id": "16Yls7NFrXfG1xpuO5Lzxy",
+   "performer": "Bernt Rosengren",
+   "artists": [
+    "Bernt Rosengren"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Plays George Gershwin´s Porgy & Bess",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b78341996ff72104c3249470d615fd71/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/16Yls7NFrXfG1xpuO5Lzxy",
+   "preview": {
+    "source": "deezer",
+    "id": 582787622
+   },
+   "notes": null,
+   "x": 1.8843,
+   "y": 0.3632,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6219,
+    "energy": 0.4752,
+    "valence": 0.5355,
+    "tempo": 127.7063,
+    "loudness": -7.7034,
+    "acousticness": 0.5959,
+    "instrumentalness": 0.0871,
+    "speechiness": 0.0332,
+    "liveness": 0.1178
+   },
+   "z": {
+    "danceability": 0.8106,
+    "energy": 0.8859,
+    "valence": 0.6805,
+    "tempo": 0.4794,
+    "loudness": 1.283,
+    "acousticness": -0.4529
+   }
+  },
+  {
+   "id": "2izitn0geMtkwiXUHPpgNT",
+   "performer": "Al Jarreau",
+   "artists": [
+    "Al Jarreau"
+   ],
+   "title": "Summertime (From \"Porgy and Bess\") - Live 1993 Version",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Tenderness",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/516eac0f8c478b8fea4f7fee82c28fad/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2izitn0geMtkwiXUHPpgNT",
+   "preview": {
+    "source": "deezer",
+    "id": 3917533
+   },
+   "notes": null,
+   "x": 2.8498,
+   "y": 1.2706,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5752,
+    "energy": 0.6409,
+    "valence": 0.5765,
+    "tempo": 142.1657,
+    "loudness": -8.3119,
+    "acousticness": 0.1694,
+    "instrumentalness": 0.0047,
+    "speechiness": 0.0441,
+    "liveness": 0.1414
+   },
+   "z": {
+    "danceability": 0.4577,
+    "energy": 1.6806,
+    "valence": 0.8774,
+    "tempo": 1.3039,
+    "loudness": 1.1682,
+    "acousticness": -1.997
+   }
+  },
+  {
+   "id": "4Mr4sYL2yPlJxqyQy3Dkjz",
+   "performer": "Oscar Peterson",
+   "artists": [
+    "Oscar Peterson"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Quiet Now: Time & Again",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2530cd42746db741e079d9580cabd8b1/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4Mr4sYL2yPlJxqyQy3Dkjz",
+   "preview": {
+    "source": "deezer",
+    "id": 549287902
+   },
+   "notes": null,
+   "x": -2.7995,
+   "y": 0.5818,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4335,
+    "energy": 0.0059,
+    "valence": 0.2078,
+    "tempo": 128.8461,
+    "loudness": -27.2622,
+    "acousticness": 0.9895,
+    "instrumentalness": 0.9395,
+    "speechiness": 0.06,
+    "liveness": 0.0994
+   },
+   "z": {
+    "danceability": -0.6133,
+    "energy": -1.3649,
+    "valence": -0.8933,
+    "tempo": 0.5444,
+    "loudness": -2.408,
+    "acousticness": 0.972
+   }
+  },
+  {
+   "id": "4869jM4lkRscBn2vg6yG0u",
+   "performer": "Sonny Rollins",
+   "artists": [
+    "Sonny Rollins",
+    "Coleman Hawkins"
+   ],
+   "title": "Summertime - Remastered",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Sonny Meets Hawk!",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66e1f9ce50d4968d3f7ea65e600737fa/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4869jM4lkRscBn2vg6yG0u",
+   "preview": {
+    "source": "deezer",
+    "id": 13198681
+   },
+   "notes": null,
+   "x": -0.0654,
+   "y": 0.7057,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5181,
+    "energy": 0.231,
+    "valence": 0.4926,
+    "tempo": 132.937,
+    "loudness": -13.2259,
+    "acousticness": 0.9256,
+    "instrumentalness": 0.1127,
+    "speechiness": 0.0425,
+    "liveness": 0.1275
+   },
+   "z": {
+    "danceability": 0.0261,
+    "energy": -0.2853,
+    "valence": 0.4744,
+    "tempo": 0.7776,
+    "loudness": 0.2408,
+    "acousticness": 0.7407
+   }
+  },
+  {
+   "id": "3bXoQ50rr2vw2ZnRtqER8a",
+   "performer": "Joshua Redman",
+   "artists": [
+    "Joshua Redman"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Timeless Tales [For Changing Times]",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce1714f498811de7b4739a0329bfc699/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3bXoQ50rr2vw2ZnRtqER8a",
+   "preview": {
+    "source": "deezer",
+    "id": 4091372
+   },
+   "notes": null,
+   "x": -0.6466,
+   "y": -1.322,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5225,
+    "energy": 0.1669,
+    "valence": 0.3395,
+    "tempo": 95.8452,
+    "loudness": -14.7899,
+    "acousticness": 0.8255,
+    "instrumentalness": 0.0511,
+    "speechiness": 0.0391,
+    "liveness": 0.121
+   },
+   "z": {
+    "danceability": 0.0594,
+    "energy": -0.5928,
+    "valence": -0.2608,
+    "tempo": -1.3375,
+    "loudness": -0.0543,
+    "acousticness": 0.3783
+   }
+  },
+  {
+   "id": "6rnOnoWGExqgSPPW0QKQQP",
+   "performer": "Billie Holiday",
+   "artists": [
+    "Billie Holiday",
+    "Scott Schlacter"
+   ],
+   "title": "Summertime - Organica Remix",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Remixed & Reimagined",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2f42f34e9754eecab19a42b0891e5588/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6rnOnoWGExqgSPPW0QKQQP",
+   "preview": {
+    "source": "deezer",
+    "id": 71551804
+   },
+   "notes": null,
+   "x": 2.953,
+   "y": -0.5995,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.698,
+    "energy": 0.5958,
+    "valence": 0.5302,
+    "tempo": 110.7118,
+    "loudness": -9.6693,
+    "acousticness": 0.07,
+    "instrumentalness": 0.0315,
+    "speechiness": 0.0626,
+    "liveness": 0.1445
+   },
+   "z": {
+    "danceability": 1.3858,
+    "energy": 1.4643,
+    "valence": 0.655,
+    "tempo": -0.4897,
+    "loudness": 0.912,
+    "acousticness": -2.3568
+   }
+  },
+  {
+   "id": "5QeUMgtb9VM3IurU2DGsEc",
+   "performer": "Carolina Zingler",
+   "artists": [
+    "Carolina Zingler"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Birds Flying High",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4744307d16a20688a28c2cbfdc8f5f2f/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5QeUMgtb9VM3IurU2DGsEc",
+   "preview": {
+    "source": "deezer",
+    "id": 108831280
+   },
+   "notes": null,
+   "x": -1.4186,
+   "y": -1.6026,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5797,
+    "energy": 0.0908,
+    "valence": 0.2439,
+    "tempo": 91.9785,
+    "loudness": -20.2554,
+    "acousticness": 0.8804,
+    "instrumentalness": 0.9001,
+    "speechiness": 0.0586,
+    "liveness": 0.1112
+   },
+   "z": {
+    "danceability": 0.4917,
+    "energy": -0.9577,
+    "valence": -0.7199,
+    "tempo": -1.558,
+    "loudness": -1.0857,
+    "acousticness": 0.5771
+   }
+  },
+  {
+   "id": "6XVhvpbQt39EZnPvA24PC3",
+   "performer": "SHIGEO SEKITO",
+   "artists": [
+    "SHIGEO SEKITO"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Special Sound Selection: The Word",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bf15dfe3ab8d479d9c718afba3b229bb/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/6XVhvpbQt39EZnPvA24PC3",
+   "preview": {
+    "source": "deezer",
+    "id": 2476917621
+   },
+   "notes": null,
+   "x": 3.1971,
+   "y": -0.5982,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6869,
+    "energy": 0.6119,
+    "valence": 0.7149,
+    "tempo": 111.9998,
+    "loudness": -9.324,
+    "acousticness": 0.1948,
+    "instrumentalness": 0.6001,
+    "speechiness": 0.04,
+    "liveness": 0.1433
+   },
+   "z": {
+    "danceability": 1.3019,
+    "energy": 1.5415,
+    "valence": 1.542,
+    "tempo": -0.4163,
+    "loudness": 0.9772,
+    "acousticness": -1.905
+   }
+  },
+  {
+   "id": "40muWd5QfnbU7HU1KAnqsx",
+   "performer": "Herbie Hancock",
+   "artists": [
+    "Herbie Hancock"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Gershwin's World",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6cce60ea8821892e309adcf5cc929c00/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/40muWd5QfnbU7HU1KAnqsx",
+   "preview": {
+    "source": "deezer",
+    "id": 2310548
+   },
+   "notes": null,
+   "x": -1.2787,
+   "y": 0.6624,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4528,
+    "energy": 0.1453,
+    "valence": 0.248,
+    "tempo": 129.723,
+    "loudness": -16.2563,
+    "acousticness": 0.9316,
+    "instrumentalness": 0.0331,
+    "speechiness": 0.0356,
+    "liveness": 0.1083
+   },
+   "z": {
+    "danceability": -0.4674,
+    "energy": -0.6964,
+    "valence": -0.7002,
+    "tempo": 0.5944,
+    "loudness": -0.3311,
+    "acousticness": 0.7624
+   }
+  },
+  {
+   "id": "1qvrN34pdLNM0aGFgvPA1e",
+   "performer": "Bill Evans Trio",
+   "artists": [
+    "Bill Evans Trio"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "How My Heart Sings! (Original Jazz Classics Remasters)",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a4/b8/2c/a4b82c63-a6b7-22e4-860e-2ec3c67776bc/00888072345959.rgb.jpg/500x500bb.jpg",
+   "spotify_url": "https://open.spotify.com/track/1qvrN34pdLNM0aGFgvPA1e",
+   "preview": {
+    "source": "itunes",
+    "id": 1443147282
+   },
+   "notes": null,
+   "x": 0.854,
+   "y": -0.4286,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5889,
+    "energy": 0.3458,
+    "valence": 0.6479,
+    "tempo": 114.8099,
+    "loudness": -13.1937,
+    "acousticness": 0.8216,
+    "instrumentalness": 0.0366,
+    "speechiness": 0.0679,
+    "liveness": 0.144
+   },
+   "z": {
+    "danceability": 0.5612,
+    "energy": 0.2653,
+    "valence": 1.2203,
+    "tempo": -0.2561,
+    "loudness": 0.2469,
+    "acousticness": 0.3642
+   }
+  },
+  {
+   "id": "4xqwrBwYHKn3bSwICTsNis",
+   "performer": "Ray Brown Trio",
+   "artists": [
+    "Ray Brown Trio",
+    "Ulf Wakenius"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Summertime",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/395ccd5bedb0dd98c84fbef4f82ffd0a/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4xqwrBwYHKn3bSwICTsNis",
+   "preview": {
+    "source": "deezer",
+    "id": 2150189437
+   },
+   "notes": null,
+   "x": -0.6002,
+   "y": 0.4906,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.6102,
+    "energy": 0.1113,
+    "valence": 0.4829,
+    "tempo": 131.2245,
+    "loudness": -19.5992,
+    "acousticness": 0.9016,
+    "instrumentalness": 0.8172,
+    "speechiness": 0.0704,
+    "liveness": 0.1056
+   },
+   "z": {
+    "danceability": 0.7222,
+    "energy": -0.8594,
+    "valence": 0.4279,
+    "tempo": 0.68,
+    "loudness": -0.9619,
+    "acousticness": 0.6538
+   }
+  },
+  {
+   "id": "2i2UXtko1iMJczGLH7PSoi",
+   "performer": "Toru Takemitsu",
+   "artists": [
+    "Toru Takemitsu",
+    "Franz Halász"
+   ],
+   "title": "Summertime (George Gershwin)",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Takemitsu: All in Twilight / Folios / in the Woods / 12 Songs",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/38171eac280fda69d6a19b475f119eac/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2i2UXtko1iMJczGLH7PSoi",
+   "preview": {
+    "source": "deezer",
+    "id": 2618954952
+   },
+   "notes": null,
+   "x": -3.4229,
+   "y": -1.0934,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3287,
+    "energy": 0.0139,
+    "valence": 0.1012,
+    "tempo": 96.3915,
+    "loudness": -27.6604,
+    "acousticness": 0.9448,
+    "instrumentalness": 0.9362,
+    "speechiness": 0.045,
+    "liveness": 0.1096
+   },
+   "z": {
+    "danceability": -1.4053,
+    "energy": -1.3266,
+    "valence": -1.4052,
+    "tempo": -1.3063,
+    "loudness": -2.4832,
+    "acousticness": 0.8102
+   }
+  },
+  {
+   "id": "2n410Ec0g1k2oqj75xyELT",
+   "performer": "Ray Charles",
+   "artists": [
+    "Ray Charles",
+    "Cleo Laine"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "True Genius",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/990aa44ba4492b98fff7e3c42bb61abe/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2n410Ec0g1k2oqj75xyELT",
+   "preview": {
+    "source": "deezer",
+    "id": 4194411942
+   },
+   "notes": null,
+   "x": -1.1813,
+   "y": -0.5691,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5708,
+    "energy": 0.0671,
+    "valence": 0.2736,
+    "tempo": 110.094,
+    "loudness": -18.4759,
+    "acousticness": 0.8541,
+    "instrumentalness": 0.013,
+    "speechiness": 0.0818,
+    "liveness": 0.1061
+   },
+   "z": {
+    "danceability": 0.4244,
+    "energy": -1.0714,
+    "valence": -0.5773,
+    "tempo": -0.525,
+    "loudness": -0.7499,
+    "acousticness": 0.4819
+   }
+  },
+  {
+   "id": "7BON6lbnQlxUID9FwjD61W",
+   "performer": "The Ray Charles Singers",
+   "artists": [
+    "The Ray Charles Singers"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Songs for a Summer Afternoon",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da3807a160dd54a61a0932c6fcdb72bc/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7BON6lbnQlxUID9FwjD61W",
+   "preview": {
+    "source": "deezer",
+    "id": 3433899651
+   },
+   "notes": null,
+   "x": -1.5709,
+   "y": -0.4033,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3982,
+    "energy": 0.117,
+    "valence": 0.3828,
+    "tempo": 110.9206,
+    "loudness": -18.7804,
+    "acousticness": 0.9673,
+    "instrumentalness": 0.0742,
+    "speechiness": 0.0512,
+    "liveness": 0.1236
+   },
+   "z": {
+    "danceability": -0.88,
+    "energy": -0.8321,
+    "valence": -0.0529,
+    "tempo": -0.4778,
+    "loudness": -0.8074,
+    "acousticness": 0.8917
+   }
+  },
+  {
+   "id": "2K5p0rTruPv2BOVeCgxYQ2",
+   "performer": "Ray Brown Trio",
+   "artists": [
+    "Ray Brown Trio"
+   ],
+   "title": "Summertime - Live At The Fujitsu-Concord Jazz Festival, Tokyo, Japan / 1988",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Live From New York To Tokyo",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/89e6fa5cb868158f051741d2e82dccde/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2K5p0rTruPv2BOVeCgxYQ2",
+   "preview": {
+    "source": "deezer",
+    "id": 872372152
+   },
+   "notes": null,
+   "x": -1.4746,
+   "y": 0.2382,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4256,
+    "energy": 0.187,
+    "valence": 0.1415,
+    "tempo": 120.6949,
+    "loudness": -20.0618,
+    "acousticness": 0.6764,
+    "instrumentalness": 0.6992,
+    "speechiness": 0.0487,
+    "liveness": 0.1342
+   },
+   "z": {
+    "danceability": -0.673,
+    "energy": -0.4964,
+    "valence": -1.2117,
+    "tempo": 0.0795,
+    "loudness": -1.0492,
+    "acousticness": -0.1615
+   }
+  },
+  {
+   "id": "20AHuFUt6bWeIhNXlpfey7",
+   "performer": "Ray Barretto",
+   "artists": [
+    "Ray Barretto"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Latino!",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cfcdc4597b3788770ffe5ac7cebfd84b/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/20AHuFUt6bWeIhNXlpfey7",
+   "preview": {
+    "source": "deezer",
+    "id": 1272906232
+   },
+   "notes": null,
+   "x": 1.888,
+   "y": -1.2833,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.7183,
+    "energy": 0.3855,
+    "valence": 0.8745,
+    "tempo": 103.2303,
+    "loudness": -13.3311,
+    "acousticness": 0.754,
+    "instrumentalness": 0.7236,
+    "speechiness": 0.0487,
+    "liveness": 0.1162
+   },
+   "z": {
+    "danceability": 1.5392,
+    "energy": 0.4557,
+    "valence": 2.3085,
+    "tempo": -0.9164,
+    "loudness": 0.221,
+    "acousticness": 0.1195
+   }
+  },
+  {
+   "id": "2OXYAasnfho2WbWRfHF6Y1",
+   "performer": "Shelly Manne and His Men",
+   "artists": [
+    "Shelly Manne and His Men"
+   ],
+   "title": "Summertime - Live At The Black Hawk / 1959",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "At The Blackhawk, Vol. 1",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e2923509cdcc1d996b84f23048cd294/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2OXYAasnfho2WbWRfHF6Y1",
+   "preview": {
+    "source": "deezer",
+    "id": 3981554
+   },
+   "notes": null,
+   "x": -0.9976,
+   "y": -0.7254,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5472,
+    "energy": 0.1214,
+    "valence": 0.334,
+    "tempo": 106.9994,
+    "loudness": -22.2221,
+    "acousticness": 0.6276,
+    "instrumentalness": 0.688,
+    "speechiness": 0.0575,
+    "liveness": 0.1059
+   },
+   "z": {
+    "danceability": 0.2461,
+    "energy": -0.811,
+    "valence": -0.2872,
+    "tempo": -0.7014,
+    "loudness": -1.4569,
+    "acousticness": -0.3381
+   }
+  },
+  {
+   "id": "7iq5uTvyrBwSag7q1W5dix",
+   "performer": "Vi Redd",
+   "artists": [
+    "Vi Redd"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Bird Call",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a5396fb2c4d916fd068fd6b6252858fd/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7iq5uTvyrBwSag7q1W5dix",
+   "preview": {
+    "source": "deezer",
+    "id": 39909271
+   },
+   "notes": null,
+   "x": 0.0436,
+   "y": -0.0425,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5666,
+    "energy": 0.2279,
+    "valence": 0.4415,
+    "tempo": 119.9063,
+    "loudness": -14.3489,
+    "acousticness": 0.7815,
+    "instrumentalness": 0.0042,
+    "speechiness": 0.0442,
+    "liveness": 0.1273
+   },
+   "z": {
+    "danceability": 0.3927,
+    "energy": -0.3002,
+    "valence": 0.229,
+    "tempo": 0.0346,
+    "loudness": 0.0289,
+    "acousticness": 0.219
+   }
+  },
+  {
+   "id": "2LbZAHc70WVU9H7Zp850OL",
+   "performer": "Red Garland Trio",
+   "artists": [
+    "Red Garland Trio"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "All Kinds Of Weather",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/456001ec51b8beba6fd035657078855a/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/2LbZAHc70WVU9H7Zp850OL",
+   "preview": {
+    "source": "deezer",
+    "id": 927357
+   },
+   "notes": null,
+   "x": -2.4003,
+   "y": -0.9656,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.4386,
+    "energy": 0.063,
+    "valence": 0.1509,
+    "tempo": 100.6012,
+    "loudness": -21.672,
+    "acousticness": 1.0,
+    "instrumentalness": 0.301,
+    "speechiness": 0.0461,
+    "liveness": 0.1164
+   },
+   "z": {
+    "danceability": -0.5747,
+    "energy": -1.0911,
+    "valence": -1.1666,
+    "tempo": -1.0663,
+    "loudness": -1.3531,
+    "acousticness": 1.0101
+   }
+  },
+  {
+   "id": "34iMJcIn0uYzABTsf5B3Re",
+   "performer": "Itzhak Perlman",
+   "artists": [
+    "Itzhak Perlman",
+    "Jon Batiste"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "The Way We Were: My American Songbook",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4da652a14e3b2a4004501c23a1a61db2/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/34iMJcIn0uYzABTsf5B3Re",
+   "preview": {
+    "source": "deezer",
+    "id": 4170812942
+   },
+   "notes": null,
+   "x": -1.148,
+   "y": 0.4239,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3975,
+    "energy": 0.157,
+    "valence": 0.3763,
+    "tempo": 125.2906,
+    "loudness": -15.0899,
+    "acousticness": 0.9853,
+    "instrumentalness": 0.6377,
+    "speechiness": 0.0375,
+    "liveness": 0.1182
+   },
+   "z": {
+    "danceability": -0.8853,
+    "energy": -0.6402,
+    "valence": -0.0841,
+    "tempo": 0.3416,
+    "loudness": -0.1109,
+    "acousticness": 0.9568
+   }
+  },
+  {
+   "id": "5ErbIppekuOt2HN0kRVpkC",
+   "performer": "Oscar Peterson",
+   "artists": [
+    "Oscar Peterson"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Plays Porgy And Bess",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7518b483b2bfc92448cb7f3762a5b3a1/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/5ErbIppekuOt2HN0kRVpkC",
+   "preview": {
+    "source": "deezer",
+    "id": 7377633
+   },
+   "notes": null,
+   "x": -0.1669,
+   "y": -1.4223,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.6226,
+    "energy": 0.1648,
+    "valence": 0.5919,
+    "tempo": 97.9875,
+    "loudness": -17.6405,
+    "acousticness": 0.9125,
+    "instrumentalness": 0.5826,
+    "speechiness": 0.0594,
+    "liveness": 0.1243
+   },
+   "z": {
+    "danceability": 0.8159,
+    "energy": -0.6028,
+    "valence": 0.9513,
+    "tempo": -1.2153,
+    "loudness": -0.5923,
+    "acousticness": 0.6933
+   }
+  },
+  {
+   "id": "3asqtTUOvppPaEIuQg76wB",
+   "performer": "SA Juhyun",
+   "artists": [
+    "SA Juhyun",
+    "보이쳐"
+   ],
+   "title": "Summertime (feat. 보이쳐)",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "해금과 노래하다",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/916ab5552182ff36beb1271fcbf3c49e/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3asqtTUOvppPaEIuQg76wB",
+   "preview": {
+    "source": "deezer",
+    "id": 2369987315
+   },
+   "notes": null,
+   "x": 1.4204,
+   "y": 0.7815,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.5572,
+    "energy": 0.4186,
+    "valence": 0.457,
+    "tempo": 133.1222,
+    "loudness": -11.2949,
+    "acousticness": 0.372,
+    "instrumentalness": 0.1839,
+    "speechiness": 0.0666,
+    "liveness": 0.1359
+   },
+   "z": {
+    "danceability": 0.3216,
+    "energy": 0.6144,
+    "valence": 0.3035,
+    "tempo": 0.7882,
+    "loudness": 0.6052,
+    "acousticness": -1.2635
+   }
+  },
+  {
+   "id": "3qYjbnBAnYp9P6UuiS03xs",
+   "performer": "Preservation Hall Jazz Band",
+   "artists": [
+    "Preservation Hall Jazz Band"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Songs of New Orleans",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b3bc90b241c1c2fe0a1f9e56161ee2c6/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3qYjbnBAnYp9P6UuiS03xs",
+   "preview": {
+    "source": "deezer",
+    "id": 11684994
+   },
+   "notes": null,
+   "x": -0.8675,
+   "y": -2.7088,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.6077,
+    "energy": 0.0396,
+    "valence": 0.431,
+    "tempo": 73.7411,
+    "loudness": -15.9149,
+    "acousticness": 0.9656,
+    "instrumentalness": 0.0788,
+    "speechiness": 0.0628,
+    "liveness": 0.1124
+   },
+   "z": {
+    "danceability": 0.7033,
+    "energy": -1.2033,
+    "valence": 0.1786,
+    "tempo": -2.598,
+    "loudness": -0.2666,
+    "acousticness": 0.8855
+   }
+  },
+  {
+   "id": "3wK3demafORqB46yFmwn60",
+   "performer": "Chantal Chamberland",
+   "artists": [
+    "Chantal Chamberland"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Serendipity Street",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39617041134f70b7fe3234ea9c2337de/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3wK3demafORqB46yFmwn60",
+   "preview": {
+    "source": "deezer",
+    "id": 1369397202
+   },
+   "notes": null,
+   "x": -0.4659,
+   "y": 1.1277,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5016,
+    "energy": 0.2144,
+    "valence": 0.2282,
+    "tempo": 138.1489,
+    "loudness": -11.8285,
+    "acousticness": 0.8494,
+    "instrumentalness": 0.0013,
+    "speechiness": 0.0362,
+    "liveness": 0.104
+   },
+   "z": {
+    "danceability": -0.0986,
+    "energy": -0.3649,
+    "valence": -0.7953,
+    "tempo": 1.0748,
+    "loudness": 0.5045,
+    "acousticness": 0.4648
+   }
+  },
+  {
+   "id": "0SgeqPtBKUc61Ig3z2YcEe",
+   "performer": "The Pianos of Cha'n",
+   "artists": [
+    "The Pianos of Cha'n"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Inspirations",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/26ca5fb10535bd1a823039513aa3590f/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0SgeqPtBKUc61Ig3z2YcEe",
+   "preview": {
+    "source": "deezer",
+    "id": 12015911
+   },
+   "notes": null,
+   "x": -1.6673,
+   "y": 1.8706,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3933,
+    "energy": 0.1704,
+    "valence": 0.2236,
+    "tempo": 150.3347,
+    "loudness": -18.9797,
+    "acousticness": 0.9611,
+    "instrumentalness": 0.8864,
+    "speechiness": 0.0407,
+    "liveness": 0.11
+   },
+   "z": {
+    "danceability": -0.9171,
+    "energy": -0.576,
+    "valence": -0.8174,
+    "tempo": 1.7697,
+    "loudness": -0.845,
+    "acousticness": 0.8692
+   }
+  },
+  {
+   "id": "4UYX7vKkU7QC6G62eKlGgc",
+   "performer": "Kenny Burrell",
+   "artists": [
+    "Kenny Burrell",
+    "Grover Washington, Jr."
+   ],
+   "title": "Summertime - Live At Town Hall, New York/1985",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Late Night - Kenny Burrell",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9237d5773c715d9987dfd60fa76d06d/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4UYX7vKkU7QC6G62eKlGgc",
+   "preview": {
+    "source": "deezer",
+    "id": 3786922042
+   },
+   "notes": null,
+   "x": 0.2741,
+   "y": -0.288,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5868,
+    "energy": 0.291,
+    "valence": 0.4587,
+    "tempo": 116.1271,
+    "loudness": -13.7235,
+    "acousticness": 0.8216,
+    "instrumentalness": 0.1469,
+    "speechiness": 0.043,
+    "liveness": 0.1322
+   },
+   "z": {
+    "danceability": 0.5453,
+    "energy": 0.0024,
+    "valence": 0.3116,
+    "tempo": -0.1809,
+    "loudness": 0.1469,
+    "acousticness": 0.3642
+   }
+  },
+  {
+   "id": "7rxMNWThSlEfOhjzAOCr4g",
+   "performer": "Dizzy Gillespie",
+   "artists": [
+    "Dizzy Gillespie"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "The Real Thing",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c7a0a0b41c91b48b4c98114ee4acbf94/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/7rxMNWThSlEfOhjzAOCr4g",
+   "preview": {
+    "source": "deezer",
+    "id": 2055854577
+   },
+   "notes": null,
+   "x": 1.7803,
+   "y": -1.261,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6397,
+    "energy": 0.517,
+    "valence": 0.7303,
+    "tempo": 101.2331,
+    "loudness": -11.7503,
+    "acousticness": 0.7487,
+    "instrumentalness": 0.8727,
+    "speechiness": 0.0716,
+    "liveness": 0.1168
+   },
+   "z": {
+    "danceability": 0.9451,
+    "energy": 1.0863,
+    "valence": 1.616,
+    "tempo": -1.0303,
+    "loudness": 0.5193,
+    "acousticness": 0.1003
+   }
+  },
+  {
+   "id": "0jM34TwiEa4gnznBlu9Qbc",
+   "performer": "Tito Rodriguez",
+   "artists": [
+    "Tito Rodriguez"
+   ],
+   "title": "Summertime - Live",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Live At Birdland",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/30b93a0505c39e57f4834981168ec34c/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0jM34TwiEa4gnznBlu9Qbc",
+   "preview": {
+    "source": "deezer",
+    "id": 686111132
+   },
+   "notes": null,
+   "x": 2.4574,
+   "y": -0.3835,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.4804,
+    "energy": 0.7621,
+    "valence": 0.7884,
+    "tempo": 113.8993,
+    "loudness": -7.3865,
+    "acousticness": 0.711,
+    "instrumentalness": 0.2531,
+    "speechiness": 0.0448,
+    "liveness": 0.1538
+   },
+   "z": {
+    "danceability": -0.2588,
+    "energy": 2.2619,
+    "valence": 1.895,
+    "tempo": -0.308,
+    "loudness": 1.3428,
+    "acousticness": -0.0362
+   }
+  },
+  {
+   "id": "1a5u8x0gb62q7KUgQxM3F3",
+   "performer": "Chris Botti",
+   "artists": [
+    "Chris Botti",
+    "David Foster"
+   ],
+   "title": "Summertime (feat. David Foster)",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Impressions",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b208e425006374df53af3e15f52d062c/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/1a5u8x0gb62q7KUgQxM3F3",
+   "preview": {
+    "source": "deezer",
+    "id": 17994719
+   },
+   "notes": null,
+   "x": -2.2886,
+   "y": 0.3967,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.3621,
+    "energy": 0.0624,
+    "valence": 0.1636,
+    "tempo": 123.1416,
+    "loudness": -19.5868,
+    "acousticness": 0.9548,
+    "instrumentalness": 0.8672,
+    "speechiness": 0.0476,
+    "liveness": 0.0998
+   },
+   "z": {
+    "danceability": -1.1529,
+    "energy": -1.094,
+    "valence": -1.1056,
+    "tempo": 0.2191,
+    "loudness": -0.9596,
+    "acousticness": 0.8464
+   }
+  },
+  {
+   "id": "4Mro84fzF8WCIS4QHIx5OF",
+   "performer": "Big Brother & The Holding Company",
+   "artists": [
+    "Big Brother & The Holding Company",
+    "Janis Joplin"
+   ],
+   "title": "Summertime - Live at The Carousel Ballroom, San Francisco, CA - June 1968",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Janis Joplin Live At Winterland '68",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d48f036a48019034afe686a065a0691c/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/4Mro84fzF8WCIS4QHIx5OF",
+   "preview": {
+    "source": "deezer",
+    "id": 851663
+   },
+   "notes": null,
+   "x": -0.1381,
+   "y": -1.3399,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.5418,
+    "energy": 0.217,
+    "valence": 0.376,
+    "tempo": 95.6962,
+    "loudness": -14.1466,
+    "acousticness": 0.6942,
+    "instrumentalness": 0.0043,
+    "speechiness": 0.0386,
+    "liveness": 0.1222
+   },
+   "z": {
+    "danceability": 0.2052,
+    "energy": -0.3525,
+    "valence": -0.0855,
+    "tempo": -1.346,
+    "loudness": 0.0671,
+    "acousticness": -0.097
+   }
+  },
+  {
+   "id": "0ljJXPfDRC1R2EsC2zMNMQ",
+   "performer": "Janis Joplin",
+   "artists": [
+    "Janis Joplin"
+   ],
+   "title": "Summertime - Live at The Woodstock Music & Art Fair, August 17, 1969",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Janis Joplin: The Woodstock Experience",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6f9a55dd2a78b2ca577aaea906ad8832/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/0ljJXPfDRC1R2EsC2zMNMQ",
+   "preview": {
+    "source": "deezer",
+    "id": 3746354
+   },
+   "notes": null,
+   "x": 0.1696,
+   "y": 2.4627,
+   "cluster": 1,
+   "features": {
+    "danceability": 0.463,
+    "energy": 0.2812,
+    "valence": 0.3092,
+    "tempo": 161.0352,
+    "loudness": -11.8176,
+    "acousticness": 0.6179,
+    "instrumentalness": 0.0128,
+    "speechiness": 0.0563,
+    "liveness": 0.1354
+   },
+   "z": {
+    "danceability": -0.3903,
+    "energy": -0.0446,
+    "valence": -0.4063,
+    "tempo": 2.3799,
+    "loudness": 0.5066,
+    "acousticness": -0.3733
+   }
+  },
+  {
+   "id": "3y54ERlIWrB8gDf8LdUbc6",
+   "performer": "Nomy Rosenberg",
+   "artists": [
+    "Nomy Rosenberg"
+   ],
+   "title": "Summertime",
+   "year": null,
+   "year_is_draft": null,
+   "era": "unknown",
+   "album": "Nomy Rosenberg Trio",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/647a2511df1597e2ff3ce5a9b4310296/500x500-000000-80-0-0.jpg",
+   "spotify_url": "https://open.spotify.com/track/3y54ERlIWrB8gDf8LdUbc6",
+   "preview": {
+    "source": "deezer",
+    "id": 6201716
+   },
+   "notes": null,
+   "x": 1.9731,
+   "y": -0.3661,
+   "cluster": 2,
+   "features": {
+    "danceability": 0.6391,
+    "energy": 0.5528,
+    "valence": 0.7978,
+    "tempo": 117.8114,
+    "loudness": -10.9575,
+    "acousticness": 0.8566,
+    "instrumentalness": 0.881,
+    "speechiness": 0.0458,
+    "liveness": 0.1157
+   },
+   "z": {
+    "danceability": 0.9406,
+    "energy": 1.258,
+    "valence": 1.9401,
+    "tempo": -0.0849,
+    "loudness": 0.6689,
+    "acousticness": 0.4909
    }
   }
  ]

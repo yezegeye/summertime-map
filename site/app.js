@@ -330,10 +330,13 @@ function drawTable() {
   for (const s of rows) {
     tbody.append(el("tr", { onclick: () => { select(s.id); $("#detail").scrollIntoView({ behavior: "smooth", block: "nearest" }); } },
       el("td", { text: performerLine(s) }),
+      el("td", { class: "title-cell", text: s.title, title: s.title }),
       el("td", { text: s.year == null ? "–" : yearText(s) }),
       el("td", { text: `${s.cluster}` }),
       el("td", { class: "num", text: s.features.energy.toFixed(2) }),
+      el("td", { class: "num", text: s.features.loudness.toFixed(1) }),
       el("td", { class: "num", text: s.features.valence.toFixed(2) }),
+      el("td", { class: "num", text: s.features.danceability.toFixed(2) }),
       el("td", { class: "num", text: Math.round(s.features.tempo) }),
       el("td", { class: "num", text: s.features.acousticness.toFixed(2) }),
     ));
@@ -347,7 +350,7 @@ function redraw() { drawLegend(); drawClusters(); drawMap(); }
 async function main() {
   const theme = new URLSearchParams(location.search).get("theme");   // ?theme=light|dark
   if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
-  const res = await fetch("data.json");
+  const res = await fetch("data.json", { cache: "no-cache" });   // always pick up a fresh export
   state.data = await res.json();
   $("#song-count").textContent = state.data.song_count;
   document.querySelectorAll("[data-color-by]").forEach((b) =>
