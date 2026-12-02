@@ -130,6 +130,8 @@ def update_matches(songs: pd.DataFrame, http: httpx.Client | None = None) -> tup
         new = [{"track_id": s.track_id, **find_recording(client, s.artist, s.title, s.duration_s)}
                for s in todo.itertuples()]
     matches = pd.concat([matches, pd.DataFrame(new)], ignore_index=True).reindex(columns=MATCH_COLUMNS)
+    # Unmatched songs leave blanks, which would otherwise turn every ID into a float ("123.0").
+    matches["source_id"] = matches["source_id"].astype("Int64")
     matches.to_csv(MATCHES, index=False)
     found = [f"{s.artist} - {s.title}" for s, n in zip(todo.itertuples(), new) if n.get("source")]
     return load_matches(), found

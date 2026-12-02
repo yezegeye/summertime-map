@@ -25,3 +25,33 @@ def test_skip_list_and_no_change():
     songs = pd.DataFrame([track(A)])
     merged, new = add_new_tracks(songs, [track(A), track(C)], skip={C})
     assert new == [] and merged is songs
+
+
+def test_api_tracks_follows_pages_and_skips_non_tracks():
+    import httpx
+    from summertime.playlist import api_tracks
+
+    def song(tid, name):
+        return {"id": tid, "type": "track", "name": name, "duration_ms": 181_400,
+                "artists": [{"name": "Ella Fitzgerald"}, {"name": "Louis Armstrong"}]}
+
+    pages = {
+        # Newer responses put the track under "item", older ones under "track".
+        "first": {"items": [{"item": song(A, "Summertime")}, {"item": None},
+                            {"item": {"id": C, "type": "episode", "name": "x", "duration_ms": 1, "artists": []}}],
+                  "next": "https://api.spotify.com/v1/next-page"},
+        "second": {"items": [{"track": song(B, "Summertime (live)")}], "next": None},
+    }
+
+    def handler(request):
+        assert request.headers["Authorization"] == "Bearer t"
+        return httpx.Response(200, json=pages["second" if "next-page" in str(request.url) else "first"])
+
+    with httpx.Client(transport=httpx.MockTransport(handler), headers={"Authorization": "Bearer t"}) as http:
+        tracks = api_tracks(http, "P" * 22)
+    assert tracks == [
+        {"artist": "Ella Fitzgerald;Louis Armstrong", "title": "Summertime", "duration_s": 181,
+         "spotify_url": URL.format(A)},
+        {"artist": "Ella Fitzgerald;Louis Armstrong", "title": "Summertime (live)", "duration_s": 181,
+         "spotify_url": URL.format(B)},
+    ]

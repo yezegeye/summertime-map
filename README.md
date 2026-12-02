@@ -65,7 +65,25 @@ notebook lists them.
 
 ### Adding songs
 
-1. Add them to the Spotify playlist.
+1. Add them to the Spotify playlist, by hand or with
+   `python -m summertime.add <track link> ...`, which adds the links to the end of
+   the playlist (skipping any already there) and then runs the update below.
+
+   The update reads the playlist through Spotify's Web API when it has a key, and
+   otherwise through Spotify's public embed page, which **only shows the first 100
+   tracks**. To read the whole playlist, create a free app at
+   https://developer.spotify.com/dashboard (any name; redirect URI
+   `http://127.0.0.1:8888/callback`, which isn't used) and put its keys in a `.env`
+   file at the project root (git-ignored):
+
+   ```
+   SPOTIFY_CLIENT_ID=...
+   SPOTIFY_CLIENT_SECRET=...
+   ```
+
+   The first run opens your browser to log in to Spotify (Spotify only lists a
+   playlist's tracks to a logged-in user). The login is saved in
+   `.spotify_token.json`, also git-ignored, so later runs don't ask again.
 2. Run `python -m summertime.update`. It adds new tracks to `songs.csv` (rows
    you've edited are left alone; track IDs in `data/skip.txt` are never added),
    matches them to a preview on Deezer or iTunes, computes their audio features,
@@ -87,7 +105,9 @@ clusters can change too.
 
 ## Where the data comes from
 
-- **Song list:** the Spotify playlist, read from its public embed page.
+- **Song list:** my own Spotify playlist, read through Spotify's Web API (or its
+  public embed page when no key is set). Other people's playlists and discussions
+  that helped me find versions are credited in [CREDITS.md](CREDITS.md).
 - **Previews and album covers:** Spotify no longer gives new apps preview clips,
   so these come from Deezer, or Apple's iTunes Search API when Deezer doesn't have
   a recording. Each song is matched by artist, title and length.
