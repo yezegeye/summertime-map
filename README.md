@@ -6,18 +6,43 @@ differ. The melody is the same in every version, so whatever separates them on
 the map comes from how each artist performs it: tempo, energy, instrumentation,
 mood.
 
-> Status: in progress. 59 versions with audio features; PCA, clustering and cluster
-> checks are done. Next: final cluster labels, the export and the website.
+**See the map: https://yezegeye.github.io/summertime-map/**
+
+## Status (December 2026)
+
+- **161 versions** in the song list; 159 have a preview and audio features (two
+  still have no preview on Deezer or iTunes).
+- **The analysis is running end to end** on all of them: PCA map, K-Means, and
+  validity checks. With 159 versions it finds **two stable, well-separated
+  groups**: subdued / sombre / quiet (100 versions) and energetic / bright / loud
+  (59). With the first 59 versions there were no reliable groups, only five
+  tendencies.
+- **Website v1 is live**, updated automatically whenever `site/` changes on
+  `main`. The [first version](https://yezegeye.github.io/summertime-map/versions/v1/)
+  (59 songs, 5 clusters) is kept for comparison.
+- **The playlist sync reads every track** through Spotify's Web API (before, only
+  the first 100).
+
+**Next:**
+
+- Fill in recording years: only 33 of the 159 have one, so the "do the groups
+  follow era?" check is weak for now.
+- Fix the previews still matched to the wrong recording (three Nina Simone
+  versions share one; Big Brother's Carousel Ballroom set uses a different 1968
+  concert).
+- Write my own names for the two clusters (`data/cluster_labels.csv`) and update
+  the notebook's written observations, which describe the 59-song map.
+- Website v2: sound on hover.
 
 ## Plan
 
-1. **Notebook** (`notebooks/summertime.ipynb`): load the audio features for each
+1. **Notebook** (`notebooks/summertime.ipynb`, done): load the audio features for each
    version, standardize them, run PCA to 2-D, cluster with K-Means, check how
    valid the clusters are (silhouette score, stability across resamples), and
    draft a description of each cluster.
-2. **Export:** write songs, coordinates, clusters, album covers and preview links
+2. **Export** (done): write songs, coordinates, clusters, album covers and preview links
    to one JSON file for the website.
-3. **Website v1** (`site/`): a static, interactive map. Hover a point to see its
+3. **Website v1** (`site/`, live): a static, interactive map. Hover a point to see its
    album cover; read what each cluster might represent and how much to trust it.
 4. **Website v2:** after one click to enable sound, hovering a point for about a
    second plays a 30-second preview.
@@ -135,6 +160,7 @@ summertime/        Python package
   matching.py      matches songs to Deezer/iTunes recordings
   features.py      previews -> audio features
   update.py        `python -m summertime.update`: all of the above in one go
+  add.py           `python -m summertime.add`: adds songs to the playlist, then updates
   analysis.py      standardizing, PCA, K-Means, cluster checks and labels
   plots.py         the notebook's charts
   export.py        `python -m summertime.export`: writes site/data.json
@@ -142,6 +168,9 @@ notebooks/
   summertime.ipynb the analysis, step by step
 tests/             tests for matching, playlist sync and the analysis
 site/              the website: index.html, style.css, app.js, data.json
+  versions/v1/     the first published version, kept as it was
+.github/workflows/pages.yml  publishes site/ to GitHub Pages on every push to main
+CREDITS.md         outside sources that helped me find versions
 ```
 
 ## Running locally
@@ -159,3 +188,6 @@ pytest                               # run the tests
 The website is plain HTML, CSS and JavaScript in `site/` (no build step), reading
 `site/data.json`. Add `?theme=light` or `?theme=dark` to force a theme, and
 `#<spotify track id>` to open with that version selected.
+
+After changing `app.js` or `style.css`, raise the `?v=` number where
+`index.html` loads them, so browsers fetch the new file instead of a cached one.
