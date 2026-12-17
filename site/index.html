@@ -5,16 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Summertime Map</title>
   <meta name="description" content="Dozens of versions of Gershwin's “Summertime”, mapped by how they sound and grouped with unsupervised learning.">
-  <link rel="stylesheet" href="style.css?v=2">
+  <meta name="theme-color" content="#fffcf8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;650&display=swap">
+  <link rel="stylesheet" href="style.css?v=17">
 </head>
 <body>
-  <header class="page-head">
-    <h1>Summertime, <span id="song-count">many</span> ways</h1>
-    <p class="lede">
-      Every point is a recording of George Gershwin’s “Summertime”. The melody is the same in all of them,
-      so whatever separates them on the map comes from how each artist performs it.
-      Points close together sound alike; hover one to see it, click to pin it.
-    </p>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+      <div class="hero-top">
+        <p class="eyebrow">Gershwin · from <i>Porgy and Bess</i>, 1935</p>
+      </div>
+      <h1>Summertime <span class="h-ways"><span id="song-count">many</span> ways</span></h1>
+      <p class="lede">
+        Every point is a recording of George Gershwin’s “Summertime”. The melody is the same in all of them,
+        so whatever separates them on the map comes from how each artist performs it.
+        Points close together sound alike; hover one to see it, click to pin it.
+      Turn the sound on and rest on a point to hear it.
+      </p>
+      <dl class="stats" id="stats"></dl>
+      </div>
+      <figure class="motif">
+        <button type="button" id="motif" class="motif-play" aria-pressed="false"
+                aria-label="Play the opening phrase of Summertime"></button>
+        <figcaption>The opening phrase. It’s the same in every version; everything else on this page is
+          what they do with it. <span class="motif-hint">Click the staff to hear it.</span></figcaption>
+      </figure>
+    </div>
+    <div class="wall-wrap">
+      <div id="wall" class="wall" aria-label="Every album cover, grouped. Choose one to open it."></div>
+      <p id="wall-caption" class="wall-caption"></p>
+    </div>
   </header>
 
   <main class="layout">
@@ -27,6 +50,10 @@
           <button type="button" role="radio" aria-checked="false" data-color-by="era">Era</button>
         </div>
         <ul id="legend" class="legend" aria-label="Legend"></ul>
+        <button type="button" id="sound-toggle" class="sound-toggle" aria-pressed="false"
+                title="Hear a version by resting on its point for a moment">
+          <span class="icon"></span><span class="text">Sound off</span>
+        </button>
       </div>
       <div id="map" class="map" role="img" aria-label="Scatter plot of every version, positioned by how it sounds"></div>
       <div id="tooltip" class="tooltip" role="status" aria-live="polite" hidden></div>
@@ -78,6 +105,6 @@
     </p>
   </footer>
 
-  <script src="app.js?v=2"></script>
+  <script src="app.js?v=15"></script>
 </body>
 </html>

@@ -20,6 +20,10 @@ mood.
 - **Website v1 is live**, updated automatically whenever `site/` changes on
   `main`. The [first version](https://yezegeye.github.io/summertime-map/versions/v1/)
   (59 songs, 5 clusters) is kept for comparison.
+- **Website v2 plays the previews**: turn the sound on, then rest on a point (or a
+  cover on the wall at the top) for a moment to hear its 30-second preview; click
+  to keep it playing. The version card also has a play button, and the opening
+  phrase at the top plays when clicked. The page also got a new look.
 - **The playlist sync reads every track** through Spotify's Web API (before, only
   the first 100).
 
@@ -32,7 +36,6 @@ mood.
   concert).
 - Write my own names for the two clusters (`data/cluster_labels.csv`) and update
   the notebook's written observations, which describe the 59-song map.
-- Website v2: sound on hover.
 
 ## Plan
 
@@ -44,8 +47,9 @@ mood.
    to one JSON file for the website.
 3. **Website v1** (`site/`, live): a static, interactive map. Hover a point to see its
    album cover; read what each cluster might represent and how much to trust it.
-4. **Website v2:** after one click to enable sound, hovering a point for about a
-   second plays a 30-second preview.
+4. **Website v2** (live): after one click to enable sound, hovering a point for about a
+   second plays a 30-second preview. Preview links expire, so the page asks Deezer
+   (JSONP) or iTunes for a fresh one each time.
 5. **Later:** add more jazz standards, working toward
    [Playlist Cartographer](../playlist-cartographer).
 
@@ -186,8 +190,7 @@ pytest                               # run the tests
 ```
 
 The website is plain HTML, CSS and JavaScript in `site/` (no build step), reading
-`site/data.json`. Add `?theme=light` or `?theme=dark` to force a theme, and
-`#<spotify track id>` to open with that version selected.
+`site/data.json`. Add `#<spotify track id>` to open with that version selected.
 
 After changing `app.js` or `style.css`, raise the `?v=` number where
 `index.html` loads them, so browsers fetch the new file instead of a cached one.
